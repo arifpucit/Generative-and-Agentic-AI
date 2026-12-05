@@ -1,0 +1,3842 @@
+{
+ "video_id": "iYRzn1-cAlw",
+ "url": "https://www.youtube.com/watch?v=iYRzn1-cAlw",
+ "language": "en (auto-generated)",
+ "snippets": [
+  {
+   "text": "Bismillah Rahman Rahim.",
+   "start": 0.0,
+   "duration": 3.52
+  },
+  {
+   "text": "As-salamu alaykum, dear students, and",
+   "start": 2.04,
+   "duration": 3.64
+  },
+  {
+   "text": "welcome to this comprehensive course on",
+   "start": 3.52,
+   "duration": 3.84
+  },
+  {
+   "text": "spec-driven agentic software engineering",
+   "start": 5.68,
+   "duration": 3.68
+  },
+  {
+   "text": "using Cloud Code.",
+   "start": 7.36,
+   "duration": 3.52
+  },
+  {
+   "text": "Whether you are a seasoned developer",
+   "start": 9.36,
+   "duration": 3.96
+  },
+  {
+   "text": "curious about agentic coding",
+   "start": 10.88,
+   "duration": 3.84
+  },
+  {
+   "text": "or a student just stepping into the",
+   "start": 13.32,
+   "duration": 4.2
+  },
+  {
+   "text": "world of AI-assisted development,",
+   "start": 14.72,
+   "duration": 4.16
+  },
+  {
+   "text": "this course is designed to take you from",
+   "start": 17.52,
+   "duration": 2.96
+  },
+  {
+   "text": "the fundamentals",
+   "start": 18.88,
+   "duration": 3.04
+  },
+  {
+   "text": "all the way to building advanced and",
+   "start": 20.48,
+   "duration": 4.12
+  },
+  {
+   "text": "customized workflows.",
+   "start": 21.92,
+   "duration": 4.0
+  },
+  {
+   "text": "Well, I am Arif, and here is my",
+   "start": 24.6,
+   "duration": 3.36
+  },
+  {
+   "text": "educational background, experience, and",
+   "start": 25.92,
+   "duration": 3.96
+  },
+  {
+   "text": "research interest.",
+   "start": 27.96,
+   "duration": 3.92
+  },
+  {
+   "text": "You can access me on my email addresses,",
+   "start": 29.88,
+   "duration": 3.08
+  },
+  {
+   "text": "and the course resources will be",
+   "start": 31.88,
+   "duration": 2.32
+  },
+  {
+   "text": "available on my personal website",
+   "start": 32.96,
+   "duration": 3.08
+  },
+  {
+   "text": "arifbutt.me,",
+   "start": 34.2,
+   "duration": 4.52
+  },
+  {
+   "text": "and on my GitHub and Hugging Face page.",
+   "start": 36.04,
+   "duration": 4.44
+  },
+  {
+   "text": "Uh the playlist uh",
+   "start": 38.72,
+   "duration": 3.28
+  },
+  {
+   "text": "of this and other video courses of mine",
+   "start": 40.48,
+   "duration": 3.64
+  },
+  {
+   "text": "are also available on the YouTube",
+   "start": 42.0,
+   "duration": 5.32
+  },
+  {
+   "text": "channel Learn with Arif.",
+   "start": 44.12,
+   "duration": 3.2
+  },
+  {
+   "text": "Well, as of today, I have uh divided",
+   "start": 48.64,
+   "duration": 3.76
+  },
+  {
+   "text": "this course in 10 sessions.",
+   "start": 50.28,
+   "duration": 3.2
+  },
+  {
+   "text": ">> [clears throat]",
+   "start": 52.4,
+   "duration": 2.8
+  },
+  {
+   "text": ">> And before we dive into uh today's",
+   "start": 53.48,
+   "duration": 3.44
+  },
+  {
+   "text": "session one, let me give you a quick",
+   "start": 55.2,
+   "duration": 3.32
+  },
+  {
+   "text": "walk-through of what all we will be",
+   "start": 56.92,
+   "duration": 2.92
+  },
+  {
+   "text": "covering across the 10 parts of this",
+   "start": 58.52,
+   "duration": 3.28
+  },
+  {
+   "text": "course.",
+   "start": 59.84,
+   "duration": 3.28
+  },
+  {
+   "text": "Today, in part one,",
+   "start": 61.8,
+   "duration": 2.52
+  },
+  {
+   "text": "we will start with an overview of",
+   "start": 63.12,
+   "duration": 3.32
+  },
+  {
+   "text": "agentic coding assistants and the shift",
+   "start": 64.32,
+   "duration": 3.52
+  },
+  {
+   "text": "from traditional development to",
+   "start": 66.44,
+   "duration": 4.0
+  },
+  {
+   "text": "AI-assisted development.",
+   "start": 67.84,
+   "duration": 4.44
+  },
+  {
+   "text": "We will understand why coding, its",
+   "start": 70.44,
+   "duration": 3.2
+  },
+  {
+   "text": "limitation,",
+   "start": 72.28,
+   "duration": 3.08
+  },
+  {
+   "text": "and the era of specification-driven",
+   "start": 73.64,
+   "duration": 3.64
+  },
+  {
+   "text": "development.",
+   "start": 75.36,
+   "duration": 3.24
+  },
+  {
+   "text": "I will give you an abstract overview of",
+   "start": 77.28,
+   "duration": 4.28
+  },
+  {
+   "text": "core components of agentic AI systems",
+   "start": 78.6,
+   "duration": 5.0
+  },
+  {
+   "text": "and the most famous AI-powered agentic",
+   "start": 81.56,
+   "duration": 5.84
+  },
+  {
+   "text": "coding platforms as of today.",
+   "start": 83.6,
+   "duration": 3.8
+  },
+  {
+   "text": "In part two, we will understand",
+   "start": 87.56,
+   "duration": 4.56
+  },
+  {
+   "text": "the Cloud ecosystem",
+   "start": 90.04,
+   "duration": 4.56
+  },
+  {
+   "text": "and its products like Cloud Chat, Cloud",
+   "start": 92.12,
+   "duration": 4.4
+  },
+  {
+   "text": "Code, Cloud Co-work, Cloud Design, and",
+   "start": 94.6,
+   "duration": 4.24
+  },
+  {
+   "text": "Cloud Security.",
+   "start": 96.52,
+   "duration": 3.12
+  },
+  {
+   "text": "I will walk you through the",
+   "start": 98.84,
+   "duration": 2.2
+  },
+  {
+   "text": "prerequisites of the installation",
+   "start": 99.64,
+   "duration": 4.04
+  },
+  {
+   "text": "process of the required tools,",
+   "start": 101.04,
+   "duration": 4.44
+  },
+  {
+   "text": "uh initial authentication, and",
+   "start": 103.68,
+   "duration": 5.04
+  },
+  {
+   "text": "configuration steps of Cloud Code.",
+   "start": 105.48,
+   "duration": 5.28
+  },
+  {
+   "text": "In most part of our course, we will be",
+   "start": 108.72,
+   "duration": 3.76
+  },
+  {
+   "text": "accessing Cloud Code via operating",
+   "start": 110.76,
+   "duration": 3.28
+  },
+  {
+   "text": "system terminal",
+   "start": 112.48,
+   "duration": 4.16
+  },
+  {
+   "text": "or inside VS Code terminal or using its",
+   "start": 114.04,
+   "duration": 4.44
+  },
+  {
+   "text": "extension.",
+   "start": 116.64,
+   "duration": 3.32
+  },
+  {
+   "text": "But you can also access it on the web at",
+   "start": 118.48,
+   "duration": 4.2
+  },
+  {
+   "text": "cloud.ai/code",
+   "start": 119.96,
+   "duration": 5.12
+  },
+  {
+   "text": "using Cloud desktop app for Windows and",
+   "start": 122.68,
+   "duration": 4.28
+  },
+  {
+   "text": "Mac OS",
+   "start": 125.08,
+   "duration": 3.92
+  },
+  {
+   "text": "using Cloud mobile app for Android and",
+   "start": 126.96,
+   "duration": 3.76
+  },
+  {
+   "text": "iOS",
+   "start": 129.0,
+   "duration": 3.76
+  },
+  {
+   "text": "and even inside CACD pipelines via",
+   "start": 130.72,
+   "duration": 4.6
+  },
+  {
+   "text": "GitHub actions.",
+   "start": 132.76,
+   "duration": 3.96
+  },
+  {
+   "text": "Unfortunately, as of today, there's no",
+   "start": 135.32,
+   "duration": 3.639
+  },
+  {
+   "text": "free tier for Cloud Code, but in this",
+   "start": 136.72,
+   "duration": 5.4
+  },
+  {
+   "text": "part two I will show you as to how you",
+   "start": 138.959,
+   "duration": 5.801
+  },
+  {
+   "text": "can access Cloud Code using Ollama",
+   "start": 142.12,
+   "duration": 5.4
+  },
+  {
+   "text": "with local and cloud-hosted models like",
+   "start": 144.76,
+   "duration": 7.4
+  },
+  {
+   "text": "when Minimax and DeepSeek Coder.",
+   "start": 147.52,
+   "duration": 4.64
+  },
+  {
+   "text": "In part three",
+   "start": 152.28,
+   "duration": 2.8
+  },
+  {
+   "text": "we will understand the use of built-in",
+   "start": 153.56,
+   "duration": 3.96
+  },
+  {
+   "text": "slash commands.",
+   "start": 155.08,
+   "duration": 4.24
+  },
+  {
+   "text": "The dot Cloud directory hierarchy and",
+   "start": 157.52,
+   "duration": 3.6
+  },
+  {
+   "text": "managing the context window in Cloud",
+   "start": 159.32,
+   "duration": 3.16
+  },
+  {
+   "text": "Code.",
+   "start": 161.12,
+   "duration": 3.16
+  },
+  {
+   "text": "We will make our hands dirty and we'll",
+   "start": 162.48,
+   "duration": 3.44
+  },
+  {
+   "text": "see as to how Cloud Code reads the code",
+   "start": 164.28,
+   "duration": 6.72
+  },
+  {
+   "text": "base and responds to our instructions.",
+   "start": 165.92,
+   "duration": 5.08
+  },
+  {
+   "text": "In part four, we will switch gear and I",
+   "start": 171.52,
+   "duration": 4.0
+  },
+  {
+   "text": "will give you a walk-through of a basic",
+   "start": 173.88,
+   "duration": 4.0
+  },
+  {
+   "text": "sign-up web application having different",
+   "start": 175.52,
+   "duration": 4.84
+  },
+  {
+   "text": "vulnerabilities like SQL injection,",
+   "start": 177.88,
+   "duration": 4.12
+  },
+  {
+   "text": "cross-site scripting",
+   "start": 180.36,
+   "duration": 3.08
+  },
+  {
+   "text": "session hijacking, weak password",
+   "start": 182.0,
+   "duration": 4.2
+  },
+  {
+   "text": "storage, and cross-site request forgery.",
+   "start": 183.44,
+   "duration": 4.2
+  },
+  {
+   "text": "Along with the hands-on implementation",
+   "start": 186.2,
+   "duration": 4.319
+  },
+  {
+   "text": "of the corresponding attack vectors.",
+   "start": 187.64,
+   "duration": 4.96
+  },
+  {
+   "text": "We will be fixing the bugs and we'll add",
+   "start": 190.519,
+   "duration": 3.841
+  },
+  {
+   "text": "features to this web app in the",
+   "start": 192.6,
+   "duration": 4.12
+  },
+  {
+   "text": "remaining parts of of this series of",
+   "start": 194.36,
+   "duration": 4.28
+  },
+  {
+   "text": "sessions.",
+   "start": 196.72,
+   "duration": 4.04
+  },
+  {
+   "text": "Well, part five is where the",
+   "start": 198.64,
+   "duration": 3.879
+  },
+  {
+   "text": "specification-driven development really",
+   "start": 200.76,
+   "duration": 3.6
+  },
+  {
+   "text": "comes alive.",
+   "start": 202.519,
+   "duration": 3.161
+  },
+  {
+   "text": "We will walk through a structured",
+   "start": 204.36,
+   "duration": 3.56
+  },
+  {
+   "text": "workflow for implementing new features",
+   "start": 205.68,
+   "duration": 4.48
+  },
+  {
+   "text": "and fixing bugs in this vulnerable web",
+   "start": 207.92,
+   "duration": 4.16
+  },
+  {
+   "text": "app.",
+   "start": 210.16,
+   "duration": 3.2
+  },
+  {
+   "text": "Starting with generating the feature",
+   "start": 212.08,
+   "duration": 3.0
+  },
+  {
+   "text": "specification files",
+   "start": 213.36,
+   "duration": 4.72
+  },
+  {
+   "text": "is its corresponding plan file",
+   "start": 215.08,
+   "duration": 6.04
+  },
+  {
+   "text": "updating the code base through a Cloud",
+   "start": 218.08,
+   "duration": 5.159
+  },
+  {
+   "text": "verifying the results, merging and",
+   "start": 221.12,
+   "duration": 4.399
+  },
+  {
+   "text": "generating a GitHub release, and finally",
+   "start": 223.239,
+   "duration": 6.361
+  },
+  {
+   "text": "deploying the app on on Render.",
+   "start": 225.519,
+   "duration": 4.081
+  },
+  {
+   "text": ">> [clears throat]",
+   "start": 229.907,
+   "duration": 2.493
+  },
+  {
+   "text": ">> In part six",
+   "start": 231.12,
+   "duration": 3.36
+  },
+  {
+   "text": "we will explore skills,",
+   "start": 232.4,
+   "duration": 3.48
+  },
+  {
+   "text": "which are modular packages of",
+   "start": 234.48,
+   "duration": 3.84
+  },
+  {
+   "text": "instructions and resources that extend",
+   "start": 235.88,
+   "duration": 4.56
+  },
+  {
+   "text": "Claude's capabilities.",
+   "start": 238.32,
+   "duration": 4.2
+  },
+  {
+   "text": "We will learn how to use existing skills",
+   "start": 240.44,
+   "duration": 4.56
+  },
+  {
+   "text": "from the marketplace,",
+   "start": 242.52,
+   "duration": 3.84
+  },
+  {
+   "text": "and more importantly, how to write our",
+   "start": 245.0,
+   "duration": 4.44
+  },
+  {
+   "text": "own skills to encode best practices,",
+   "start": 246.36,
+   "duration": 4.96
+  },
+  {
+   "text": "project conventions, and domain",
+   "start": 249.44,
+   "duration": 5.44
+  },
+  {
+   "text": "expertise into reusable units.",
+   "start": 251.32,
+   "duration": 6.0
+  },
+  {
+   "text": "We will try writing a skill that will",
+   "start": 254.88,
+   "duration": 4.32
+  },
+  {
+   "text": "scan a vulnerable code base of our web",
+   "start": 257.32,
+   "duration": 3.52
+  },
+  {
+   "text": "app,",
+   "start": 259.2,
+   "duration": 3.04
+  },
+  {
+   "text": "and generate a security report in a",
+   "start": 260.84,
+   "duration": 3.16
+  },
+  {
+   "text": "specific format,",
+   "start": 262.24,
+   "duration": 5.84
+  },
+  {
+   "text": "maybe in Microsoft Word or PDF.",
+   "start": 264.0,
+   "duration": 4.08
+  },
+  {
+   "text": "Part seven will take us into multi-agent",
+   "start": 268.44,
+   "duration": 3.24
+  },
+  {
+   "text": "territory.",
+   "start": 270.56,
+   "duration": 3.64
+  },
+  {
+   "text": "We will learn how to design sub-agents",
+   "start": 271.68,
+   "duration": 5.16
+  },
+  {
+   "text": "with focused responsibilities,",
+   "start": 274.2,
+   "duration": 5.84
+  },
+  {
+   "text": "orchestrate them into agent teams,",
+   "start": 276.84,
+   "duration": 5.76
+  },
+  {
+   "text": "and delegate complex tasks, so that each",
+   "start": 280.04,
+   "duration": 4.2
+  },
+  {
+   "text": "piece of work is handled by the right",
+   "start": 282.6,
+   "duration": 2.92
+  },
+  {
+   "text": "specialist",
+   "start": 284.24,
+   "duration": 5.679
+  },
+  {
+   "text": "within our AI-powered engineering crew.",
+   "start": 285.52,
+   "duration": 4.399
+  },
+  {
+   "text": "In part eight, we will dive into the",
+   "start": 290.0,
+   "duration": 3.56
+  },
+  {
+   "text": "model context protocol,",
+   "start": 291.36,
+   "duration": 3.52
+  },
+  {
+   "text": "which lets Claude code connect to",
+   "start": 293.56,
+   "duration": 3.72
+  },
+  {
+   "text": "external tools, services, and data",
+   "start": 294.88,
+   "duration": 4.32
+  },
+  {
+   "text": "sources.",
+   "start": 297.28,
+   "duration": 4.48
+  },
+  {
+   "text": "We will learn how MCP servers work,",
+   "start": 299.2,
+   "duration": 4.8
+  },
+  {
+   "text": "how to install and configure them,",
+   "start": 301.76,
+   "duration": 3.84
+  },
+  {
+   "text": "and how they dramatically expand what",
+   "start": 304.0,
+   "duration": 3.36
+  },
+  {
+   "text": "your agent can do in real engineering",
+   "start": 305.6,
+   "duration": 4.4
+  },
+  {
+   "text": "workflows.",
+   "start": 307.36,
+   "duration": 2.64
+  },
+  {
+   "text": "Part nine is all about hooks, which are",
+   "start": 310.08,
+   "duration": 3.08
+  },
+  {
+   "text": "programmable triggers that run at",
+   "start": 311.76,
+   "duration": 2.88
+  },
+  {
+   "text": "specific points in the Claude code life",
+   "start": 313.16,
+   "duration": 2.68
+  },
+  {
+   "text": "cycle.",
+   "start": 314.64,
+   "duration": 2.92
+  },
+  {
+   "text": "And finally, in part 10, we will wrap up",
+   "start": 315.84,
+   "duration": 4.44
+  },
+  {
+   "text": "the course by exploring plugins,",
+   "start": 317.56,
+   "duration": 5.44
+  },
+  {
+   "text": "which are bundles that package skills,",
+   "start": 320.28,
+   "duration": 5.76
+  },
+  {
+   "text": "sub-agents, MCP servers, hooks, as well",
+   "start": 323.0,
+   "duration": 5.24
+  },
+  {
+   "text": "as the slash commands into shareable,",
+   "start": 326.04,
+   "duration": 4.16
+  },
+  {
+   "text": "installable units.",
+   "start": 328.24,
+   "duration": 3.12
+  },
+  {
+   "text": "We will learn how to create our own",
+   "start": 330.2,
+   "duration": 3.08
+  },
+  {
+   "text": "plugins and how to distribute them, so",
+   "start": 331.36,
+   "duration": 3.76
+  },
+  {
+   "text": "that our team can benefit from the",
+   "start": 333.28,
+   "duration": 5.56
+  },
+  {
+   "text": "workflows that we have built.",
+   "start": 335.12,
+   "duration": 3.72
+  },
+  {
+   "text": "My dear students, a 100-mile journey",
+   "start": 340.68,
+   "duration": 5.08
+  },
+  {
+   "text": "starts with a single first step.",
+   "start": 342.56,
+   "duration": 5.0
+  },
+  {
+   "text": "So, let us start with part one of the",
+   "start": 345.76,
+   "duration": 3.96
+  },
+  {
+   "text": "series of sessions",
+   "start": 347.56,
+   "duration": 3.92
+  },
+  {
+   "text": "where I will give you an overview of",
+   "start": 349.72,
+   "duration": 4.4
+  },
+  {
+   "text": "agentic AI systems with an emphasis on",
+   "start": 351.48,
+   "duration": 4.48
+  },
+  {
+   "text": "available AI-powered agentic coding",
+   "start": 354.12,
+   "duration": 3.12
+  },
+  {
+   "text": "platforms,",
+   "start": 355.96,
+   "duration": 3.08
+  },
+  {
+   "text": "especially the Anthropic Claude",
+   "start": 357.24,
+   "duration": 4.48
+  },
+  {
+   "text": "ecosystem.",
+   "start": 359.04,
+   "duration": 2.68
+  },
+  {
+   "text": "Well, uh with the advent of AI,",
+   "start": 363.4,
+   "duration": 4.52
+  },
+  {
+   "text": "there is a 180°",
+   "start": 366.0,
+   "duration": 3.32
+  },
+  {
+   "text": "shift in the way softwares are",
+   "start": 367.92,
+   "duration": 3.96
+  },
+  {
+   "text": "developed.",
+   "start": 369.32,
+   "duration": 4.36
+  },
+  {
+   "text": "In traditional development,",
+   "start": 371.88,
+   "duration": 4.28
+  },
+  {
+   "text": "the requirement gathering, design,",
+   "start": 373.68,
+   "duration": 5.239
+  },
+  {
+   "text": "coding, testing, deployment, and",
+   "start": 376.16,
+   "duration": 4.08
+  },
+  {
+   "text": "maintenance,",
+   "start": 378.919,
+   "duration": 3.321
+  },
+  {
+   "text": "all these stages are done by the human",
+   "start": 380.24,
+   "duration": 4.4
+  },
+  {
+   "text": "developer manually.",
+   "start": 382.24,
+   "duration": 5.0
+  },
+  {
+   "text": "The code editors and IDEs just provide",
+   "start": 384.64,
+   "duration": 3.88
+  },
+  {
+   "text": "tooltip and autocomplete",
+   "start": 387.24,
+   "duration": 4.16
+  },
+  {
+   "text": "functionalities.",
+   "start": 388.52,
+   "duration": 2.88
+  },
+  {
+   "text": "Since late 2024,",
+   "start": 391.84,
+   "duration": 4.68
+  },
+  {
+   "text": "we have AI coding assistants,",
+   "start": 393.96,
+   "duration": 5.56
+  },
+  {
+   "text": "which can generate, refactor, debug,",
+   "start": 396.52,
+   "duration": 5.76
+  },
+  {
+   "text": "document, and test our code base.",
+   "start": 399.52,
+   "duration": 4.28
+  },
+  {
+   "text": "And natural language has become the part",
+   "start": 402.28,
+   "duration": 3.28
+  },
+  {
+   "text": "of development.",
+   "start": 403.8,
+   "duration": 3.88
+  },
+  {
+   "text": "So, developers have now moved from code",
+   "start": 405.56,
+   "duration": 5.44
+  },
+  {
+   "text": "writers to system orchestrators.",
+   "start": 407.68,
+   "duration": 5.16
+  },
+  {
+   "text": "And this is what we are going to learn",
+   "start": 411.0,
+   "duration": 5.36
+  },
+  {
+   "text": "in the coming sessions.",
+   "start": 412.84,
+   "duration": 3.52
+  },
+  {
+   "text": "Okay. Instead of jumping onto the",
+   "start": 418.28,
+   "duration": 3.04
+  },
+  {
+   "text": "spec-driven agentic engineering of",
+   "start": 419.88,
+   "duration": 3.2
+  },
+  {
+   "text": "softwares, let me quickly talk about",
+   "start": 421.32,
+   "duration": 3.92
+  },
+  {
+   "text": "vibe coding, which most of us are",
+   "start": 423.08,
+   "duration": 4.64
+  },
+  {
+   "text": "familiar with.",
+   "start": 425.24,
+   "duration": 4.36
+  },
+  {
+   "text": "Vibe coding is a term introduced by",
+   "start": 427.72,
+   "duration": 4.32
+  },
+  {
+   "text": "Andrej Karpathy in 2025, where a",
+   "start": 429.6,
+   "duration": 3.96
+  },
+  {
+   "text": "developer",
+   "start": 432.04,
+   "duration": 4.76
+  },
+  {
+   "text": "prompts an AI to generate a software",
+   "start": 433.56,
+   "duration": 4.72
+  },
+  {
+   "text": "without understanding the structural",
+   "start": 436.8,
+   "duration": 2.8
+  },
+  {
+   "text": "requirements,",
+   "start": 438.28,
+   "duration": 3.72
+  },
+  {
+   "text": "architecture, and without following any",
+   "start": 439.6,
+   "duration": 4.36
+  },
+  {
+   "text": "engineering process,",
+   "start": 442.0,
+   "duration": 3.4
+  },
+  {
+   "text": "relying on",
+   "start": 443.96,
+   "duration": 3.72
+  },
+  {
+   "text": "the model's assumption to fill every",
+   "start": 445.4,
+   "duration": 3.56
+  },
+  {
+   "text": "gap.",
+   "start": 447.68,
+   "duration": 3.12
+  },
+  {
+   "text": "For example, a developer gives a prompt,",
+   "start": 448.96,
+   "duration": 4.0
+  },
+  {
+   "text": "\"Build me a full-stack app for task",
+   "start": 450.8,
+   "duration": 3.28
+  },
+  {
+   "text": "manager",
+   "start": 452.96,
+   "duration": 4.08
+  },
+  {
+   "text": "with login dashboard and analytics.\"",
+   "start": 454.08,
+   "duration": 4.839
+  },
+  {
+   "text": "Agent understand the task,",
+   "start": 457.04,
+   "duration": 3.4
+  },
+  {
+   "text": "figure out the steps,",
+   "start": 458.919,
+   "duration": 4.041
+  },
+  {
+   "text": "generate code, fix the errors, and",
+   "start": 460.44,
+   "duration": 6.4
+  },
+  {
+   "text": "returns. And it returns a running app.",
+   "start": 462.96,
+   "duration": 6.64
+  },
+  {
+   "text": "The developer look at the results, that",
+   "start": 466.84,
+   "duration": 5.64
+  },
+  {
+   "text": "is the running app, not the code.",
+   "start": 469.6,
+   "duration": 5.68
+  },
+  {
+   "text": "The developer gives his or her feedback,",
+   "start": 472.48,
+   "duration": 4.4
+  },
+  {
+   "text": "like making modification in the user",
+   "start": 475.28,
+   "duration": 3.56
+  },
+  {
+   "text": "interface, for example, making some some",
+   "start": 476.88,
+   "duration": 4.28
+  },
+  {
+   "text": "UI button bigger, or maybe changing the",
+   "start": 478.84,
+   "duration": 4.68
+  },
+  {
+   "text": "background color.",
+   "start": 481.16,
+   "duration": 4.52
+  },
+  {
+   "text": "The agent updates the code, and the",
+   "start": 483.52,
+   "duration": 4.76
+  },
+  {
+   "text": "developer repeats this loop until he or",
+   "start": 485.68,
+   "duration": 4.64
+  },
+  {
+   "text": "she is happy.",
+   "start": 488.28,
+   "duration": 3.36
+  },
+  {
+   "text": "Well, this wipe coding has a lot of",
+   "start": 490.32,
+   "duration": 3.2
+  },
+  {
+   "text": "limitations, like it fails in multi-team",
+   "start": 491.64,
+   "duration": 3.76
+  },
+  {
+   "text": "development, has architectural",
+   "start": 493.52,
+   "duration": 4.84
+  },
+  {
+   "text": "inconsistencies, is not scalable, and",
+   "start": 495.4,
+   "duration": 6.96
+  },
+  {
+   "text": "results in insecure and vulnerable code.",
+   "start": 498.36,
+   "duration": 6.32
+  },
+  {
+   "text": "So, my dear students, wipe coding",
+   "start": 502.36,
+   "duration": 5.559
+  },
+  {
+   "text": "optimizes for speed of code generation,",
+   "start": 504.68,
+   "duration": 4.8
+  },
+  {
+   "text": "while the industry optimizes for",
+   "start": 507.919,
+   "duration": 3.441
+  },
+  {
+   "text": "collaboration, reliability,",
+   "start": 509.48,
+   "duration": 5.999
+  },
+  {
+   "text": "maintainability, and scalability.",
+   "start": 511.36,
+   "duration": 4.119
+  },
+  {
+   "text": "So, this takes us to",
+   "start": 516.4,
+   "duration": 4.8
+  },
+  {
+   "text": "specification-driven development.",
+   "start": 517.479,
+   "duration": 3.721
+  },
+  {
+   "text": "This left image shows the PAI era,",
+   "start": 521.84,
+   "duration": 5.999
+  },
+  {
+   "text": "where the thinking was cheap,",
+   "start": 524.96,
+   "duration": 5.6
+  },
+  {
+   "text": "while the coding was expensive.",
+   "start": 527.839,
+   "duration": 5.441
+  },
+  {
+   "text": "And this right image shows the agentic",
+   "start": 530.56,
+   "duration": 4.24
+  },
+  {
+   "text": "era,",
+   "start": 533.28,
+   "duration": 4.28
+  },
+  {
+   "text": "when the coding has gone cheap,",
+   "start": 534.8,
+   "duration": 6.36
+  },
+  {
+   "text": "while the thinking is expensive.",
+   "start": 537.56,
+   "duration": 6.4
+  },
+  {
+   "text": "My dear students, with the advent of AI,",
+   "start": 541.16,
+   "duration": 4.56
+  },
+  {
+   "text": "and especially the coding assistants,",
+   "start": 543.96,
+   "duration": 4.72
+  },
+  {
+   "text": "like Anthropic's Claude Code, OpenAI's",
+   "start": 545.72,
+   "duration": 5.96
+  },
+  {
+   "text": "Codex, and GitHub's Co-pilot,",
+   "start": 548.68,
+   "duration": 4.88
+  },
+  {
+   "text": "the bottleneck is relocated from",
+   "start": 551.68,
+   "duration": 4.8
+  },
+  {
+   "text": "implementation to specification.",
+   "start": 553.56,
+   "duration": 5.08
+  },
+  {
+   "text": "So, a new paradigm is emerging where",
+   "start": 556.48,
+   "duration": 5.48
+  },
+  {
+   "text": "code is demoted to a generated output,",
+   "start": 558.64,
+   "duration": 5.36
+  },
+  {
+   "text": "while the specification documents have",
+   "start": 561.96,
+   "duration": 3.8
+  },
+  {
+   "text": "become the primary intellectual and",
+   "start": 564.0,
+   "duration": 4.4
+  },
+  {
+   "text": "engineering artifact.",
+   "start": 565.76,
+   "duration": 4.32
+  },
+  {
+   "text": "And this image, where my mouse is",
+   "start": 568.4,
+   "duration": 3.72
+  },
+  {
+   "text": "hovering right now, at the bottom of the",
+   "start": 570.08,
+   "duration": 4.08
+  },
+  {
+   "text": "slide, this gives you an abstract",
+   "start": 572.12,
+   "duration": 3.68
+  },
+  {
+   "text": "overview of specification-driven",
+   "start": 574.16,
+   "duration": 3.8
+  },
+  {
+   "text": "development.",
+   "start": 575.8,
+   "duration": 4.6
+  },
+  {
+   "text": "And once you understand it,",
+   "start": 577.96,
+   "duration": 3.8
+  },
+  {
+   "text": "you will never want to go back to the",
+   "start": 580.4,
+   "duration": 5.8
+  },
+  {
+   "text": "old just wipe code it approach.",
+   "start": 581.76,
+   "duration": 4.44
+  },
+  {
+   "text": "Before your coding assistant, say Claude",
+   "start": 586.6,
+   "duration": 5.32
+  },
+  {
+   "text": "Code, generates even a single line of",
+   "start": 589.52,
+   "duration": 4.32
+  },
+  {
+   "text": "code, you need to prepare a",
+   "start": 591.92,
+   "duration": 4.84
+  },
+  {
+   "text": "specification document",
+   "start": 593.84,
+   "duration": 5.08
+  },
+  {
+   "text": "often called the product requirement",
+   "start": 596.76,
+   "duration": 4.56
+  },
+  {
+   "text": "document, PRD,",
+   "start": 598.92,
+   "duration": 3.6
+  },
+  {
+   "text": "and",
+   "start": 601.32,
+   "duration": 4.28
+  },
+  {
+   "text": "a technical design document, TDD.",
+   "start": 602.52,
+   "duration": 6.32
+  },
+  {
+   "text": "And from these two, you infer n feature",
+   "start": 605.6,
+   "duration": 5.84
+  },
+  {
+   "text": "specification documents.",
+   "start": 608.84,
+   "duration": 3.6
+  },
+  {
+   "text": "And these are actually the feature",
+   "start": 611.44,
+   "duration": 3.0
+  },
+  {
+   "text": "specification documents using which",
+   "start": 612.44,
+   "duration": 4.8
+  },
+  {
+   "text": "Claude Code generates the code.",
+   "start": 614.44,
+   "duration": 4.12
+  },
+  {
+   "text": "Uh let me move on to the next slide that",
+   "start": 617.24,
+   "duration": 2.84
+  },
+  {
+   "text": "describes uh",
+   "start": 618.56,
+   "duration": 4.76
+  },
+  {
+   "text": "these uh three documents in a better in",
+   "start": 620.08,
+   "duration": 4.24
+  },
+  {
+   "text": "a better",
+   "start": 623.32,
+   "duration": 2.56
+  },
+  {
+   "text": "concrete example.",
+   "start": 624.32,
+   "duration": 3.04
+  },
+  {
+   "text": "First of all,",
+   "start": 625.88,
+   "duration": 3.04
+  },
+  {
+   "text": "the PRD.",
+   "start": 627.36,
+   "duration": 3.8
+  },
+  {
+   "text": "So, there is one PRD for the entire",
+   "start": 628.92,
+   "duration": 4.2
+  },
+  {
+   "text": "project that answers the what and the",
+   "start": 631.16,
+   "duration": 3.76
+  },
+  {
+   "text": "why questions like",
+   "start": 633.12,
+   "duration": 3.48
+  },
+  {
+   "text": "uh what are we actually building? What",
+   "start": 634.92,
+   "duration": 4.64
+  },
+  {
+   "text": "problem does this solve? Uh maybe covers",
+   "start": 636.6,
+   "duration": 4.52
+  },
+  {
+   "text": "the user functional and non-functional",
+   "start": 639.56,
+   "duration": 3.88
+  },
+  {
+   "text": "requirements. Who are the end users?",
+   "start": 641.12,
+   "duration": 4.04
+  },
+  {
+   "text": "Uh what does success look like? The",
+   "start": 643.44,
+   "duration": 3.6
+  },
+  {
+   "text": "acceptance criteria and uh success",
+   "start": 645.16,
+   "duration": 3.32
+  },
+  {
+   "text": "metrics.",
+   "start": 647.04,
+   "duration": 2.76
+  },
+  {
+   "text": "Uh what are the must-have features",
+   "start": 648.48,
+   "duration": 3.04
+  },
+  {
+   "text": "versus the nice-to-have features using",
+   "start": 649.8,
+   "duration": 4.32
+  },
+  {
+   "text": "epics and user stories?",
+   "start": 651.52,
+   "duration": 4.36
+  },
+  {
+   "text": "And this document uh that is shown on",
+   "start": 654.12,
+   "duration": 4.0
+  },
+  {
+   "text": "the top left in blue,",
+   "start": 655.88,
+   "duration": 3.56
+  },
+  {
+   "text": "uh",
+   "start": 658.12,
+   "duration": 3.16
+  },
+  {
+   "text": "it do not contain any technical or",
+   "start": 659.44,
+   "duration": 3.48
+  },
+  {
+   "text": "implementation detail.",
+   "start": 661.28,
+   "duration": 3.24
+  },
+  {
+   "text": "Uh and to give you a concrete example,",
+   "start": 662.92,
+   "duration": 3.16
+  },
+  {
+   "text": "I've just mentioned one possible line",
+   "start": 664.52,
+   "duration": 3.88
+  },
+  {
+   "text": "from a PRD that says, uh a user must be",
+   "start": 666.08,
+   "duration": 3.56
+  },
+  {
+   "text": "authenticated before accessing the",
+   "start": 668.4,
+   "duration": 3.68
+  },
+  {
+   "text": "service.",
+   "start": 669.64,
+   "duration": 2.44
+  },
+  {
+   "text": "My dear students, if you skip uh this",
+   "start": 672.48,
+   "duration": 3.88
+  },
+  {
+   "text": "step, remember,",
+   "start": 674.52,
+   "duration": 4.36
+  },
+  {
+   "text": "Claude is very good at guessing,",
+   "start": 676.36,
+   "duration": 4.72
+  },
+  {
+   "text": "which is actually dangerous because it",
+   "start": 678.88,
+   "duration": 3.959
+  },
+  {
+   "text": "will confidently build something that",
+   "start": 681.08,
+   "duration": 4.32
+  },
+  {
+   "text": "looks right, but isn't what you actually",
+   "start": 682.839,
+   "duration": 5.081
+  },
+  {
+   "text": "need.",
+   "start": 685.4,
+   "duration": 2.52
+  },
+  {
+   "text": "Well, my dear students, once PRD is",
+   "start": 688.24,
+   "duration": 4.2
+  },
+  {
+   "text": "finalized, we know what to build, we",
+   "start": 689.64,
+   "duration": 4.8
+  },
+  {
+   "text": "move on to the second document.",
+   "start": 692.44,
+   "duration": 3.0
+  },
+  {
+   "text": "That is",
+   "start": 694.44,
+   "duration": 2.92
+  },
+  {
+   "text": "the technical design document shown in",
+   "start": 695.44,
+   "duration": 4.44
+  },
+  {
+   "text": "green over here in the center.",
+   "start": 697.36,
+   "duration": 3.96
+  },
+  {
+   "text": "And this document answers the how",
+   "start": 699.88,
+   "duration": 2.96
+  },
+  {
+   "text": "questions like",
+   "start": 701.32,
+   "duration": 3.52
+  },
+  {
+   "text": "what is the text stack, the database",
+   "start": 702.84,
+   "duration": 4.52
+  },
+  {
+   "text": "schema, API endpoints, third-party",
+   "start": 704.84,
+   "duration": 4.08
+  },
+  {
+   "text": "integration,",
+   "start": 707.36,
+   "duration": 3.76
+  },
+  {
+   "text": "how to handle errors, the edge cases,",
+   "start": 708.92,
+   "duration": 4.64
+  },
+  {
+   "text": "and so on.",
+   "start": 711.12,
+   "duration": 4.84
+  },
+  {
+   "text": "Remember for for for a given PRD, you",
+   "start": 713.56,
+   "duration": 5.16
+  },
+  {
+   "text": "can propose more than one TDDs, each",
+   "start": 715.96,
+   "duration": 4.08
+  },
+  {
+   "text": "using different text stack for the",
+   "start": 718.72,
+   "duration": 3.08
+  },
+  {
+   "text": "implementation part.",
+   "start": 720.04,
+   "duration": 4.08
+  },
+  {
+   "text": "And finally, the developer team agree to",
+   "start": 721.8,
+   "duration": 5.2
+  },
+  {
+   "text": "just one TDD.",
+   "start": 724.12,
+   "duration": 4.76
+  },
+  {
+   "text": "For the user authentication part in the",
+   "start": 727.0,
+   "duration": 5.04
+  },
+  {
+   "text": "PRD, the technical design document shown",
+   "start": 728.88,
+   "duration": 5.56
+  },
+  {
+   "text": "in green over here shows an abstract",
+   "start": 732.04,
+   "duration": 3.88
+  },
+  {
+   "text": "level description of a sign up",
+   "start": 734.44,
+   "duration": 4.0
+  },
+  {
+   "text": "mechanism, login flow, session storage,",
+   "start": 735.92,
+   "duration": 4.08
+  },
+  {
+   "text": "security features like hashing algorithm",
+   "start": 738.44,
+   "duration": 4.6
+  },
+  {
+   "text": "to be used, rate limiting,",
+   "start": 740.0,
+   "duration": 6.36
+  },
+  {
+   "text": "CSRF, and and this OWASP controls, Open",
+   "start": 743.04,
+   "duration": 6.56
+  },
+  {
+   "text": "Web Application Security Controls. Okay.",
+   "start": 746.36,
+   "duration": 5.88
+  },
+  {
+   "text": "And finally, my dear friends, from this",
+   "start": 749.6,
+   "duration": 4.48
+  },
+  {
+   "text": "PRD and TDD,",
+   "start": 752.24,
+   "duration": 4.44
+  },
+  {
+   "text": "we generate end specification documents,",
+   "start": 754.08,
+   "duration": 5.2
+  },
+  {
+   "text": "one document per feature.",
+   "start": 756.68,
+   "duration": 3.96
+  },
+  {
+   "text": "For the user authentication, this image",
+   "start": 759.28,
+   "duration": 3.4
+  },
+  {
+   "text": "shows five feature specification",
+   "start": 760.64,
+   "duration": 3.52
+  },
+  {
+   "text": "documents,",
+   "start": 762.68,
+   "duration": 4.72
+  },
+  {
+   "text": "namely sign up flow, login flow,",
+   "start": 764.16,
+   "duration": 5.6
+  },
+  {
+   "text": "password reset, session management, and",
+   "start": 767.4,
+   "duration": 3.56
+  },
+  {
+   "text": "logout.",
+   "start": 769.76,
+   "duration": 2.4
+  },
+  {
+   "text": "Each feature specification is",
+   "start": 770.96,
+   "duration": 3.68
+  },
+  {
+   "text": "self-contained implementable unit with",
+   "start": 772.16,
+   "duration": 4.92
+  },
+  {
+   "text": "its own acceptance criteria, with its",
+   "start": 774.64,
+   "duration": 5.4
+  },
+  {
+   "text": "own edge cases, and of course, they",
+   "start": 777.08,
+   "duration": 6.68
+  },
+  {
+   "text": "reference back to both this PRD and TDD.",
+   "start": 780.04,
+   "duration": 5.12
+  },
+  {
+   "text": "Please make time and read the details",
+   "start": 783.76,
+   "duration": 2.8
+  },
+  {
+   "text": "mentioned for each feature specification",
+   "start": 785.16,
+   "duration": 2.92
+  },
+  {
+   "text": "document over here.",
+   "start": 786.56,
+   "duration": 2.88
+  },
+  {
+   "text": "Inshallah, in our future session, we",
+   "start": 788.08,
+   "duration": 2.56
+  },
+  {
+   "text": "will of course make sure our hands are",
+   "start": 789.44,
+   "duration": 2.92
+  },
+  {
+   "text": "dirty to generate these documents",
+   "start": 790.64,
+   "duration": 3.56
+  },
+  {
+   "text": "ourselves for for for a sample",
+   "start": 792.36,
+   "duration": 4.16
+  },
+  {
+   "text": "application. Anyways,",
+   "start": 794.2,
+   "duration": 3.4
+  },
+  {
+   "text": "once",
+   "start": 796.52,
+   "duration": 3.2
+  },
+  {
+   "text": "a feature document is finalized, it is",
+   "start": 797.6,
+   "duration": 4.2
+  },
+  {
+   "text": "given to Cloud Code,",
+   "start": 799.72,
+   "duration": 4.92
+  },
+  {
+   "text": "which generates a plan to implement it.",
+   "start": 801.8,
+   "duration": 5.56
+  },
+  {
+   "text": "And then Cloud Code generates the code.",
+   "start": 804.64,
+   "duration": 5.72
+  },
+  {
+   "text": "And finally, the human in the loop",
+   "start": 807.36,
+   "duration": 4.32
+  },
+  {
+   "text": "will verify or test it against the",
+   "start": 810.36,
+   "duration": 2.8
+  },
+  {
+   "text": "feature specifications, acceptance",
+   "start": 811.68,
+   "duration": 3.12
+  },
+  {
+   "text": "criteria, and finally merge it in the",
+   "start": 813.16,
+   "duration": 3.92
+  },
+  {
+   "text": "code base repository.",
+   "start": 814.8,
+   "duration": 3.92
+  },
+  {
+   "text": "And this process, of course, is repeated",
+   "start": 817.08,
+   "duration": 3.44
+  },
+  {
+   "text": "for all the five or n specification",
+   "start": 818.72,
+   "duration": 4.32
+  },
+  {
+   "text": "documents one by one or or or maybe",
+   "start": 820.52,
+   "duration": 5.8
+  },
+  {
+   "text": "parallel if you are using agents.",
+   "start": 823.04,
+   "duration": 5.24
+  },
+  {
+   "text": "And if it is possible, of course, to run",
+   "start": 826.32,
+   "duration": 3.92
+  },
+  {
+   "text": "them in parallel.",
+   "start": 828.28,
+   "duration": 3.16
+  },
+  {
+   "text": "My dear students, this",
+   "start": 830.24,
+   "duration": 3.48
+  },
+  {
+   "text": "specification-driven",
+   "start": 831.44,
+   "duration": 5.4
+  },
+  {
+   "text": "agentic engineering process has has gone",
+   "start": 833.72,
+   "duration": 5.44
+  },
+  {
+   "text": "a bit theoretical. Please just try to",
+   "start": 836.84,
+   "duration": 4.08
+  },
+  {
+   "text": "understand the concepts today, and in",
+   "start": 839.16,
+   "duration": 3.44
+  },
+  {
+   "text": "our future sessions, we will cover each",
+   "start": 840.92,
+   "duration": 3.4
+  },
+  {
+   "text": "and every step practically by taking",
+   "start": 842.6,
+   "duration": 5.12
+  },
+  {
+   "text": "some hands-on sample applications.",
+   "start": 844.32,
+   "duration": 4.8
+  },
+  {
+   "text": "And one last thing before I move ahead",
+   "start": 847.72,
+   "duration": 3.24
+  },
+  {
+   "text": "is that this specification-driven",
+   "start": 849.12,
+   "duration": 4.28
+  },
+  {
+   "text": "development is a methodology, and it",
+   "start": 850.96,
+   "duration": 3.8
+  },
+  {
+   "text": "works the same whether you are using",
+   "start": 853.4,
+   "duration": 3.32
+  },
+  {
+   "text": "Anthropic Claude Code, GitHub Copilot,",
+   "start": 854.76,
+   "duration": 5.16
+  },
+  {
+   "text": "Open AI's Codex, or maybe Open Code.",
+   "start": 856.72,
+   "duration": 5.24
+  },
+  {
+   "text": "However, remember the quality of output",
+   "start": 859.92,
+   "duration": 4.64
+  },
+  {
+   "text": "at at the code generation phase,",
+   "start": 861.96,
+   "duration": 4.56
+  },
+  {
+   "text": "it all depends on the underlying LLM,",
+   "start": 864.56,
+   "duration": 3.44
+  },
+  {
+   "text": "and how well these agentic coding",
+   "start": 866.52,
+   "duration": 3.64
+  },
+  {
+   "text": "assistants harness the available tools",
+   "start": 868.0,
+   "duration": 5.16
+  },
+  {
+   "text": "and the long context.",
+   "start": 870.16,
+   "duration": 4.04
+  },
+  {
+   "text": "Okay.",
+   "start": 873.16,
+   "duration": 2.28
+  },
+  {
+   "text": "Well,",
+   "start": 874.2,
+   "duration": 2.88
+  },
+  {
+   "text": "this slide this slide again gives an",
+   "start": 875.44,
+   "duration": 2.88
+  },
+  {
+   "text": "abstract-level overview of agentic",
+   "start": 877.08,
+   "duration": 2.56
+  },
+  {
+   "text": "coding,",
+   "start": 878.32,
+   "duration": 3.6
+  },
+  {
+   "text": "which is an AI-driven development",
+   "start": 879.64,
+   "duration": 4.44
+  },
+  {
+   "text": "approach where autonomous agents can",
+   "start": 881.92,
+   "duration": 5.28
+  },
+  {
+   "text": "plan, reason, execute task, and iterate",
+   "start": 884.08,
+   "duration": 4.759
+  },
+  {
+   "text": "towards a defined goal",
+   "start": 887.2,
+   "duration": 3.08
+  },
+  {
+   "text": "while following structured workflows,",
+   "start": 888.839,
+   "duration": 3.481
+  },
+  {
+   "text": "engineering constraints, and and system",
+   "start": 890.28,
+   "duration": 4.32
+  },
+  {
+   "text": "objectives.",
+   "start": 892.32,
+   "duration": 3.32
+  },
+  {
+   "text": "Okay.",
+   "start": 894.6,
+   "duration": 4.36
+  },
+  {
+   "text": "So, here are the core components of an",
+   "start": 895.64,
+   "duration": 6.24
+  },
+  {
+   "text": "an agentic AI system.",
+   "start": 898.96,
+   "duration": 4.32
+  },
+  {
+   "text": "And the first component is the LLM,",
+   "start": 901.88,
+   "duration": 3.6
+  },
+  {
+   "text": "large language model, which acts like",
+   "start": 903.28,
+   "duration": 4.36
+  },
+  {
+   "text": "the brain as it handled all the",
+   "start": 905.48,
+   "duration": 4.48
+  },
+  {
+   "text": "reasoning, planning, and decision-making",
+   "start": 907.64,
+   "duration": 3.92
+  },
+  {
+   "text": "parts.",
+   "start": 909.96,
+   "duration": 3.44
+  },
+  {
+   "text": "Remember, an agent can use different",
+   "start": 911.56,
+   "duration": 4.12
+  },
+  {
+   "text": "LLMs. For example, Claude Code primarily",
+   "start": 913.4,
+   "duration": 4.92
+  },
+  {
+   "text": "uses Anthropic's Opus, Sonnet, or Haiku",
+   "start": 915.68,
+   "duration": 4.48
+  },
+  {
+   "text": "models.",
+   "start": 918.32,
+   "duration": 3.92
+  },
+  {
+   "text": "In our next session, inshallah, we will",
+   "start": 920.16,
+   "duration": 3.72
+  },
+  {
+   "text": "see that using the Ollama launch",
+   "start": 922.24,
+   "duration": 4.52
+  },
+  {
+   "text": "command. Now we can integrate locally",
+   "start": 923.88,
+   "duration": 4.92
+  },
+  {
+   "text": "hosted as well as cloud hosted models",
+   "start": 926.76,
+   "duration": 4.04
+  },
+  {
+   "text": "with the cloud code.",
+   "start": 928.8,
+   "duration": 3.96
+  },
+  {
+   "text": "Uh most probably we will be using",
+   "start": 930.8,
+   "duration": 5.76
+  },
+  {
+   "text": "Qwen-3-7B Qwen-3-7B or Minimax.",
+   "start": 932.76,
+   "duration": 7.32
+  },
+  {
+   "text": "The second core component are the tools.",
+   "start": 936.56,
+   "duration": 5.16
+  },
+  {
+   "text": "Which are the hands that perform a task.",
+   "start": 940.08,
+   "duration": 3.96
+  },
+  {
+   "text": "For example, file system tool,",
+   "start": 941.72,
+   "duration": 3.92
+  },
+  {
+   "text": "shell",
+   "start": 944.04,
+   "duration": 3.84
+  },
+  {
+   "text": "for terminal execution,",
+   "start": 945.64,
+   "duration": 4.32
+  },
+  {
+   "text": "code search and analysis,",
+   "start": 947.88,
+   "duration": 4.32
+  },
+  {
+   "text": "web search and document retrieval,",
+   "start": 949.96,
+   "duration": 5.24
+  },
+  {
+   "text": "external API calls, version control, and",
+   "start": 952.2,
+   "duration": 5.44
+  },
+  {
+   "text": "UI automation.",
+   "start": 955.2,
+   "duration": 4.72
+  },
+  {
+   "text": "Using these tools, the LLM can read",
+   "start": 957.64,
+   "duration": 5.32
+  },
+  {
+   "text": "files, execute code, browse the web,",
+   "start": 959.92,
+   "duration": 5.08
+  },
+  {
+   "text": "call API, and even control a user",
+   "start": 962.96,
+   "duration": 5.84
+  },
+  {
+   "text": "interface all autonomously.",
+   "start": 965.0,
+   "duration": 3.8
+  },
+  {
+   "text": "My dear students,",
+   "start": 969.44,
+   "duration": 4.24
+  },
+  {
+   "text": "an LLM can access the outside world",
+   "start": 971.56,
+   "duration": 4.84
+  },
+  {
+   "text": "using MCP servers, model context",
+   "start": 973.68,
+   "duration": 4.48
+  },
+  {
+   "text": "protocol servers.",
+   "start": 976.4,
+   "duration": 4.72
+  },
+  {
+   "text": "Uh using something we call connectors.",
+   "start": 978.16,
+   "duration": 5.32
+  },
+  {
+   "text": "For the time being, you can think of MCP",
+   "start": 981.12,
+   "duration": 4.8
+  },
+  {
+   "text": "as a standardized way using which an LLM",
+   "start": 983.48,
+   "duration": 5.8
+  },
+  {
+   "text": "can talk to external systems",
+   "start": 985.92,
+   "duration": 4.6
+  },
+  {
+   "text": "uh like",
+   "start": 989.28,
+   "duration": 4.4
+  },
+  {
+   "text": "remote file access on",
+   "start": 990.52,
+   "duration": 7.92
+  },
+  {
+   "text": "Google Drive, Dropbox, or S3 bucket.",
+   "start": 993.68,
+   "duration": 6.56
+  },
+  {
+   "text": "Accessing development platforms like",
+   "start": 998.44,
+   "duration": 4.48
+  },
+  {
+   "text": "GitHub, Jira, and Linear.",
+   "start": 1000.24,
+   "duration": 5.28
+  },
+  {
+   "text": "Accessing databases like MySQL, SQLite,",
+   "start": 1002.92,
+   "duration": 5.0
+  },
+  {
+   "text": "and MongoDB.",
+   "start": 1005.52,
+   "duration": 4.44
+  },
+  {
+   "text": "Accessing communication and productivity",
+   "start": 1007.92,
+   "duration": 4.08
+  },
+  {
+   "text": "platforms like Gmail, Google Calendar,",
+   "start": 1009.96,
+   "duration": 4.12
+  },
+  {
+   "text": "Slack, Notion, Discord, and Microsoft",
+   "start": 1012.0,
+   "duration": 4.56
+  },
+  {
+   "text": "Teams.",
+   "start": 1014.08,
+   "duration": 2.48
+  },
+  {
+   "text": "Accessing uh security and",
+   "start": 1016.6,
+   "duration": 4.72
+  },
+  {
+   "text": "identity-related services like password",
+   "start": 1018.44,
+   "duration": 6.84
+  },
+  {
+   "text": "wallets, Okta, and CrowdStrike.",
+   "start": 1021.32,
+   "duration": 5.999
+  },
+  {
+   "text": "My dear students, if this sound a bit",
+   "start": 1025.28,
+   "duration": 4.08
+  },
+  {
+   "text": "Greek to you, please do not worry as we",
+   "start": 1027.319,
+   "duration": 5.401
+  },
+  {
+   "text": "will uh be covering all these uh",
+   "start": 1029.36,
+   "duration": 6.28
+  },
+  {
+   "text": "in our upcoming sessions. And I think uh",
+   "start": 1032.72,
+   "duration": 4.28
+  },
+  {
+   "text": "I will cover at least five to six",
+   "start": 1035.64,
+   "duration": 3.12
+  },
+  {
+   "text": "different MCP servers which I have named",
+   "start": 1037.0,
+   "duration": 3.319
+  },
+  {
+   "text": "over here.",
+   "start": 1038.76,
+   "duration": 3.16
+  },
+  {
+   "text": "Well, the third component",
+   "start": 1040.319,
+   "duration": 4.481
+  },
+  {
+   "text": "is the context management, also called",
+   "start": 1041.92,
+   "duration": 5.159
+  },
+  {
+   "text": "the working memory, and this is shown in",
+   "start": 1044.8,
+   "duration": 4.88
+  },
+  {
+   "text": "green at the top right.",
+   "start": 1047.079,
+   "duration": 4.481
+  },
+  {
+   "text": "And this helps the agent keep track of",
+   "start": 1049.68,
+   "duration": 4.56
+  },
+  {
+   "text": "what it knows during a session.",
+   "start": 1051.56,
+   "duration": 5.52
+  },
+  {
+   "text": "Claude Code uses four mechanisms, namely",
+   "start": 1054.24,
+   "duration": 4.8
+  },
+  {
+   "text": "code base indexing,",
+   "start": 1057.08,
+   "duration": 3.8
+  },
+  {
+   "text": "at mentions,",
+   "start": 1059.04,
+   "duration": 4.6
+  },
+  {
+   "text": "conversation history, and the claude.md",
+   "start": 1060.88,
+   "duration": 4.32
+  },
+  {
+   "text": "file.",
+   "start": 1063.64,
+   "duration": 3.48
+  },
+  {
+   "text": "More on this in in in the upcoming",
+   "start": 1065.2,
+   "duration": 5.12
+  },
+  {
+   "text": "sessions. So, you have a fair idea.",
+   "start": 1067.12,
+   "duration": 4.84
+  },
+  {
+   "text": "Well, finally, the fourth component, the",
+   "start": 1070.32,
+   "duration": 3.92
+  },
+  {
+   "text": "last component, is HITL, human in the",
+   "start": 1071.96,
+   "duration": 3.36
+  },
+  {
+   "text": "loop,",
+   "start": 1074.24,
+   "duration": 2.64
+  },
+  {
+   "text": "and you can see all the arrows",
+   "start": 1075.32,
+   "duration": 3.0
+  },
+  {
+   "text": "connecting the above-mentioned",
+   "start": 1076.88,
+   "duration": 4.44
+  },
+  {
+   "text": "components with uh, the human shows that",
+   "start": 1078.32,
+   "duration": 5.8
+  },
+  {
+   "text": "this developer is always in the feedback",
+   "start": 1081.32,
+   "duration": 4.48
+  },
+  {
+   "text": "cycle.",
+   "start": 1084.12,
+   "duration": 3.2
+  },
+  {
+   "text": "The human provides goals and",
+   "start": 1085.8,
+   "duration": 3.28
+  },
+  {
+   "text": "instructions,",
+   "start": 1087.32,
+   "duration": 4.4
+  },
+  {
+   "text": "review the outputs,",
+   "start": 1089.08,
+   "duration": 5.92
+  },
+  {
+   "text": "and give decisions, maybe approves or",
+   "start": 1091.72,
+   "duration": 5.36
+  },
+  {
+   "text": "reject actions,",
+   "start": 1095.0,
+   "duration": 3.6
+  },
+  {
+   "text": "and provides feedbacks and",
+   "start": 1097.08,
+   "duration": 4.16
+  },
+  {
+   "text": "clarifications.",
+   "start": 1098.6,
+   "duration": 4.96
+  },
+  {
+   "text": "So, we can say that agents can take",
+   "start": 1101.24,
+   "duration": 3.76
+  },
+  {
+   "text": "initiative,",
+   "start": 1103.56,
+   "duration": 4.56
+  },
+  {
+   "text": "but human stay in control at the key",
+   "start": 1105.0,
+   "duration": 5.84
+  },
+  {
+   "text": "checkpoints.",
+   "start": 1108.12,
+   "duration": 2.72
+  },
+  {
+   "text": "Okay, my dear students, uh, before",
+   "start": 1112.88,
+   "duration": 2.88
+  },
+  {
+   "text": "closing today's session, let me give you",
+   "start": 1114.28,
+   "duration": 3.72
+  },
+  {
+   "text": "a quick tour of, uh, some famous AI",
+   "start": 1115.76,
+   "duration": 5.16
+  },
+  {
+   "text": "coding platforms and agents that I think",
+   "start": 1118.0,
+   "duration": 4.6
+  },
+  {
+   "text": "every developer should know about in",
+   "start": 1120.92,
+   "duration": 4.68
+  },
+  {
+   "text": "2026.",
+   "start": 1122.6,
+   "duration": 3.0
+  },
+  {
+   "text": "Let me change the pointer type so that I",
+   "start": 1127.8,
+   "duration": 3.24
+  },
+  {
+   "text": "can click.",
+   "start": 1129.76,
+   "duration": 3.08
+  },
+  {
+   "text": "Uh, let me start with Anthropic Claude",
+   "start": 1131.04,
+   "duration": 2.778
+  },
+  {
+   "text": "Code,",
+   "start": 1132.84,
+   "duration": 2.998
+  },
+  {
+   "text": ">> [snorts]",
+   "start": 1133.818,
+   "duration": 2.02
+  },
+  {
+   "text": ">> uh, which to me is the gold standard of",
+   "start": 1137.92,
+   "duration": 6.04
+  },
+  {
+   "text": "terminal-based agentic coding.",
+   "start": 1140.08,
+   "duration": 3.88
+  },
+  {
+   "text": "Uh, you can use Claude Code, uh, using,",
+   "start": 1144.76,
+   "duration": 6.36
+  },
+  {
+   "text": "uh, the Claude, uh, desktop,",
+   "start": 1147.12,
+   "duration": 4.0
+  },
+  {
+   "text": "which is shown over here.",
+   "start": 1151.16,
+   "duration": 5.36
+  },
+  {
+   "text": "You can access directly Claude code",
+   "start": 1154.12,
+   "duration": 5.56
+  },
+  {
+   "text": "inside your terminal.",
+   "start": 1156.52,
+   "duration": 4.92
+  },
+  {
+   "text": "Inside your",
+   "start": 1159.68,
+   "duration": 6.08
+  },
+  {
+   "text": "IDE like VS code.",
+   "start": 1161.44,
+   "duration": 4.32
+  },
+  {
+   "text": "Or on the web at claude.ai.",
+   "start": 1166.28,
+   "duration": 5.84
+  },
+  {
+   "text": "And of course,",
+   "start": 1170.76,
+   "duration": 3.48
+  },
+  {
+   "text": "you can integrate",
+   "start": 1172.12,
+   "duration": 4.12
+  },
+  {
+   "text": "it with the cloud-based collaborative",
+   "start": 1174.24,
+   "duration": 7.44
+  },
+  {
+   "text": "platforms like Slack and and GitHub.",
+   "start": 1176.24,
+   "duration": 6.72
+  },
+  {
+   "text": "We'll talk about the entire Claude",
+   "start": 1181.68,
+   "duration": 3.56
+  },
+  {
+   "text": "ecosystem, its installation, and basic",
+   "start": 1182.96,
+   "duration": 4.0
+  },
+  {
+   "text": "usage on the terminal inshallah in our",
+   "start": 1185.24,
+   "duration": 3.4
+  },
+  {
+   "text": "next session. So, let me fall back to",
+   "start": 1186.96,
+   "duration": 4.32
+  },
+  {
+   "text": "the slides.",
+   "start": 1188.64,
+   "duration": 2.64
+  },
+  {
+   "text": "And let me move on to open Claude.",
+   "start": 1192.32,
+   "duration": 4.2
+  },
+  {
+   "text": "Well, uh",
+   "start": 1195.4,
+   "duration": 2.64
+  },
+  {
+   "text": "uh",
+   "start": 1196.52,
+   "duration": 3.28
+  },
+  {
+   "text": "This Claude code",
+   "start": 1198.04,
+   "duration": 4.32
+  },
+  {
+   "text": "has an interesting history.",
+   "start": 1199.8,
+   "duration": 5.6
+  },
+  {
+   "text": "Let me show it to you.",
+   "start": 1202.36,
+   "duration": 3.04
+  },
+  {
+   "text": "How it started.",
+   "start": 1205.64,
+   "duration": 5.08
+  },
+  {
+   "text": "On March 31, 2026 early morning at 4:23",
+   "start": 1207.76,
+   "duration": 4.12
+  },
+  {
+   "text": "a.m.",
+   "start": 1210.72,
+   "duration": 3.8
+  },
+  {
+   "text": "Anthropic accidentally shipped 512,000",
+   "start": 1211.88,
+   "duration": 5.04
+  },
+  {
+   "text": "lines of Claude code's TypeScript source",
+   "start": 1214.52,
+   "duration": 4.76
+  },
+  {
+   "text": "in an npm package.",
+   "start": 1216.92,
+   "duration": 4.36
+  },
+  {
+   "text": "And this Sigred Jin,",
+   "start": 1219.28,
+   "duration": 4.6
+  },
+  {
+   "text": "a Korean developer, did an overnight",
+   "start": 1221.28,
+   "duration": 5.4
+  },
+  {
+   "text": "clean room rewrite in Python using uh",
+   "start": 1223.88,
+   "duration": 4.6
+  },
+  {
+   "text": "OpenAI's Codex",
+   "start": 1226.68,
+   "duration": 4.32
+  },
+  {
+   "text": "by capturing Claude code's architecture",
+   "start": 1228.48,
+   "duration": 4.96
+  },
+  {
+   "text": "and without copying any proprietary",
+   "start": 1231.0,
+   "duration": 3.8
+  },
+  {
+   "text": "source.",
+   "start": 1233.44,
+   "duration": 3.36
+  },
+  {
+   "text": "And he released it as",
+   "start": 1234.8,
+   "duration": 4.28
+  },
+  {
+   "text": "Claude code.",
+   "start": 1236.8,
+   "duration": 4.52
+  },
+  {
+   "text": "And Claude code",
+   "start": 1239.08,
+   "duration": 4.8
+  },
+  {
+   "text": "hit 100,000 GitHub stars in under 24",
+   "start": 1241.32,
+   "duration": 4.52
+  },
+  {
+   "text": "hours and became the fastest growing",
+   "start": 1243.88,
+   "duration": 7.0
+  },
+  {
+   "text": "repository in in in GitHub's history.",
+   "start": 1245.84,
+   "duration": 5.04
+  },
+  {
+   "text": ">> [snorts]",
+   "start": 1254.339,
+   "duration": 2.02
+  },
+  {
+   "text": ">> Uh and if you are a Python developer, my",
+   "start": 1256.8,
+   "duration": 3.28
+  },
+  {
+   "text": "dear students, you can use this pip",
+   "start": 1258.52,
+   "duration": 2.8
+  },
+  {
+   "text": "install",
+   "start": 1260.08,
+   "duration": 2.72
+  },
+  {
+   "text": "uh command.",
+   "start": 1261.32,
+   "duration": 3.84
+  },
+  {
+   "text": "And since Claude code has a Rust version",
+   "start": 1262.8,
+   "duration": 6.0
+  },
+  {
+   "text": "as well, so you can use cargo install.",
+   "start": 1265.16,
+   "duration": 6.12
+  },
+  {
+   "text": "Or, you can even uh clone the repository",
+   "start": 1268.8,
+   "duration": 5.8
+  },
+  {
+   "text": "and build it at your own.",
+   "start": 1271.28,
+   "duration": 4.96
+  },
+  {
+   "text": "I think that is enough. Let me fall back",
+   "start": 1274.6,
+   "duration": 3.92
+  },
+  {
+   "text": "and move on to the next, that is",
+   "start": 1276.24,
+   "duration": 6.04
+  },
+  {
+   "text": "OpenAI Codex.",
+   "start": 1278.52,
+   "duration": 3.76
+  },
+  {
+   "text": "Oh, well, uh it is a cloud-based agent",
+   "start": 1283.64,
+   "duration": 6.44
+  },
+  {
+   "text": "that runs in a sandbox virtual machine.",
+   "start": 1286.2,
+   "duration": 6.6
+  },
+  {
+   "text": "It is powered by Codex 1, a version of",
+   "start": 1290.08,
+   "duration": 4.92
+  },
+  {
+   "text": "O3 reasoning model.",
+   "start": 1292.8,
+   "duration": 4.52
+  },
+  {
+   "text": "And my dear students, if uh",
+   "start": 1295.0,
+   "duration": 4.36
+  },
+  {
+   "text": "you are a ChatGPT Pro, business, or",
+   "start": 1297.32,
+   "duration": 3.64
+  },
+  {
+   "text": "enterprise user, you can access this",
+   "start": 1299.36,
+   "duration": 3.76
+  },
+  {
+   "text": "Codex using the sidebar of ChatGPT.",
+   "start": 1300.96,
+   "duration": 3.88
+  },
+  {
+   "text": "Please make time and go through this",
+   "start": 1303.12,
+   "duration": 3.72
+  },
+  {
+   "text": "page for further details. And let me",
+   "start": 1304.84,
+   "duration": 3.72
+  },
+  {
+   "text": "fall back to slides to discuss the next",
+   "start": 1306.84,
+   "duration": 3.16
+  },
+  {
+   "text": "agent in line.",
+   "start": 1308.56,
+   "duration": 4.72
+  },
+  {
+   "text": "And that is OpenCode.",
+   "start": 1310.0,
+   "duration": 3.28
+  },
+  {
+   "text": "OpenCode is fully open-source terminal",
+   "start": 1314.48,
+   "duration": 5.44
+  },
+  {
+   "text": "native AI coding agent",
+   "start": 1317.68,
+   "duration": 3.92
+  },
+  {
+   "text": "built in uh",
+   "start": 1319.92,
+   "duration": 3.195
+  },
+  {
+   "text": "Go programming language.",
+   "start": 1321.6,
+   "duration": 2.48
+  },
+  {
+   "text": ">> [clears throat]",
+   "start": 1323.115,
+   "duration": 2.645
+  },
+  {
+   "text": ">> Uh the reason I personally like it is",
+   "start": 1324.08,
+   "duration": 5.08
+  },
+  {
+   "text": "that it supports over 75",
+   "start": 1325.76,
+   "duration": 7.12
+  },
+  {
+   "text": "uh LLM providers like Claude, OpenAI",
+   "start": 1329.16,
+   "duration": 6.48
+  },
+  {
+   "text": "Gemini, Grok, AWS Bedrock, and local",
+   "start": 1332.88,
+   "duration": 5.08
+  },
+  {
+   "text": "models through Ollama.",
+   "start": 1335.64,
+   "duration": 4.52
+  },
+  {
+   "text": "And you can install it using curl, which",
+   "start": 1337.96,
+   "duration": 5.04
+  },
+  {
+   "text": "is a universal shell installer,",
+   "start": 1340.16,
+   "duration": 4.8
+  },
+  {
+   "text": "using npm,",
+   "start": 1343.0,
+   "duration": 5.04
+  },
+  {
+   "text": "which is a Node.js uh package manager,",
+   "start": 1344.96,
+   "duration": 5.6
+  },
+  {
+   "text": "or bun, which is a modern JavaScript",
+   "start": 1348.04,
+   "duration": 5.24
+  },
+  {
+   "text": "runtime package manager.",
+   "start": 1350.56,
+   "duration": 5.0
+  },
+  {
+   "text": "You can also use brew if you are running",
+   "start": 1353.28,
+   "duration": 6.12
+  },
+  {
+   "text": "a macOS like me on your machine.",
+   "start": 1355.56,
+   "duration": 6.36
+  },
+  {
+   "text": "Uh and I think this paru can be used if",
+   "start": 1359.4,
+   "duration": 5.96
+  },
+  {
+   "text": "you are on Arch Linux.",
+   "start": 1361.92,
+   "duration": 3.44
+  },
+  {
+   "text": "Uh so, the OpenCode uh repo of GitHub",
+   "start": 1366.24,
+   "duration": 6.12
+  },
+  {
+   "text": "has over 160,000",
+   "start": 1372.8,
+   "duration": 4.52
+  },
+  {
+   "text": "stars,",
+   "start": 1375.68,
+   "duration": 4.96
+  },
+  {
+   "text": "900 contributors with over 13,000",
+   "start": 1377.32,
+   "duration": 5.84
+  },
+  {
+   "text": "commits.",
+   "start": 1380.64,
+   "duration": 6.0
+  },
+  {
+   "text": "Please uh do go through with these FAQs",
+   "start": 1383.16,
+   "duration": 6.12
+  },
+  {
+   "text": "at your own time and let me fall back to",
+   "start": 1386.64,
+   "duration": 4.72
+  },
+  {
+   "text": "the slides again.",
+   "start": 1389.28,
+   "duration": 4.2
+  },
+  {
+   "text": "And let me click this",
+   "start": 1391.36,
+   "duration": 4.76
+  },
+  {
+   "text": "pie now.",
+   "start": 1393.48,
+   "duration": 2.64
+  },
+  {
+   "text": "Well, pie is a minimal terminal coding",
+   "start": 1397.04,
+   "duration": 6.0
+  },
+  {
+   "text": "harness with only four built-in tools as",
+   "start": 1400.08,
+   "duration": 4.92
+  },
+  {
+   "text": "if I know that is read, write, edit, and",
+   "start": 1403.04,
+   "duration": 3.6
+  },
+  {
+   "text": "bash.",
+   "start": 1405.0,
+   "duration": 4.2
+  },
+  {
+   "text": "Plus a system prompt of just around 300",
+   "start": 1406.64,
+   "duration": 3.92
+  },
+  {
+   "text": "words.",
+   "start": 1409.2,
+   "duration": 4.16
+  },
+  {
+   "text": "And this makes pie one of the leanest",
+   "start": 1410.56,
+   "duration": 5.44
+  },
+  {
+   "text": "coding agents you can run.",
+   "start": 1413.36,
+   "duration": 6.0
+  },
+  {
+   "text": "You can install pie using curl",
+   "start": 1416.0,
+   "duration": 6.36
+  },
+  {
+   "text": "or Windows PowerShell",
+   "start": 1419.36,
+   "duration": 7.04
+  },
+  {
+   "text": "NPM or this PNPM, which is the efficient",
+   "start": 1422.36,
+   "duration": 6.84
+  },
+  {
+   "text": "alternative to NPM.",
+   "start": 1426.4,
+   "duration": 5.92
+  },
+  {
+   "text": "And you can also use bun.",
+   "start": 1429.2,
+   "duration": 3.12
+  },
+  {
+   "text": "Well,",
+   "start": 1433.48,
+   "duration": 5.24
+  },
+  {
+   "text": "please read this page Y pie.",
+   "start": 1434.4,
+   "duration": 7.04
+  },
+  {
+   "text": "The 15 plus providers and hundreds of",
+   "start": 1438.72,
+   "duration": 6.16
+  },
+  {
+   "text": "models it support.",
+   "start": 1441.44,
+   "duration": 3.44
+  },
+  {
+   "text": "And this context engineering describes",
+   "start": 1444.96,
+   "duration": 4.2
+  },
+  {
+   "text": "what goes into pie's context window and",
+   "start": 1447.08,
+   "duration": 5.12
+  },
+  {
+   "text": "how it is managed.",
+   "start": 1449.16,
+   "duration": 3.04
+  },
+  {
+   "text": "Don't worry, we will understand all",
+   "start": 1452.48,
+   "duration": 3.64
+  },
+  {
+   "text": "these concepts with hands-on practice in",
+   "start": 1453.76,
+   "duration": 3.88
+  },
+  {
+   "text": "our next sessions while working with",
+   "start": 1456.12,
+   "duration": 4.28
+  },
+  {
+   "text": "Claude code.",
+   "start": 1457.64,
+   "duration": 2.76
+  },
+  {
+   "text": "Okay, so let me click this models over",
+   "start": 1462.92,
+   "duration": 5.72
+  },
+  {
+   "text": "here if you can see this.",
+   "start": 1465.32,
+   "duration": 3.32
+  },
+  {
+   "text": "Uh so, here is the list of around I",
+   "start": 1470.36,
+   "duration": 5.8
+  },
+  {
+   "text": "think 931",
+   "start": 1472.76,
+   "duration": 4.4
+  },
+  {
+   "text": "uh",
+   "start": 1476.16,
+   "duration": 4.96
+  },
+  {
+   "text": "supported LLMs with their context window",
+   "start": 1477.16,
+   "duration": 7.28
+  },
+  {
+   "text": "size, the cost in dollars per 1 million",
+   "start": 1481.12,
+   "duration": 7.04
+  },
+  {
+   "text": "tokens for input, output, and cache",
+   "start": 1484.44,
+   "duration": 6.08
+  },
+  {
+   "text": "read-write. You can see the costing and",
+   "start": 1488.16,
+   "duration": 3.88
+  },
+  {
+   "text": "you can find out the",
+   "start": 1490.52,
+   "duration": 3.72
+  },
+  {
+   "text": "free models as well or very cheap models",
+   "start": 1492.04,
+   "duration": 4.56
+  },
+  {
+   "text": "as well in this list.",
+   "start": 1494.24,
+   "duration": 5.2
+  },
+  {
+   "text": "Okay, so let's fall back.",
+   "start": 1496.6,
+   "duration": 6.52
+  },
+  {
+   "text": "Let me move on to the next agent on the",
+   "start": 1499.44,
+   "duration": 7.24
+  },
+  {
+   "text": "list, that is Hermes.",
+   "start": 1503.12,
+   "duration": 3.56
+  },
+  {
+   "text": "Well,",
+   "start": 1508.28,
+   "duration": 1.56
+  },
+  {
+   "text": "uh",
+   "start": 1509.24,
+   "duration": 2.52
+  },
+  {
+   "text": "this is also an open-source AI agent",
+   "start": 1509.84,
+   "duration": 5.16
+  },
+  {
+   "text": "released in February 2026.",
+   "start": 1511.76,
+   "duration": 3.92
+  },
+  {
+   "text": "Uh",
+   "start": 1515.0,
+   "duration": 3.28
+  },
+  {
+   "text": "this Hermes is not strictly a coding",
+   "start": 1515.68,
+   "duration": 5.44
+  },
+  {
+   "text": "copilot, uh rather a self-hosted",
+   "start": 1518.28,
+   "duration": 5.68
+  },
+  {
+   "text": "autonomous AI agent that lives on your",
+   "start": 1521.12,
+   "duration": 4.88
+  },
+  {
+   "text": "own server 24/7",
+   "start": 1523.96,
+   "duration": 5.12
+  },
+  {
+   "text": "and gets smarter the more you use it.",
+   "start": 1526.0,
+   "duration": 5.84
+  },
+  {
+   "text": "Uh that is why it is called the AI agent",
+   "start": 1529.08,
+   "duration": 5.16
+  },
+  {
+   "text": "that grows with you.",
+   "start": 1531.84,
+   "duration": 4.52
+  },
+  {
+   "text": "Uh please do go through uh with this",
+   "start": 1534.24,
+   "duration": 4.36
+  },
+  {
+   "text": "page and",
+   "start": 1536.36,
+   "duration": 4.8
+  },
+  {
+   "text": "at the end, I think",
+   "start": 1538.6,
+   "duration": 4.24
+  },
+  {
+   "text": "over here we have",
+   "start": 1541.16,
+   "duration": 3.36
+  },
+  {
+   "text": "the steps or commands to install it on",
+   "start": 1542.84,
+   "duration": 3.76
+  },
+  {
+   "text": "Linux and Mac OS.",
+   "start": 1544.52,
+   "duration": 3.8
+  },
+  {
+   "text": "Uh well, till date its native Windows",
+   "start": 1546.6,
+   "duration": 3.6
+  },
+  {
+   "text": "support is experimental.",
+   "start": 1548.32,
+   "duration": 3.8
+  },
+  {
+   "text": "However, uh if you are a Windows user,",
+   "start": 1550.2,
+   "duration": 4.32
+  },
+  {
+   "text": "you can use it using WSL 2, that is",
+   "start": 1552.12,
+   "duration": 4.2
+  },
+  {
+   "text": "Windows Subsystem for Linux.",
+   "start": 1554.52,
+   "duration": 4.8
+  },
+  {
+   "text": "Let me fall back to slides.",
+   "start": 1556.32,
+   "duration": 3.0
+  },
+  {
+   "text": "And the next coding agent on the list is",
+   "start": 1559.68,
+   "duration": 3.4
+  },
+  {
+   "text": "the famous",
+   "start": 1561.44,
+   "duration": 4.56
+  },
+  {
+   "text": "GitHub Copilot.",
+   "start": 1563.08,
+   "duration": 2.92
+  },
+  {
+   "text": "Uh",
+   "start": 1568.2,
+   "duration": 3.64
+  },
+  {
+   "text": "please do go through with this page as",
+   "start": 1569.76,
+   "duration": 4.44
+  },
+  {
+   "text": "well.",
+   "start": 1571.84,
+   "duration": 2.36
+  },
+  {
+   "text": "This Copilot has",
+   "start": 1574.96,
+   "duration": 3.36
+  },
+  {
+   "text": "the free",
+   "start": 1579.2,
+   "duration": 3.2
+  },
+  {
+   "text": "pro and pro plus subscription plans for",
+   "start": 1580.48,
+   "duration": 3.64
+  },
+  {
+   "text": "individuals.",
+   "start": 1582.4,
+   "duration": 2.8
+  },
+  {
+   "text": "Uh this",
+   "start": 1584.12,
+   "duration": 3.6
+  },
+  {
+   "text": "pro plan that cost $10 per user per",
+   "start": 1585.2,
+   "duration": 5.52
+  },
+  {
+   "text": "month is the most popular.",
+   "start": 1587.72,
+   "duration": 5.36
+  },
+  {
+   "text": "And finally, this uh uh GitHub Copilot",
+   "start": 1590.72,
+   "duration": 4.12
+  },
+  {
+   "text": "is available on your favorite platforms",
+   "start": 1593.08,
+   "duration": 4.88
+  },
+  {
+   "text": "like GitHub, VS Code,",
+   "start": 1594.84,
+   "duration": 6.96
+  },
+  {
+   "text": "Visual Studio, Xcode, JetBrains IDEs",
+   "start": 1597.96,
+   "duration": 6.72
+  },
+  {
+   "text": "like PyCharm, IntelliJ IDEA, and",
+   "start": 1601.8,
+   "duration": 4.76
+  },
+  {
+   "text": "WebStorm, and so on.",
+   "start": 1604.68,
+   "duration": 5.08
+  },
+  {
+   "text": "So, let me fall back to slides again.",
+   "start": 1606.56,
+   "duration": 3.2
+  },
+  {
+   "text": "Well, uh my dear students, Windswept uh",
+   "start": 1611.32,
+   "duration": 5.28
+  },
+  {
+   "text": "Windswept is not just a coding agent",
+   "start": 1614.08,
+   "duration": 5.64
+  },
+  {
+   "text": "rather an IDE with an AI native code",
+   "start": 1616.6,
+   "duration": 5.56
+  },
+  {
+   "text": "editor.",
+   "start": 1619.72,
+   "duration": 2.44
+  },
+  {
+   "text": "Okay.",
+   "start": 1627.88,
+   "duration": 3.143
+  },
+  {
+   "text": ">> [clears throat]",
+   "start": 1629.003,
+   "duration": 2.02
+  },
+  {
+   "text": ">> Uh you can think of it like uh VS code,",
+   "start": 1632.08,
+   "duration": 4.6
+  },
+  {
+   "text": "but rebuilt from ground up with AI",
+   "start": 1634.64,
+   "duration": 4.0
+  },
+  {
+   "text": "agents at the core where with the",
+   "start": 1636.68,
+   "duration": 4.56
+  },
+  {
+   "text": "Cascade handles your local work and this",
+   "start": 1638.64,
+   "duration": 6.32
+  },
+  {
+   "text": "Devin handles your cloud work.",
+   "start": 1641.24,
+   "duration": 3.72
+  },
+  {
+   "text": "Devin uh is actually it's autonomous",
+   "start": 1645.84,
+   "duration": 5.68
+  },
+  {
+   "text": "cloud agent that delegates complex tasks",
+   "start": 1648.36,
+   "duration": 5.12
+  },
+  {
+   "text": "like uh debugging, testing, and",
+   "start": 1651.52,
+   "duration": 4.6
+  },
+  {
+   "text": "deployment to to Devin and you can keep",
+   "start": 1653.48,
+   "duration": 4.24
+  },
+  {
+   "text": "coding locally or even close your laptop",
+   "start": 1656.12,
+   "duration": 4.44
+  },
+  {
+   "text": "and come back later.",
+   "start": 1657.72,
+   "duration": 2.84
+  },
+  {
+   "text": "Uh you can think of it as one editor",
+   "start": 1665.2,
+   "duration": 3.92
+  },
+  {
+   "text": "with unlimited superpower.",
+   "start": 1666.84,
+   "duration": 5.36
+  },
+  {
+   "text": "Like MCP support, lint fixing, drag-drop",
+   "start": 1669.12,
+   "duration": 5.32
+  },
+  {
+   "text": "images, agent command center, and",
+   "start": 1672.2,
+   "duration": 3.88
+  },
+  {
+   "text": "spaces.",
+   "start": 1674.44,
+   "duration": 3.36
+  },
+  {
+   "text": "Okay.",
+   "start": 1676.08,
+   "duration": 4.36
+  },
+  {
+   "text": "So, last one in our list is",
+   "start": 1677.8,
+   "duration": 6.72
+  },
+  {
+   "text": "uh Cursor built by AnySphere.",
+   "start": 1680.44,
+   "duration": 4.08
+  },
+  {
+   "text": "Uh like Windswept, Cursor is also an IDE",
+   "start": 1687.24,
+   "duration": 4.88
+  },
+  {
+   "text": "with powerful coding agents baked in.",
+   "start": 1689.32,
+   "duration": 5.48
+  },
+  {
+   "text": "Uh and in in in the agent mode, I think",
+   "start": 1692.12,
+   "duration": 4.04
+  },
+  {
+   "text": "uh uh uh",
+   "start": 1694.8,
+   "duration": 3.68
+  },
+  {
+   "text": "it it takes the task description, plans",
+   "start": 1696.16,
+   "duration": 4.08
+  },
+  {
+   "text": "it out, reads the relevant files as",
+   "start": 1698.48,
+   "duration": 4.04
+  },
+  {
+   "text": "context, make multi-file edits, runs",
+   "start": 1700.24,
+   "duration": 3.8
+  },
+  {
+   "text": "terminal commands, watches the test",
+   "start": 1702.52,
+   "duration": 3.64
+  },
+  {
+   "text": "results, and iterates until the job is",
+   "start": 1704.04,
+   "duration": 4.08
+  },
+  {
+   "text": "done.",
+   "start": 1706.16,
+   "duration": 2.72
+  },
+  {
+   "text": "Uh",
+   "start": 1708.12,
+   "duration": 2.28
+  },
+  {
+   "text": "you can pick what underlying model",
+   "start": 1708.88,
+   "duration": 4.48
+  },
+  {
+   "text": "powers it. Uh you can use the Composer",
+   "start": 1710.4,
+   "duration": 5.08
+  },
+  {
+   "text": "2.5 that is trained by AnySphere",
+   "start": 1713.36,
+   "duration": 4.72
+  },
+  {
+   "text": "specifically for coding. You can use",
+   "start": 1715.48,
+   "duration": 5.64
+  },
+  {
+   "text": "OpenAI's GPT-5.5, Claude Opus 4.7, or",
+   "start": 1718.08,
+   "duration": 4.8
+  },
+  {
+   "text": "maybe 4.8 with it.",
+   "start": 1721.12,
+   "duration": 5.52
+  },
+  {
+   "text": "Gemini 3.1 Pro, or maybe Grok 4.3. Uh",
+   "start": 1722.88,
+   "duration": 5.92
+  },
+  {
+   "text": "please go through with this page.",
+   "start": 1726.64,
+   "duration": 3.6
+  },
+  {
+   "text": "It's very informative and let me fall",
+   "start": 1728.8,
+   "duration": 3.8
+  },
+  {
+   "text": "back.",
+   "start": 1730.24,
+   "duration": 2.36
+  },
+  {
+   "text": "Uh I think this is enough. This is",
+   "start": 1733.28,
+   "duration": 3.88
+  },
+  {
+   "text": "enough kickstart with an abstract level",
+   "start": 1735.48,
+   "duration": 3.52
+  },
+  {
+   "text": "overview of different AI-powered agentic",
+   "start": 1737.16,
+   "duration": 3.6
+  },
+  {
+   "text": "coding platforms.",
+   "start": 1739.0,
+   "duration": 2.88
+  },
+  {
+   "text": "Inshallah, in the next session we will",
+   "start": 1740.76,
+   "duration": 2.52
+  },
+  {
+   "text": "start with a detailed discussion of",
+   "start": 1741.88,
+   "duration": 3.36
+  },
+  {
+   "text": "cloud ecosystem.",
+   "start": 1743.28,
+   "duration": 3.44
+  },
+  {
+   "text": "We will make our hands dirty to install",
+   "start": 1745.24,
+   "duration": 2.88
+  },
+  {
+   "text": "cloud code and will interact with the",
+   "start": 1746.72,
+   "duration": 3.4
+  },
+  {
+   "text": "agent via terminal.",
+   "start": 1748.12,
+   "duration": 3.36
+  },
+  {
+   "text": "I will also show you practically as to",
+   "start": 1750.12,
+   "duration": 2.96
+  },
+  {
+   "text": "how you can run cloud code using Ollama",
+   "start": 1751.48,
+   "duration": 3.08
+  },
+  {
+   "text": "with different closed as well as",
+   "start": 1753.08,
+   "duration": 3.32
+  },
+  {
+   "text": "open-source models running as the brain",
+   "start": 1754.56,
+   "duration": 3.88
+  },
+  {
+   "text": "of the agent, cloud-hosted as well as",
+   "start": 1756.4,
+   "duration": 4.2
+  },
+  {
+   "text": "models running on your local machine.",
+   "start": 1758.44,
+   "duration": 4.0
+  },
+  {
+   "text": "So, till then,",
+   "start": 1760.6,
+   "duration": 4.36
+  },
+  {
+   "text": "stay tuned, happy learning, and Allah",
+   "start": 1762.44,
+   "duration": 5.0
+  },
+  {
+   "text": "Hafiz.",
+   "start": 1764.96,
+   "duration": 2.48
+  }
+ ]
+}
