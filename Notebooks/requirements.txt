@@ -168,6 +168,7 @@ chromadb==1.5.8
     #   langchain-chroma
 click==8.1.8
     # via
+    #   ddgs
     #   deepeval
     #   duckduckgo-search
     #   geomet
@@ -248,6 +249,8 @@ datasets==4.8.5
     #   trl
     #   unsloth
     #   unsloth-zoo
+ddgs==9.16.1
+    # via genai-course
 debugpy==1.8.20
     # via ipykernel
 decorator==5.2.1
@@ -826,6 +829,7 @@ lm-eval==0.4.13
 lxml==6.1.0
     # via
     #   arxiv
+    #   ddgs
     #   doclang
     #   duckduckgo-search
     #   python-docx
@@ -1271,8 +1275,10 @@ preshed==3.0.13
     # via
     #   spacy
     #   thinc
-primp==1.2.3
-    # via duckduckgo-search
+primp==2.0.2
+    # via
+    #   ddgs
+    #   duckduckgo-search
 prometheus-client==0.26.0
     # via jupyter-server
 prompt-toolkit==3.0.52
