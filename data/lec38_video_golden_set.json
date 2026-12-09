@@ -1,0 +1,113 @@
+[
+  {
+    "question": "How many parts does the course have?",
+    "kind": "one chunk",
+    "reference": "10 parts (sessions).",
+    "relevant": {
+      "00:29": 2,
+      "04:51": 1
+    }
+  },
+  {
+    "question": "Which vulnerabilities does the sign-up web app of part four have?",
+    "kind": "one chunk",
+    "reference": "SQL injection, cross-site scripting, session hijacking, weak password storage and cross-site request forgery.",
+    "relevant": {
+      "02:55": 2,
+      "02:27": 1
+    }
+  },
+  {
+    "question": "What is vibe coding, and who introduced the term?",
+    "kind": "spread",
+    "reference": "Andrej Karpathy introduced it in 2025: a developer prompts an AI to generate software without understanding the requirements or the architecture and without an engineering process; the developer looks only at the running app, gives feedback, and repeats.",
+    "relevant": {
+      "06:47": 2,
+      "07:16": 2,
+      "07:42": 1
+    }
+  },
+  {
+    "question": "What are the limitations of vibe coding?",
+    "kind": "misheard words",
+    "reference": "It fails in multi-team development, has architectural inconsistencies, is not scalable, and produces insecure, vulnerable code: it optimizes for speed of code generation, not for collaboration, reliability, maintainability and scalability.",
+    "relevant": {
+      "08:11": 2,
+      "07:42": 1
+    }
+  },
+  {
+    "question": "What is a PRD, and which questions does it answer?",
+    "kind": "spread",
+    "reference": "The product requirement document: one per project, it answers the what and the why: what we build, what problem it solves, the requirements, the end users, the acceptance criteria and success metrics, must-have versus nice-to-have features. It has no technical detail.",
+    "relevant": {
+      "09:41": 2,
+      "10:11": 2,
+      "10:41": 2
+    }
+  },
+  {
+    "question": "Which feature specification documents are shown for user authentication?",
+    "kind": "one chunk",
+    "reference": "Five: sign-up flow, login flow, password reset, session management and logout.",
+    "relevant": {
+      "12:36": 2,
+      "12:07": 1
+    }
+  },
+  {
+    "question": "What are the four core components of an agentic AI system?",
+    "kind": "spread",
+    "reference": "The LLM (the brain), tools (the hands), context management (the working memory) and the human in the loop (HITL).",
+    "relevant": {
+      "14:34": 2,
+      "15:32": 2,
+      "16:58": 2,
+      "17:27": 2,
+      "15:03": 1,
+      "15:59": 1,
+      "17:56": 1
+    }
+  },
+  {
+    "question": "What happened when Claude Code's source code leaked?",
+    "kind": "spread",
+    "reference": "On March 31, 2026 Anthropic accidentally shipped 512,000 lines of Claude Code's TypeScript source in an npm package; a Korean developer did an overnight clean-room rewrite in Python with OpenAI's Codex, which hit 100,000 GitHub stars in under 24 hours: the fastest-growing repository in GitHub's history.",
+    "relevant": {
+      "19:55": 2,
+      "20:23": 2
+    }
+  },
+  {
+    "question": "What is Windsurf?",
+    "kind": "misheard words",
+    "reference": "An IDE with an AI-native code editor, like VS Code rebuilt around AI agents: Cascade handles the local work and Devin, an autonomous cloud agent, the cloud work.",
+    "relevant": {
+      "26:54": 2,
+      "27:21": 2,
+      "27:49": 1,
+      "26:20": 1
+    }
+  },
+  {
+    "question": "Which models can be used inside Cursor?",
+    "kind": "one chunk",
+    "reference": "Composer 2.5 (trained by AnySphere for coding), OpenAI's GPT-5.5, Claude Opus 4.7 or 4.8, Gemini 3.1 Pro and Grok 4.3.",
+    "relevant": {
+      "28:18": 2,
+      "27:49": 1
+    }
+  },
+  {
+    "question": "Who developed the Linux kernel?",
+    "kind": "not in the video",
+    "reference": "Not in the video.",
+    "relevant": {}
+  },
+  {
+    "question": "How long is each session of the course?",
+    "kind": "not in the video",
+    "reference": "Not in the video.",
+    "relevant": {}
+  }
+]
