@@ -3,6 +3,9 @@
     "question": "How many parts does the course have?",
     "kind": "one chunk",
     "reference": "The course has 10 parts, called sessions.",
+    "key_points": [
+      "The course has 10 parts, called sessions."
+    ],
     "relevant": {
       "00:29": 2,
       "04:51": 1
@@ -12,6 +15,13 @@
     "question": "Which vulnerabilities does the sign-up web app of part four have?",
     "kind": "one chunk",
     "reference": "The sign-up web app of part four has five vulnerabilities: SQL injection, cross-site scripting, session hijacking, weak password storage and cross-site request forgery.",
+    "key_points": [
+      "The sign-up web app of part four is vulnerable to SQL injection.",
+      "The sign-up web app of part four is vulnerable to cross-site scripting.",
+      "The sign-up web app of part four is vulnerable to session hijacking.",
+      "The sign-up web app of part four has weak password storage.",
+      "The sign-up web app of part four is vulnerable to cross-site request forgery."
+    ],
     "relevant": {
       "02:55": 2,
       "02:27": 1
@@ -21,6 +31,13 @@
     "question": "What is vibe coding, and who introduced the term?",
     "kind": "spread",
     "reference": "Andrej Karpathy introduced the term vibe coding in 2025. In vibe coding, a developer prompts an AI to generate software without understanding the requirements or the architecture, and without an engineering process. In vibe coding, the developer looks only at the running app, gives feedback, and repeats.",
+    "key_points": [
+      "Andrej Karpathy introduced the term vibe coding in 2025.",
+      "In vibe coding, a developer prompts an AI to generate software without understanding the requirements or the architecture.",
+      "In vibe coding, the developer follows no engineering process.",
+      "In vibe coding, the developer looks at the running app, not the code.",
+      "In vibe coding, the developer gives feedback and repeats the loop."
+    ],
     "relevant": {
       "06:47": 2,
       "07:16": 2,
@@ -31,6 +48,13 @@
     "question": "What are the limitations of vibe coding?",
     "kind": "misheard words",
     "reference": "Vibe coding fails in multi-team development. Vibe coding leads to architectural inconsistencies. Vibe coding is not scalable. Vibe coding produces insecure, vulnerable code. Vibe coding optimizes for the speed of code generation, not for collaboration, reliability, maintainability and scalability.",
+    "key_points": [
+      "Vibe coding fails in multi-team development.",
+      "Vibe coding leads to architectural inconsistencies.",
+      "Vibe coding is not scalable.",
+      "Vibe coding produces insecure, vulnerable code.",
+      "Vibe coding optimizes for the speed of code generation, not for collaboration, reliability, maintainability and scalability."
+    ],
     "relevant": {
       "08:11": 2,
       "07:42": 1
@@ -40,6 +64,17 @@
     "question": "What is a PRD, and which questions does it answer?",
     "kind": "spread",
     "reference": "A PRD is the product requirement document, and a project has one PRD. A PRD answers the what and the why: what we build and what problem it solves. A PRD lists the requirements, the end users, the acceptance criteria and the success metrics. A PRD separates must-have features from nice-to-have features. A PRD has no technical detail.",
+    "key_points": [
+      "A PRD is the product requirement document.",
+      "A project has one PRD.",
+      "A PRD answers the what and the why: what we build and what problem it solves.",
+      "A PRD lists the requirements.",
+      "A PRD lists the end users.",
+      "A PRD lists the acceptance criteria.",
+      "A PRD lists the success metrics.",
+      "A PRD separates must-have features from nice-to-have features.",
+      "A PRD has no technical detail."
+    ],
     "relevant": {
       "09:41": 2,
       "10:11": 2,
@@ -50,6 +85,13 @@
     "question": "Which feature specification documents are shown for user authentication?",
     "kind": "one chunk",
     "reference": "Five feature specification documents are shown for user authentication: sign-up flow, login flow, password reset, session management and logout.",
+    "key_points": [
+      "The feature specification documents shown for user authentication include the sign-up flow.",
+      "The feature specification documents shown for user authentication include the login flow.",
+      "The feature specification documents shown for user authentication include password reset.",
+      "The feature specification documents shown for user authentication include session management.",
+      "The feature specification documents shown for user authentication include logout."
+    ],
     "relevant": {
       "12:36": 2,
       "12:07": 1
@@ -59,6 +101,12 @@
     "question": "What are the four core components of an agentic AI system?",
     "kind": "spread",
     "reference": "The four core components of an agentic AI system are the LLM (the brain), tools (the hands), context management (the working memory) and the human in the loop (HITL).",
+    "key_points": [
+      "The LLM, which acts as the brain, is a core component of an agentic AI system.",
+      "Tools, which act as the hands, are a core component of an agentic AI system.",
+      "Context management, also called the working memory, is a core component of an agentic AI system.",
+      "The human in the loop (HITL) is a core component of an agentic AI system."
+    ],
     "relevant": {
       "14:34": 2,
       "15:32": 2,
@@ -73,6 +121,11 @@
     "question": "What happened when Claude Code's source code leaked?",
     "kind": "spread",
     "reference": "On March 31, 2026, Anthropic accidentally shipped 512,000 lines of Claude Code's TypeScript source in an npm package. A Korean developer rewrote the leaked code overnight in Python with OpenAI's Codex. The Python rewrite hit 100,000 GitHub stars in under 24 hours.",
+    "key_points": [
+      "On March 31, 2026, Anthropic accidentally shipped 512,000 lines of Claude Code's TypeScript source in an npm package.",
+      "A Korean developer rewrote Claude Code's leaked code overnight in Python with OpenAI's Codex.",
+      "The Python rewrite of Claude Code's leaked code hit 100,000 GitHub stars in under 24 hours."
+    ],
     "relevant": {
       "19:55": 2,
       "20:23": 2
@@ -82,6 +135,12 @@
     "question": "What is Windsurf?",
     "kind": "misheard words",
     "reference": "Windsurf is an IDE with an AI-native code editor. Windsurf is like VS Code, rebuilt around AI agents. In Windsurf, Cascade handles the local work. In Windsurf, Devin, an autonomous cloud agent, handles the cloud work.",
+    "key_points": [
+      "Windsurf is an IDE with an AI-native code editor.",
+      "Windsurf is like VS Code, rebuilt around AI agents.",
+      "In Windsurf, Cascade handles the local work.",
+      "In Windsurf, Devin, an autonomous cloud agent, handles the cloud work."
+    ],
     "relevant": {
       "26:54": 2,
       "27:21": 2,
@@ -93,6 +152,13 @@
     "question": "Which models can be used inside Cursor?",
     "kind": "one chunk",
     "reference": "Five models can be used inside Cursor: Composer 2.5, which AnySphere trained for coding; OpenAI's GPT-5.5; Claude Opus in version 4.7 or 4.8; Gemini 3.1 Pro; and Grok 4.3.",
+    "key_points": [
+      "Composer 2.5, which AnySphere trained for coding, can be used inside Cursor.",
+      "OpenAI's GPT-5.5 can be used inside Cursor.",
+      "Claude Opus in version 4.7 or 4.8 can be used inside Cursor.",
+      "Gemini 3.1 Pro can be used inside Cursor.",
+      "Grok 4.3 can be used inside Cursor."
+    ],
     "relevant": {
       "28:18": 2,
       "27:49": 1
@@ -102,12 +168,14 @@
     "question": "Who developed the Linux kernel?",
     "kind": "not in the video",
     "reference": "Not in the video.",
+    "key_points": [],
     "relevant": {}
   },
   {
     "question": "How long is each session of the course?",
     "kind": "not in the video",
     "reference": "Not in the video.",
+    "key_points": [],
     "relevant": {}
   }
 ]
