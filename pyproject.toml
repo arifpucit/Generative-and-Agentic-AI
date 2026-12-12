@@ -112,6 +112,12 @@ dependencies = [
     "deepeval>=4.3.7",
     "pymupdf>=2.2",
     "ddgs>=9.16.1",
+    "easyocr>=1.7.2",
+    "clip",
+    "opencv-python>=5.0.0.93",
+    "pillow>=12.2.0",
+    "pyyaml>=6.0.3",
+    "ipython>=9.13.0",
 ]
 
 [tool.uv]
@@ -125,6 +131,7 @@ override-dependencies = ["groq>=1.0.0"]
 torch = [{ index = "pytorch-cu128", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
 torchvision = [{ index = "pytorch-cu128", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
 en-core-web-sm = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" }
+clip = { git = "https://github.com/ultralytics/CLIP.git" }
 
 [[tool.uv.index]]
 name = "pytorch-cu128"

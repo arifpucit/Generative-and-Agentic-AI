@@ -179,6 +179,8 @@ click==8.1.8
     #   typer
     #   unsloth
     #   uvicorn
+clip @ git+https://github.com/ultralytics/CLIP.git@7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40
+    # via genai-course
 cloudpathlib==0.24.0
     # via weasel
 colorama==0.4.6
@@ -321,6 +323,8 @@ duckduckgo-search==8.1.1
     # via genai-course
 durationpy==0.10
     # via kubernetes
+easyocr==1.7.2
+    # via genai-course
 einops==0.8.2 ; platform_machine != 'arm64' or sys_platform != 'darwin'
     # via unsloth-zoo
 email-validator==2.3.0
@@ -389,6 +393,8 @@ fsspec==2026.2.0
     #   gradio-client
     #   huggingface-hub
     #   torch
+ftfy==6.3.1
+    # via clip
 gensim==4.4.0
     # via genai-course
 geomet==1.1.0
@@ -593,6 +599,8 @@ idna==3.20
     #   jsonschema
     #   requests
     #   yarl
+imageio==2.38.2
+    # via scikit-image
 importlib-metadata==8.7.1
     # via
     #   diffusers
@@ -611,6 +619,7 @@ ipykernel==7.2.0
     #   jupyterlab
 ipython==9.13.0
     # via
+    #   genai-course
     #   ipykernel
     #   ipywidgets
 ipython-pygments-lexers==1.1.1
@@ -820,6 +829,8 @@ lark==1.3.1
     # via rfc3987-syntax
 latex2mathml==3.81.1
     # via docling-core
+lazy-loader==0.6
+    # via scikit-image
 llguidance==1.9.1 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via mlx-vlm
 llvmlite==0.47.0
@@ -956,7 +967,10 @@ nest-asyncio==1.6.0
 networkx==3.6.1
     # via
     #   pymupdf
+    #   scikit-image
     #   torch
+ninja==1.13.2
+    # via easyocr
 nltk==3.9.4
     # via
     #   genai-course
@@ -979,11 +993,13 @@ numpy==2.4.4
     #   diffusers
     #   docling-ibm-models
     #   docling-slim
+    #   easyocr
     #   evaluate
     #   faiss-cpu
     #   genai-course
     #   gensim
     #   gradio
+    #   imageio
     #   langchain-chroma
     #   langchain-community
     #   langchain-tests
@@ -1006,6 +1022,7 @@ numpy==2.4.4
     #   rouge-score
     #   sacrebleu
     #   safetensors
+    #   scikit-image
     #   scikit-learn
     #   scipy
     #   sentence-transformers
@@ -1013,6 +1030,7 @@ numpy==2.4.4
     #   soundfile
     #   spacy
     #   thinc
+    #   tifffile
     #   torchvision
     #   transformers
     #   ultralytics
@@ -1092,10 +1110,13 @@ openapi-pydantic==0.6.0
     # via fastmcp-slim
 opencv-python==5.0.0.93
     # via
+    #   genai-course
     #   mlx-vlm
     #   ultralytics
 opencv-python-headless==5.0.0.93
-    # via rapidocr
+    # via
+    #   easyocr
+    #   rapidocr
 openpyxl==3.1.5
     # via
     #   docling-slim
@@ -1183,6 +1204,7 @@ packaging==26.2
     #   jupyterlab-server
     #   langchain-core
     #   langsmith
+    #   lazy-loader
     #   marshmallow
     #   matplotlib
     #   nbconvert
@@ -1193,6 +1215,7 @@ packaging==26.2
     #   pytest
     #   pytest-rerunfailures
     #   safetensors
+    #   scikit-image
     #   spacy
     #   thinc
     #   transformers
@@ -1231,11 +1254,15 @@ pillow==12.2.0
     #   docling-ibm-models
     #   docling-parse
     #   docling-slim
+    #   easyocr
+    #   genai-course
     #   gradio
+    #   imageio
     #   matplotlib
     #   mlx-vlm
     #   python-pptx
     #   rapidocr
+    #   scikit-image
     #   torchvision
     #   ultralytics
     #   unsloth-zoo
@@ -1351,7 +1378,9 @@ pyasn1-modules==0.4.2
 pybase64==1.4.3
     # via chromadb
 pyclipper==1.4.0
-    # via rapidocr
+    # via
+    #   easyocr
+    #   rapidocr
 pycparser==3.0 ; implementation_name != 'PyPy'
     # via cffi
 pydantic==2.13.3
@@ -1493,6 +1522,8 @@ pytest-socket==0.7.0
     # via langchain-tests
 pytest-xdist==3.8.0
     # via deepeval
+python-bidi==0.6.12
+    # via easyocr
 python-dateutil==2.9.0.post0
     # via
     #   arrow
@@ -1558,7 +1589,9 @@ pyyaml==6.0.3
     #   datasets
     #   deepeval
     #   docling-core
+    #   easyocr
     #   fastmcp-slim
+    #   genai-course
     #   gradio
     #   huggingface-hub
     #   jsonschema-path
@@ -1603,6 +1636,7 @@ referencing==0.37.0
     #   jupyter-events
 regex==2026.4.4
     # via
+    #   clip
     #   diffusers
     #   nltk
     #   sacrebleu
@@ -1699,6 +1733,8 @@ safetensors==0.7.0
     #   docling-ibm-models
     #   peft
     #   transformers
+scikit-image==0.26.0
+    # via easyocr
 scikit-learn==1.8.0
     # via
     #   genai-course
@@ -1708,9 +1744,11 @@ scipy==1.17.1
     # via
     #   airllm
     #   docling-slim
+    #   easyocr
     #   genai-course
     #   gensim
     #   mlx-audio
+    #   scikit-image
     #   scikit-learn
     #   sentence-transformers
 semantic-version==2.10.0
@@ -1740,7 +1778,9 @@ setuptools==81.0.0
 sgmllib3k==1.0.0
     # via feedparser
 shapely==2.2.0
-    # via rapidocr
+    # via
+    #   easyocr
+    #   rapidocr
 shellingham==1.5.4
     # via typer
 six==1.17.0
@@ -1842,6 +1882,8 @@ thinc==8.3.13
     # via spacy
 threadpoolctl==3.6.0
     # via scikit-learn
+tifffile==2026.11.26
+    # via scikit-image
 tiktoken==0.12.0
     # via
     #   genai-course
@@ -1863,9 +1905,11 @@ torch==2.11.0 ; sys_platform != 'linux' and sys_platform != 'win32'
     #   accelerate
     #   airllm
     #   bitsandbytes
+    #   clip
     #   cut-cross-entropy
     #   docling-ibm-models
     #   docling-slim
+    #   easyocr
     #   genai-course
     #   peft
     #   safetensors
@@ -1881,9 +1925,11 @@ torch==2.11.0+cu128 ; sys_platform == 'linux' or sys_platform == 'win32'
     #   accelerate
     #   airllm
     #   bitsandbytes
+    #   clip
     #   cut-cross-entropy
     #   docling-ibm-models
     #   docling-slim
+    #   easyocr
     #   genai-course
     #   peft
     #   safetensors
@@ -1898,15 +1944,19 @@ torchao==0.18.0 ; platform_machine != 'arm64' or sys_platform != 'darwin'
     # via unsloth-zoo
 torchvision==0.26.0 ; sys_platform != 'linux' and sys_platform != 'win32'
     # via
+    #   clip
     #   docling-ibm-models
     #   docling-slim
+    #   easyocr
     #   genai-course
     #   ultralytics
     #   unsloth
 torchvision==0.26.0+cu128 ; sys_platform == 'linux' or sys_platform == 'win32'
     # via
+    #   clip
     #   docling-ibm-models
     #   docling-slim
+    #   easyocr
     #   genai-course
     #   ultralytics
     #   unsloth
@@ -1921,6 +1971,7 @@ tqdm==4.67.3
     # via
     #   airllm
     #   chromadb
+    #   clip
     #   datasets
     #   deepeval
     #   docling-slim
@@ -2159,7 +2210,9 @@ watchfiles==1.1.1
 wcmatch==11.2
     # via deepagents
 wcwidth==0.6.0
-    # via prompt-toolkit
+    # via
+    #   ftfy
+    #   prompt-toolkit
 weasel==1.0.0
     # via spacy
 weaviate-client==4.21.0
