@@ -2,6 +2,8 @@
 
 All photos below come from [Wikimedia Commons](https://commons.wikimedia.org) and are used under the licence given by their authors. They were resized (longest side 1280, 640 or 512 pixels); nothing else was changed. Click a file name to see the original page, its full licence and its author.
 
+**One image is not from Wikimedia Commons:** `cv-cameraman.png` (Example 2) is the `camera` test image of [scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.camera), photographed by Lav Varshney, CC0. It is unchanged.
+
 | File in `images/` | Original on Wikimedia Commons | Author | Licence |
 |---|---|---|---|
 | `cv-street-lahore.jpg` | [Lahore Street (7869243).jpg](https://commons.wikimedia.org/wiki/File:Lahore_Street_%287869243%29.jpg) | Guilhem Vellut | CC BY 2.0 |
