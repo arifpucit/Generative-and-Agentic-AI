@@ -1,15 +1,18 @@
 {
-    "name": null,
+  "lc": 1,
+  "type": "constructor",
+  "id": [
+    "langchain",
+    "prompts",
+    "prompt",
+    "PromptTemplate"
+  ],
+  "kwargs": {
     "input_variables": [
-        "user_name"
+      "user_name"
     ],
-    "optional_variables": [],
-    "output_parser": null,
-    "partial_variables": {},
-    "metadata": null,
-    "tags": null,
-    "template": "Greet this person in five languages, one of which should be Urdu. The name of the person is {user_name}",
-    "template_format": "f-string",
-    "validate_template": false,
-    "_type": "prompt"
+    "template": "Greet {user_name} in five languages, one of which should be Urdu. One line per language.",
+    "template_format": "f-string"
+  },
+  "name": "PromptTemplate"
 }

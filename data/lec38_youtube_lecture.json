@@ -1,7 +1,5 @@
 {
  "video_id": "iYRzn1-cAlw",
- "url": "https://www.youtube.com/watch?v=iYRzn1-cAlw",
- "language": "en (auto-generated)",
  "snippets": [
   {
    "text": "Bismillah Rahman Rahim.",
@@ -869,7 +867,7 @@
    "duration": 4.52
   },
   {
-   "text": "there is a 180°",
+   "text": "there is a 180\u00b0",
    "start": 366.0,
    "duration": 3.32
   },
