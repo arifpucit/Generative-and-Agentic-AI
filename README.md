@@ -742,8 +742,7 @@ It is the example external tool that the agents call in Lec_41 and the framework
 3. Go to **API keys** → **Create new secret key**, and copy it immediately.
 4. Paste it into `keys/.env` as `OPENAI_API_KEY=sk-proj-...`
 
-> [!WARNING]
-> A ChatGPT Plus subscription does **not** include API credits: they are billed separately.
+> **Note:** A ChatGPT Plus subscription does **not** include API credits: they are billed separately.
 </details>
 
 <details>
@@ -754,8 +753,7 @@ It is the example external tool that the agents call in Lec_41 and the framework
 3. Go to **Settings → API Keys** → **Create Key**, and copy it immediately.
 4. Paste it into `keys/.env` as `ANTHROPIC_API_KEY=sk-ant-...`
 
-> [!WARNING]
-> A Claude Pro subscription does **not** include API credits: they are billed separately.
+> **Note:** A Claude Pro subscription does **not** include API credits: they are billed separately.
 </details>
 
 <p align="right"><a href="#readme-top">↑ Back to top</a></p>
