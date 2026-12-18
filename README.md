@@ -2,33 +2,47 @@
 
 [![Course](https://img.shields.io/badge/Course-GenAI%20%26%20Agentic%20AI-blue.svg)](http://arifbutt.me/cources)
 [![Notebooks](https://img.shields.io/badge/Notebooks-56-informational.svg)](#-lecture-catalog)
+[![Local models](https://img.shields.io/badge/Local%20open--weight%20models-40%2B-orange.svg)](#-open-weight-models-that-run-on-your-machine)
 [![Python](https://img.shields.io/badge/Python-3.12-yellow.svg)](https://www.python.org/downloads/)
 [![Package Manager](https://img.shields.io/badge/env-uv-purple.svg)](https://github.com/astral-sh/uv)
 [![License](https://img.shields.io/badge/License-Educational-green.svg)](#-license)
 
 The companion repository of the **Generative and Agentic AI** course by Dr. Muhammad Arif Butt (Department of Data Science, University of the Punjab). It contains **56 hands-on Jupyter notebooks** (Lec_00 to Lec_54, plus Lec_11A) that take you from your first API call to a large language model, through the internals of Transformers, fine-tuning and Retrieval-Augmented Generation, all the way to building, securing, deploying and connecting AI agents with MCP, skills, sub-agents, the A2A protocol and agent frameworks.
 
-Every notebook is self-contained, runs top to bottom, and uses **free tiers wherever possible** (Groq, Hugging Face, Google AI Studio, OpenRouter).
+Every notebook is self-contained, runs top to bottom, and uses **free tiers wherever possible** (Groq, Hugging Face, Google AI Studio, OpenRouter). Along the way you also download **more than 40 open-weight models** and run them on your own computer, with no API key and no cost per call.
+
+### 🔭 The Course at a Glance
+
+| | |
+|:--|:--|
+| 📓 **Notebooks** | 56 (Lec_00 to Lec_54, plus Lec_11A), in 11 parts |
+| ☁️ **Models in the cloud** | OpenAI, Anthropic and Google (frontier models); Groq, OpenRouter and Hugging Face (open-weight models) |
+| 💻 **Models on your machine** | 40+ open-weight models for text, vision, audio, video and documents: see the [models table](#-open-weight-models-that-run-on-your-machine) |
+| 🔑 **API keys** | 7 main keys, 5 of them free: see [API Keys](#-api-keys-accounts-and-setup) |
+| 🛠️ **Tools** | Python 3.12, `uv`, Jupyter Lab, Hugging Face, Ollama, Gradio, LangChain, ChromaDB, MCP, Docker |
 
 ---
 
 ## 📑 Table of Contents
 
 1. [What You Will Learn](#-what-you-will-learn)
-2. [Lecture Catalog](#-lecture-catalog)
-3. [Repository Structure](#-repository-structure)
-4. [Prerequisites](#-prerequisites)
-5. [Quick Start (TL;DR)](#-quick-start-tldr)
-6. [Detailed Setup](#-detailed-setup)
-7. [API Keys: Accounts and Setup](#-api-keys-accounts-and-setup)
-8. [Optional Tools for Specific Lectures](#-optional-tools-for-specific-lectures)
-9. [Running the Notebooks on Google Colab](#-running-the-notebooks-on-google-colab)
-10. [Free Tiers, Rate Limits and Shared Servers](#-free-tiers-rate-limits-and-shared-servers)
-11. [Daily Workflow](#-daily-workflow)
-12. [Troubleshooting](#-troubleshooting)
-13. [Learning Approach](#-learning-approach)
-14. [Meet Your Instructor](#-meet-your-instructor)
-15. [License](#-license)
+2. [Cloud or Your Own Machine: Ways to Use a Model](#-cloud-or-your-own-machine-ways-to-use-a-model)
+3. [Lecture Catalog](#-lecture-catalog)
+4. [Open-Weight Models that Run on Your Machine](#-open-weight-models-that-run-on-your-machine)
+5. [Repository Structure](#-repository-structure)
+6. [Prerequisites](#-prerequisites)
+7. [Quick Start (TL;DR)](#-quick-start-tldr)
+8. [Detailed Setup](#-detailed-setup)
+9. [API Keys: Accounts and Setup](#-api-keys-accounts-and-setup)
+10. [Optional Tools for Specific Lectures](#-optional-tools-for-specific-lectures)
+11. [Running the Notebooks on Google Colab](#-running-the-notebooks-on-google-colab)
+12. [Free Tiers, Rate Limits and Shared Servers](#-free-tiers-rate-limits-and-shared-servers)
+13. [Daily Workflow](#-daily-workflow)
+14. [Troubleshooting](#-troubleshooting)
+15. [Learning Approach](#-learning-approach)
+16. [Contributing](#-contributing)
+17. [Meet Your Instructor](#-meet-your-instructor)
+18. [License](#-license)
 
 ---
 
@@ -40,12 +54,12 @@ The course is organized in eleven parts. Each part builds on the previous one.
 |:--:|:--|:--|:--|
 | 0 | Lec_00 | **Lab set-up** | `uv`, the course environment, hardware and library health checks |
 | 1 | Lec_01 – Lec_04 | **Frontier models and prompting** | OpenAI, Anthropic and Google SDKs; prompt and context engineering; prompt injection |
-| 2 | Lec_05 – Lec_12, Lec_11A | **Open-source models and LLM apps** | Colab, Hugging Face Hub, Groq/HF/OpenRouter routers, Ollama, Gradio, HF Spaces, conversational agents, coding agents, `transformers.pipeline()` |
-| 3 | Lec_13 – Lec_15 | **Multi-modality and evaluation** | image, audio and video in and out; metrics, benchmarks and leaderboards |
-| 4 | Lec_16 – Lec_21 | **Under the hood** | tokenization, embeddings, neural network recap, the Transformer architecture, KV cache, MoE, `AutoModel` |
+| 2 | Lec_05 – Lec_12, Lec_11A | **Open-source models and LLM apps** | Colab and Kaggle, Hugging Face Hub, Groq/HF/OpenRouter routers, Ollama, Gradio, HF Spaces, conversational agents, coding agents, `transformers.pipeline()` |
+| 3 | Lec_13 – Lec_15 | **Multi-modality and evaluation** | computer vision from CNNs to vision-language models; audio, speech and video; metrics, benchmarks and leaderboards |
+| 4 | Lec_16 – Lec_21 | **Under the hood** | tokenization, embeddings, neural network recap, the Transformer architecture, self-attention, KV cache, MoE, `AutoModel` |
 | 5 | Lec_22 – Lec_26 | **Fine-tuning** | LoRA, quantization, QLoRA; fine-tuning TinyLlama with PEFT, TRL and Unsloth |
 | 6 | Lec_27 – Lec_29 | **Databases** | SQL, NoSQL and vector databases: MySQL, SQLite, MongoDB, ChromaDB |
-| 7 | Lec_30 – Lec_38 | **LangChain and RAG** | models, prompts, memory, chains, loaders, splitters, vector stores, retrievers; vectorized and vectorless RAG |
+| 7 | Lec_30 – Lec_38 | **LangChain and RAG** | models, prompts, memory, chains, loaders, splitters, vector stores, retrievers; building and evaluating RAG apps |
 | 8 | Lec_39 – Lec_43 | **AI agents and their safety** | from LLM apps to agents, tool calling, ReAct; permissions, guardrails, hooks; sandboxing with containers and microVMs |
 | 9 | Lec_44 – Lec_48 | **Model Context Protocol (MCP)** | MCP in Claude Desktop, MCP concepts, building and deploying MCP servers, MCP clients in Python, deploying an agent as a web service |
 | 10 | Lec_49 – Lec_54 | **Skills, multi-agent systems and frameworks** | agent skills, sub-agents and the A2A protocol; LangChain agents, Deep Agents and the OpenAI Agents SDK |
@@ -69,40 +83,53 @@ flowchart LR
 
 ---
 
+## 🧭 Cloud or Your Own Machine: Ways to Use a Model
+
+Every model in this course is used in one of two places:
+
+- **In the cloud.** The provider runs the model and you call its API with a key. Frontier models (GPT, Claude, Gemini) are used only this way (Lec_01 to Lec_03). Open-weight models can be called this way too, through Groq, OpenRouter or Hugging Face (Lec_07).
+- **On your own machine.** You download an open-weight model's files once and run it yourself: free, private and offline. There are five ways to do it, from "a tool does everything" to "you build the model by hand":
+
+<p align="center"><img src="images/hf-fig-01-readme.png" width="900" alt="Ways to access an open-weights LLM: a cloud provider, then five ways on your own machine"></p>
+
+Lec_08 teaches way 1 (Ollama and llama.cpp), Lec_12 way 2 (`pipeline()`) and an overview of all five, and Lec_21 ways 3 and 4 (Auto classes and the model's own class). Every model that runs on your machine is listed in the [models table](#-open-weight-models-that-run-on-your-machine).
+
+---
+
 ## 📚 Lecture Catalog
 
-All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the API keys a notebook reads from `keys/.env` (see [API Keys](#-api-keys-accounts-and-setup)); a dash means none.
+All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the API keys a notebook reads from `keys/.env` (see [API Keys](#-api-keys-accounts-and-setup)); a dash means none. ² Lec_05 reads its key from the Colab or Kaggle secrets panel, not from `keys/.env`.
 
 ### Part 0 and 1: Set-up, Frontier Models and Prompting
 
 | Lec | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
-| 00 | [Setting up Lab Environment](Notebooks/Lec_00_%28Setting_up_Lab_Environment%29.ipynb) | Jupyter recap, building the course environment with `uv`, hardware check, a 51-library health check, the road from LLM apps to agentic systems | – |
+| 00 | [Setting up Lab Environment](Notebooks/Lec_00_%28Setting_up_Lab_Environment%29.ipynb) | Jupyter recap, installing the tools, building the course environment with `uv`, hardware check, a 109-package health check | – |
 | 01 | [Hello to OpenAI Text-Based Models](Notebooks/Lec_01_%28Hello_to_OpenAI_Text_Based_Models%29.ipynb) | The OpenAI SDK and the `Responses` API, its arguments, hands-on examples | OpenAI |
 | 02 | [Hello to Anthropic Text-Based Models](Notebooks/Lec_02_%28Hello_to_Anthropic_Text_Based_Models%29.ipynb) | The Anthropic SDK and the Claude family of models | Anthropic |
 | 03 | [Hello to Google Text-Based Models](Notebooks/Lec_03_%28Hello_to_Google_Text_Based_Models%29.ipynb) | The Google Gen AI SDK and the Gemini family of models | Google |
-| 04 | [Prompt Engineering and Injection Attacks](Notebooks/Lec_04_%28Prompt_Engineering_Injection_Attacks%29.ipynb) | Prompt and context engineering, prompt templates, zero/one/few-shot, reasoning models, CoT and ToT, anti-hallucination techniques, prompt injection | OpenAI |
+| 04 | [Prompt Engineering and Injection Attacks](Notebooks/Lec_04_%28Prompt_Engineering_Injection_Attacks%29.ipynb) | Prompt and context engineering, prompt templates, zero/one/few-shot, reasoning models, CoT and ToT, anti-hallucination techniques, prompt injection, validating input and output with Pydantic | OpenAI |
 
 ### Part 2: Open-Source Models and LLM Apps
 
 | Lec | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
-| 05 | [A Hello to Google Colab](Notebooks/Lec_05_%28A_Hello_to_Google_Colab%29.ipynb) | GPU platforms, Google Colab, secrets in Colab, opening notebooks from GitHub and Google Drive | – |
+| 05 | [A Hello to Google Colab and Kaggle](Notebooks/Lec_05_%28A_Hello_to_Google_Colab%29.ipynb) | Platforms for running ML/DL code, Google Colab and Kaggle notebooks, secrets on each, free and paid compute compared | OpenAI ² |
 | 06 | [A Walk-Through of the Hugging Face Hub](Notebooks/Lec_06_%28A_Walk_Through_of_Hugging_Face_Hub%29.ipynb) | The Hugging Face ecosystem: models, datasets, Spaces and Buckets | HF |
 | 07 | [Accessing OS LLMs via Groq, HF and OpenAI-Compatible APIs](Notebooks/Lec_07_%28Accessing_OS_LLMs_via_Groq_HF_OpenAI_Inference_API%29.ipynb) | The Hugging Face router, Groq and OpenRouter, with native SDKs and the OpenAI Chat Completions and Responses APIs | Groq, HF, OpenRouter |
 | 08 | [Accessing OS LLMs using Ollama](Notebooks/Lec_08_%28Accessing_OS_LLMs_using_Ollama%29.ipynb) | Local LLM runtimes, Ollama GUI/CLI/API, agent harnesses on Ollama, GGUF and llama.cpp, vLLM and AirLLM, building your own inference server | – |
-| 09 | [Developing LLM Apps using Gradio](Notebooks/Lec_09_%28Developing_LLM_Apps_using_Gradio%29.ipynb) | Gradio components and twelve LLM apps: Q/A bots on files, papers, YouTube transcripts and web pages | Groq, Anthropic |
-| 10 | [Deploying LLM Apps on HF Spaces](Notebooks/Lec_10_%28Deploying_LLM_Apps_on_HF_Spaces%29.ipynb) | Deploying Gradio apps on Hugging Face Spaces and Render; AI-based security apps (traffic, malware and phishing classifiers) | Groq, HF |
-| 11 | [Designing Conversational AI Agents](Notebooks/Lec_11_%28Designing_Conversational_AI_Agents%29.ipynb) | Stateless vs. stateful chatbots with the Chat Completions and Responses APIs, short- and long-term memory | OpenAI |
+| 09 | [Developing LLM Apps using Gradio](Notebooks/Lec_09_%28Developing_LLM_Apps_using_Gradio%29.ipynb) | Gradio components and seven LLM apps on Ollama, Groq and Claude models: Q/A bots on files, papers, YouTube transcripts and web pages | Groq, Anthropic |
+| 10 | [Deploying LLM Apps on HF Spaces](Notebooks/Lec_10_%28Deploying_LLM_Apps_on_HF_Spaces%29.ipynb) | Hugging Face Spaces from the web UI and from Python (free accounts host static Spaces), deploying a Gradio app on Render, AI-based security apps (traffic, malware and phishing classifiers) | Groq, HF |
+| 11 | [Designing Conversational AI Agents](Notebooks/Lec_11_%28Designing_Conversational_AI_Agents%29.ipynb) | Stateless vs. stateful chatbots with the Chat Completions and Responses APIs (OpenAI and Ollama models), short- and long-term memory, the AI recommendation poisoning attack | OpenAI |
 | 11A | [Coding Agents](Notebooks/Lec_11A_%28Coding_Agents%29.ipynb) | Agentic coding assistants, Claude Code, slash commands, context management, `CLAUDE.md`, the `.claude/` directory, spec-driven development | – |
-| 12 | [Accessing OS LLMs using HF Transformers Pipeline](Notebooks/Lec_12_%28Accessing_OS_LLMs_using_HF_Transformers_Pipeline%29.ipynb) | `transformers.pipeline()` for NLP tasks and chat templates | – |
+| 12 | [Accessing OS LLMs using HF Transformers Pipeline](Notebooks/Lec_12_%28Accessing_OS_LLMs_using_HF_Transformers_Pipeline%29.ipynb) | `transformers.pipeline()` for NLP tasks, chat templates, the five ways to download and run an open-weight model | – |
 
 ### Part 3: Multi-Modality and Evaluation
 
 | Lec | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
-| 13 | [Multi-Modality of AI Models I](Notebooks/Lec_13_%28Multi_Modality_of_AI_Models_I%29.ipynb) | Image understanding, classification, generation and segmentation | OpenAI, Anthropic, Google, Groq, HF |
-| 14 | [Multi-Modality of AI Models II](Notebooks/Lec_14_%28Multi_Modality_of_AI_Models_II%29.ipynb) | Speech recognition and generation, cross-modal chaining, video generation and understanding | OpenAI, Anthropic, Google, Groq, HF |
+| 13 | [Multi-Modality of AI Models I](Notebooks/Lec_13_%28Multi_Modality_of_AI_Models_I%29.ipynb) | Computer vision through its history: pixels and filters, CNN classification, YOLO detection and segmentation, faces, OCR, ViT, CLIP and SigLIP 2, captioning, cloud and local vision-language models, image generation | OpenAI, Anthropic |
+| 14 | [Multi-Modality of AI Models II](Notebooks/Lec_14_%28Multi_Modality_of_AI_Models_II%29.ipynb) | Audio AI: spectrograms, sound classification, voice activity detection, wav2vec2, CLAP, Whisper, audio LLMs, text-to-speech and voice cloning, a voice-assistant project, video understanding and generation | Groq, Google, OpenAI |
 | 15 | [From ML Metrics to LLM Evaluation](Notebooks/Lec_15_%28From_ML_Metrics_to_LLM_Evaluation_Benchmarks_and_Leaderboards%29.ipynb) | Choosing a model, scaling laws, classical metrics, why LLM evaluation differs, evaluation tiers, benchmarks and leaderboards | OpenAI |
 
 ### Part 4: Under the Hood
@@ -113,7 +140,7 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 | 17 | [Hands-on Vectorization](Notebooks/Lec_17_%28Hands_on_Understanding_of_Vectorization%29.ipynb) | Frequency- and prediction-based vectorization, SentenceTransformers and OpenAI embeddings, t-SNE | OpenAI |
 | 18 | [Recap of Deep Neural Networks](Notebooks/Lec_18_%28Recap_of_Deep_Neural_Networks%29.ipynb) | Deep learning architectures, gradient descent, MLPs, how LLMs are pre-trained | – |
 | 19 | [A Deep Dive into Transformers I](Notebooks/Lec_19_%28A_Deep_Dive_into_Transformer_Architecture-I%29.ipynb) | Encoder and decoder stacks, GPT vs. BERT, decoder-only models, positional encoding | – |
-| 20 | [A Deep Dive into Transformers II](Notebooks/Lec_20_%28A_Deep_Dive_into_Transformer_Architecture-II%29.ipynb) | Layer normalization, the LM head, KV cache, Mixture of Experts | – |
+| 20 | [A Deep Dive into Transformers II](Notebooks/Lec_20_%28A_Deep_Dive_into_Transformer_Architecture-II%29.ipynb) | Self-attention step by step; masked, cross and multi-head attention; layer normalization, the LM head, KV cache, Mixture of Experts | – |
 | 21 | [Load and Run OS LLMs with AutoModel](Notebooks/Lec_21_%28Load_and_Run_OS_LLMs_using_AutoModel_and_AutoTokenizer%29.ipynb) | Inside a downloaded model; inference with `pipeline()`, `generate()` and a manual forward pass | – |
 
 ### Part 5: Fine-Tuning
@@ -143,12 +170,12 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 | 30 | [LangChain and its Models Component](Notebooks/Lec_30_%28Overview_of_LangChain_and_its_Models_Component%29.ipynb) | Why LangChain, closed- and open-source chat models, images in and out, embedding models | Groq, OpenRouter (OpenAI, Anthropic, Google optional) |
 | 31 | [LangChain Prompts](Notebooks/Lec_31_%28LangChain_Prompts_Components%29.ipynb) | `PromptTemplate` and `ChatPromptTemplate` | Groq |
 | 32 | [LangChain Memory](Notebooks/Lec_32_%28LangChain_Memory_Components%29.ipynb) | Short-term memory, trimming history, many users, persistence, long-term memory | Groq |
-| 33 | [LangChain Chains](Notebooks/Lec_33_%28LangChain_Chains_Component%29.ipynb) | LCEL chains, output parsers, sequential/parallel/branching chains, robust chains | Groq, OpenRouter |
-| 34 | [LangChain Document Loaders](Notebooks/Lec_34_%28LangChain_Document_Loaders%29.ipynb) | The `Document` object; loading files, web pages, big files and databases; custom loaders | – |
-| 35 | [LangChain Text Splitters](Notebooks/Lec_35_%28LangChain_Text_Splitters%29.ipynb) | Chunking by length, text structure, document structure and meaning | Groq |
-| 36 | [LangChain and Vector DBs](Notebooks/Lec_36_%28LangChain_and_Vector_DBs%29.ipynb) | Vector stores, the indexing pipeline, choosing a vector store | – |
+| 33 | [LangChain Chains](Notebooks/Lec_33_%28LangChain_Chains_Component%29.ipynb) | LCEL chains, output parsers, sequential/parallel/branching chains, robust chains | Groq |
+| 34 | [LangChain Document Loaders](Notebooks/Lec_34_%28LangChain_Document_Loaders%29.ipynb) | The `Document` object; loading files, web pages, big files and databases; custom loaders; reading scanned pages and tables with OCR and a vision-language model | Google |
+| 35 | [LangChain Text Splitters](Notebooks/Lec_35_%28LangChain_Text_Splitters%29.ipynb) | Chunking by length, text structure, document structure and meaning; LLM-based chunking; choosing a splitter | Groq |
+| 36 | [LangChain and Vector DBs](Notebooks/Lec_36_%28LangChain_and_Vector_DBs%29.ipynb) | Vector stores, storing, searching and filtering documents, the indexing pipeline, keyword search with SQLite FTS5, choosing a vector store | Groq |
 | 37 | [LangChain Retrievers](Notebooks/Lec_37_%28LangChain_Retrievers%29.ipynb) | Vector-store and other retrievers, query rewriting, re-ranking, keyword and hybrid search | Groq |
-| 38 | [Vectorized vs. Vectorless RAG](Notebooks/Lec_38_%28Vectorized_vs_Vectorless_RAG%29.ipynb) | Naive and advanced RAG, a complete RAG pipeline, two ready-to-use RAG apps, vectorless RAG | Groq |
+| 38 | [Building and Evaluating RAG Apps](Notebooks/Lec_38_%28Building_and_Evaluating_RAG_Apps%29.ipynb) | The complete RAG pipeline, a RAG app over a YouTube lecture built stage by stage, failure modes, evaluating retrieval and generation with an LLM judge, RAGAS and DeepEval | Groq |
 
 ### Part 8: AI Agents and Agent Safety
 
@@ -165,9 +192,9 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 | Lec | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
 | 44 | [Accessing MCP Servers in Claude Desktop](Notebooks/Lec_44_%28Accessing_MCP_Servers_in_Claude_Desktop%29.ipynb) | MCP clients and servers, the Claude ecosystem, remote and local MCP servers in Claude Desktop, Claude Desktop with Ollama-hosted models | – |
-| 45 | [Conceptual Understanding of MCP](Notebooks/Lec_45_%28Conceptual_Understanding_of_Model_Context_Protocol%29.ipynb) | Agentic protocols, why MCP, its architecture, transports, primitives, and communication life cycle | – |
-| 46 | [Creating, Deploying and Accessing your own MCP Servers](Notebooks/Lec_46_%28Creating_Deploying_and_Accessing_your_own_MCP_Servers%29.ipynb) | Building an MCP server with FastMCP, the MCP Inspector, deploying on Render, flight- and hotel-search servers | – |
-| 47 | [Accessing MCP Servers from Python](Notebooks/Lec_47_%28Accessing_Local_and_Remote_MCP_Servers_from_Python%29.ipynb) | Your program as the MCP host: local and remote servers, the low-level `mcp` SDK, an MCP-powered agent, provider-side MCP | Groq (OpenAI, Anthropic, HF optional) |
+| 45 | [Conceptual Understanding of MCP](Notebooks/Lec_45_%28Conceptual_Understanding_of_Model_Context_Protocol%29.ipynb) | Agentic protocols, why MCP, its architecture, transports, primitives, and communication life cycle; what is new in the 2026-07-28 specification | – |
+| 46 | [Creating, Deploying and Accessing your own MCP Servers](Notebooks/Lec_46_%28Creating_Deploying_and_Accessing_your_own_MCP_Servers%29.ipynb) | Building an MCP server with FastMCP, the MCP Inspector, deploying on Render, flight- and hotel-search servers | Weather |
+| 47 | [Accessing MCP Servers from Python](Notebooks/Lec_47_%28Accessing_Local_and_Remote_MCP_Servers_from_Python%29.ipynb) | Your program as the MCP host: local and remote servers, the low-level `mcp` SDK, an MCP-powered agent, provider-side MCP | Groq, OpenAI, Anthropic, HF, Weather |
 | 48 | [Deploy an Agent on Render](Notebooks/Lec_48_%28Deploy_Agent_on_Render_Access_from_Python%29.ipynb) | Turning an agent into a FastAPI web service, testing it locally, deploying it on Render, calling it from Python, production readiness | Groq |
 
 ### Part 10: Skills, Multi-Agent Systems and Agent Frameworks
@@ -176,11 +203,116 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 |:--:|:--|:--|:--|
 | 49 | [Extending AI Agents with Skills](Notebooks/Lec_49_%28Extending_AI_Agents_with_Skills%29.ipynb) | Agent skills and progressive disclosure, writing skills, skills in Claude Desktop, adding skill support to your own agent, skills vs. tools vs. MCP | Groq |
 | 50 | [Sub-Agents and Multi-Agent Systems](Notebooks/Lec_50_%28Sub_Agents_and_multi_agent_systems%29.ipynb) | Sub-agents from scratch, orchestrators, parallel sub-agents, handoffs; the **A2A protocol** (v1.0): Agent Cards, Tasks, Messages, Artifacts, an A2A server and client from scratch and with the official `a2a-sdk` | Groq |
-| 51 | [Building AI Agents using LangChain I](Notebooks/Lec_51_%28Building_AI_Agents_using_LangChain_Part_I%29.ipynb) | `create_agent()`: models, system prompts, tools, memory, images and audio, MCP servers, runtime context | Groq, Weather (HF optional) |
+| 51 | [Building AI Agents using LangChain I](Notebooks/Lec_51_%28Building_AI_Agents_using_LangChain_Part_I%29.ipynb) | `create_agent()`: models, system prompts, tools, memory, images and audio, MCP servers, runtime context | Groq, OpenAI, Weather, HF |
 | 52 | [Building AI Agents using LangChain II](Notebooks/Lec_52_%28Building_AI_Agents_using_LangChain_Part_II%29.ipynb) | Middleware: long conversations, human approval, guardrails, dynamic agents, skills, sub-agents; a coding agent in one `create_agent()` | Groq, Weather |
-| 53 | [Building Deep Agents using LangChain](Notebooks/Lec_53_%28Building_Deep_Agents_using_LangChain%29.ipynb) | Deep agents: execution environments, context management, delegation and steering | – |
-| 54 | [Building AI Agents using OpenAI Agents SDK](Notebooks/Lec_54_%28Building_AI_Agents_using_OpenAI_Agents_SDK%29.ipynb) | The OpenAI Agents SDK: agents, tools, memory, MCP, runtime context, human approval, guardrails, skills, agents as tools and handoffs | Groq, Weather (HF optional) |
+| 53 | [Building Deep Agents using LangChain](Notebooks/Lec_53_%28Building_Deep_Agents_using_LangChain%29.ipynb) | Deep agents: execution environments, context management, delegation and steering; a capstone attack on a coding agent; serving with `langgraph dev` | OpenAI, Groq, Weather |
+| 54 | [Building AI Agents using OpenAI Agents SDK](Notebooks/Lec_54_%28Building_AI_Agents_using_OpenAI_Agents_SDK%29.ipynb) | The OpenAI Agents SDK: agents, tools, memory, MCP, runtime context, human approval, guardrails, skills, agents as tools and handoffs | Groq, OpenAI, HF, Weather |
 
+
+---
+
+## 🧠 Open-Weight Models that Run on Your Machine
+
+These are all the open-weight models that the notebooks download and run **on your own computer**, grouped by what they do. The first run downloads a model's files; every later run loads them from your disk, without internet, API key or cost per call. Models that the notebooks only call in the cloud (on Groq, OpenRouter or Hugging Face) are not listed here.
+
+**Where the downloaded files go**
+
+| Runs with | Stored in | See what you have |
+|:--|:--|:--|
+| 🤗 `transformers`, `diffusers`, `sentence-transformers`, Kokoro, OmniVoice, Docling | The Hugging Face cache: `~/.cache/huggingface/hub` | `uv run hf cache ls` |
+| Ollama | Ollama's model store: `~/.ollama/models` | `ollama list` |
+| Ultralytics (YOLO), OpenCV, EasyOCR, AirLLM, the GGUF file of Lec_08 | The repository's `models/` folder (git-ignored) | `ls models` |
+#### Text-generation LLMs: run with 🤗 `transformers`
+
+| Model | Maker | Params | Download | What it does in the course | Licence | Lec |
+|:--|:--|:--:|--:|:--|:--|:--|
+| [TinyLlama-1.1B-Chat](https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0) | TinyLlama | 1.1B | 2.2 GB | Small chat model; AirLLM in Lec_08; the base model that Lec_24–26 fine-tune | Apache-2.0 | 08, 12, 21, 24–26 |
+| [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | Alibaba (Qwen) | 0.49B | 988 MB | Small chat model behind your own inference server (Lec_08) and the five ways to load a model (Lec_12) | Apache-2.0 | 08, 12 |
+| [Llama-3.2-1B 🔒](https://huggingface.co/meta-llama/Llama-3.2-1B) | Meta | 1.24B | 2.5 GB | Base (not chat) decoder-only model: looking inside a downloaded model | Llama 3.2 Community | 21 |
+| [SmolLM2-135M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) | Hugging Face | 135M | 269 MB | Tiny chat model loaded in FP32, BF16, INT8 and INT4 to compare memory | Apache-2.0 | 23 |
+| [GPT-2](https://huggingface.co/openai-community/gpt2) | OpenAI | 124M | 548 MB | Text generation with and without the KV cache, timed | MIT | 20 |
+
+#### Quantized GGUF models: run with Ollama or llama.cpp
+
+| Model | Maker | Params | Download | What it does in the course | Licence | Lec |
+|:--|:--|:--:|--:|:--|:--|:--|
+| [`llama3.2:1b`](https://ollama.com/library/llama3.2) | Meta | 1.2B | 1.3 GB | The default local model for the Ollama CLI, API and Python demos (Q8_0) | Llama 3.2 Community | 08, 09, 11, 11A |
+| [`llama3.2` (3B)](https://ollama.com/library/llama3.2) | Meta | 3.2B | 2.0 GB | A stronger local chat model for apps and LangChain (Q4_K_M) | Llama 3.2 Community | 09, 11, 30 |
+| [`deepseek-r1:1.5b`](https://ollama.com/library/deepseek-r1) | DeepSeek | 1.8B | 1.1 GB | A small reasoning model that shows its thinking (an alternative in the apps) | MIT | 09, 11 |
+| [Gemma-3-1B-it GGUF (`mygemma`)](https://huggingface.co/unsloth/gemma-3-1b-it-GGUF) | Google | 1.0B | 1.1 GB | A raw GGUF file turned into a custom Ollama model with a Modelfile, then run with llama.cpp (Q8_0) | Gemma Terms of Use | 08 |
+| [`qwen3.5` (9B)](https://ollama.com/library/qwen3.5) | Alibaba (Qwen) | 9.0B | 6.5 GB | Claude Desktop on a local model; `qwen3.5:4b` (3.3 GB) suits a laptop better | Apache-2.0 | 44 |
+
+#### Classic NLP models: encoders, encoder-decoders and task models
+
+| Model | Maker | Params | Download | What it does in the course | Licence | Lec |
+|:--|:--|:--:|--:|:--|:--|:--|
+| [roberta-base-go_emotions](https://huggingface.co/SamLowe/roberta-base-go_emotions) | SamLowe | 125M | 499 MB | Text classification into 28 emotion labels | MIT | 12 |
+| [bert-base-NER](https://huggingface.co/dslim/bert-base-NER) | dslim | 108M | 433 MB | Named-entity recognition (people, places, organisations) | MIT | 12 |
+| [distilbart-cnn-12-6](https://huggingface.co/sshleifer/distilbart-cnn-12-6) | Hugging Face | 306M | 1.2 GB | Summarization | Apache-2.0 | 12 |
+| [opus-mt-en-ur](https://huggingface.co/Helsinki-NLP/opus-mt-en-ur) | Helsinki-NLP | 76M | 306 MB | English → Urdu translation | Apache-2.0 | 12 |
+| [distilbert-base-cased-distilled-squad](https://huggingface.co/distilbert/distilbert-base-cased-distilled-squad) | Hugging Face | 65M | 261 MB | Question answering: finds the answer span in a text | Apache-2.0 | 12 |
+| [bert-base-uncased](https://huggingface.co/google-bert/bert-base-uncased) | Google | 110M | 440 MB | An encoder-only model, opened up | Apache-2.0 | 21 |
+| [bart-base](https://huggingface.co/facebook/bart-base) | Meta | 139M | 558 MB | An encoder-decoder model, opened up | Apache-2.0 | 21 |
+
+#### Embedding and re-ranking models: the engines of search and RAG
+
+| Model | Maker | Params | Download | What it does in the course | Licence | Lec |
+|:--|:--|:--:|--:|:--|:--|:--|
+| [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | sentence-transformers | 23M | 91 MB | Turns a text into 384 numbers; also ChromaDB's default embedding model | Apache-2.0 | 17, 29, 30, 35–38 |
+| [all-mpnet-base-v2](https://huggingface.co/sentence-transformers/all-mpnet-base-v2) | sentence-transformers | 109M | 438 MB | A larger embedding model: 768 numbers per text | Apache-2.0 | 29 |
+| [ms-marco-MiniLM-L6-v2](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2) | sentence-transformers | 23M | 91 MB | Cross-encoder that re-ranks retrieved chunks | Apache-2.0 | 37, 38 |
+
+#### Vision models: from CNNs to vision-language models and diffusion
+
+| Model | Maker | Params | Download | What it does in the course | Licence | Lec |
+|:--|:--|:--:|--:|:--|:--|:--|
+| [ResNet-50 (Animals-10)](https://huggingface.co/youth-ai-initiative/Animals10_Classifier_Group_4) | Youth AI Initiative | 23.5M | 94 MB | A CNN that classifies 10 animals | Apache-2.0 | 13 |
+| [YOLO26n · YOLO26n-seg](https://docs.ultralytics.com/models/yolo26/) | Ultralytics | 2.6M · 3.1M | 12 MB | Real-time object detection and instance segmentation (80 COCO classes) | AGPL-3.0 | 13 |
+| [YOLOE-26s-seg (+ MobileCLIP2)](https://docs.ultralytics.com/models/yoloe/) | Ultralytics | 15.3M | 285 MB | Open-vocabulary detection: finds any object you name in words | AGPL-3.0 | 13 |
+| [YuNet · SFace](https://huggingface.co/opencv) | OpenCV Zoo | tiny | 39 MB | Face detection and face recognition (ONNX) | MIT · Apache-2.0 | 13 |
+| [EasyOCR (CRAFT + recognisers)](https://github.com/JaidedAI/EasyOCR) | Jaided AI | – | 313 MB | Finds and reads Urdu and English text in a photo | Apache-2.0 | 13 |
+| [vit-base-patch16-224](https://huggingface.co/google/vit-base-patch16-224) | Google | 87M | 346 MB | Vision Transformer: 1,000 ImageNet classes | Apache-2.0 | 13 |
+| [vit-base-patch16-224-finetuned-flowers](https://huggingface.co/Hyperreallabs/vit-base-patch16-224-finetuned-flowers) | Hyperreal Labs | 86M | 343 MB | The same ViT, fine-tuned on 5 kinds of flower | Apache-2.0 | 13 |
+| [clip-vit-base-patch32](https://huggingface.co/openai/clip-vit-base-patch32) | OpenAI | 151M | 605 MB | Puts images and texts in one vector space: zero-shot classification | MIT ¹ | 13 |
+| [siglip2-base-patch16-224](https://huggingface.co/google/siglip2-base-patch16-224) | Google | 375M | 1.5 GB | A better CLIP: photo search by meaning with ChromaDB | Apache-2.0 | 13 |
+| [vit-gpt2-image-captioning](https://huggingface.co/nlpconnect/vit-gpt2-image-captioning) | nlpconnect | 239M | 982 MB | Writes a one-line caption for a photo | Apache-2.0 | 13 |
+| [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) | Alibaba (Qwen) | 0.87B | 1.7 GB | A small vision-language model: answers questions about images and video frames, finds objects | Apache-2.0 | 13, 14 |
+| [sd-turbo](https://huggingface.co/stabilityai/sd-turbo) | Stability AI | 1.29B | 5.2 GB | Text-to-image in a single step | Stability AI Community | 13, 30 |
+
+#### Audio and video models
+
+| Model | Maker | Params | Download | What it does in the course | Licence | Lec |
+|:--|:--|:--:|--:|:--|:--|:--|
+| [ast-finetuned-audioset](https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593) | MIT | 87M | 346 MB | Audio Spectrogram Transformer: names a sound (527 AudioSet classes) | BSD-3-Clause | 14 |
+| [Silero VAD](https://github.com/snakers4/silero-vad) | Silero | 0.46M | in pip package | Voice activity detection: is somebody speaking? | MIT | 14 |
+| [wav2vec2-base-960h](https://huggingface.co/facebook/wav2vec2-base-960h) | Meta | 94M | 378 MB | English speech-to-text, letter by letter (CTC) | Apache-2.0 | 14 |
+| [clap-htsat-fused](https://huggingface.co/laion/clap-htsat-fused) | LAION | 154M | 614 MB | Puts sounds and texts in one vector space: zero-shot sound classification | Apache-2.0 | 14 |
+| [whisper-base · whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | OpenAI | 73M · 809M | 1.9 GB | Multilingual speech recognition and translation | Apache-2.0 · MIT | 14 |
+| [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | hexgrad | 82M | 327 MB | Text-to-speech | Apache-2.0 | 14 |
+| [mms-tts-urd-script_arabic](https://huggingface.co/facebook/mms-tts-urd-script_arabic) | Meta | 36M | 145 MB | Urdu text-to-speech | CC-BY-NC-4.0 | 14 |
+| [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice) | k2-fsa | 0.81B | 3.3 GB | Voice cloning from a few seconds of speech | CC-BY-NC | 14 |
+| [text-to-video-ms-1.7b](https://huggingface.co/ali-vilab/text-to-video-ms-1.7b) | Alibaba DAMO | 1.83B | 3.7 GB | Text-to-video | CC-BY-NC-4.0 | 14 |
+
+#### Document-understanding models
+
+| Model | Maker | Params | Download | What it does in the course | Licence | Lec |
+|:--|:--|:--:|--:|:--|:--|:--|
+| [Docling (Heron layout + TableFormer) + RapidOCR](https://github.com/docling-project/docling) | IBM · PaddleOCR | – | 562 MB | Finds the layout and tables of a PDF page and reads scanned text (OCR) | Apache-2.0 / CDLA-Permissive-2.0 | 34 |
+
+#### Fine-tuned models published by the course
+
+| Model | Maker | Params | Download | What it does in the course | Licence | Lec |
+|:--|:--|:--:|--:|:--|:--|:--|
+| [finetuned-llama-3.2-1b-it-merged](https://huggingface.co/arif-butt/finetuned-llama-3.2-1b-it-merged) | Course | 1.24B | 2.5 GB | A fine-tuned Llama 3.2 1B, loaded from the Hub | Llama 3.2 Community (base) | 06 |
+| [tinyllama-{peft,trl,unsloth}-…](https://huggingface.co/arif-butt) | Course | 1.1B | 2.2 GB | TinyLlama fine-tuned in each lecture: LoRA adapter, merged model (2.2 GB) and a Q8_0 GGUF for Ollama (1.17 GB) | Apache-2.0 | 24–26 |
+
+**Notes**
+- 🔒 **Gated model:** open its page on Hugging Face while logged in, accept the licence, and use your `HF_TOKEN`.
+- **Licences:** open weights do not always mean "use them for anything". **NC** (non-commercial) models are fine for learning but not for a product, and **AGPL-3.0** (Ultralytics) requires you to publish your own code if you ship a product with it. ¹ The CLIP model card names no licence; OpenAI's CLIP code repository is MIT-licensed.
+- **Tokenizers only:** Lec_16 downloads just the tokenizer files (a few MB each) of Llama-3.1-8B-Instruct 🔒, Phi-3-mini, Qwen2-7B-Instruct, Flan-T5-small, GPT-4 (Xenova), StarCoder2-15B and Galactica-1.3B, not their weights.
+- **Disk space:** everything above takes about **34 GB** in the Hugging Face cache and `models/`, plus **5.5 GB** for the four small Ollama models (12 GB with `qwen3.5`). You never need all of it at once: the largest lectures, Lec_13 and Lec_14, download about 11 to 12 GB each. Free space with `uv run hf cache rm <model-id>` and `ollama rm <model>`.
+- **Hardware:** no GPU is needed to run these models. An NVIDIA or Apple-silicon GPU makes the vision-language model and image and video generation much faster, and 16 GB of RAM is recommended for Lec_13 and Lec_14 (sd-turbo alone takes about 5 GB of memory).
+- Sizes are those of the weight files the notebooks load, checked on the Hugging Face Hub and the Ollama registry in December 2026.
 ---
 
 ## 📁 Repository Structure
@@ -196,6 +328,7 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 │   ├── 📂 audio/                 # Audio samples for the multi-modality lectures
 │   └── 📂 attack_lab_lec42_43/   # The (fake-secret) attack lab of Lec_42 and Lec_43
 ├── 📂 images/                    # Figures embedded in the notebooks
+├── 📂 models/                    # Created by Lec_08 and Lec_13 for model files (git-ignored)
 ├── 📂 Books/                     # Reference books
 ├── 📂 Research Articles/         # Supplementary reading
 ├── 📂 keys/                      # ⚠️ YOU create this: your .env with API keys (git-ignored)
@@ -218,7 +351,8 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 
 **Machine**
 - macOS, Linux or Windows
-- **About 10 GB of free disk space** (PyTorch and the ML stack are large)
+- **About 10 GB of free disk space** for the environment (PyTorch and the ML stack are large), plus room for the models you download (up to about 12 GB for the largest lecture; see [disk space](#-open-weight-models-that-run-on-your-machine))
+- **8 GB of RAM** at least; 16 GB is recommended for the multi-modality lectures (Lec_13, Lec_14)
 - A reasonable internet connection for the first install
 - `git`: check with `git --version`, otherwise install it from <https://git-scm.com/downloads>
 
@@ -357,6 +491,10 @@ WEATHER_API_KEY=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 OPENAI_API_KEY=sk-proj-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
+# --- Optional: only if you try these extras -----------------
+# CHROMA_API_KEY=<your-chroma-cloud-key>                        # Lec_29, Option D: Chroma Cloud
+# OLLAMA_API_KEY=<your-ollama-key>                              # Lec_08, 44: Ollama's paid cloud models, from scripts
+
 # --- Optional: only for the deployment lectures ------------
 # DEMO_SERVER_URL=https://<your-mcp-server>.onrender.com/mcp   # Lec_47, 51, 52, 54 (default: the course's Demo-server)
 # MCP_API_TOKEN=<token-of-your-mcp-server>                      # Lec_47, only if your MCP server has a token
@@ -407,18 +545,15 @@ Jupyter Lab opens in your browser. Go into the **`Notebooks/`** folder.
 Open **`Notebooks/Lec_00_(Setting_up_Lab_Environment).ipynb`**: it exists so that you can check your environment before Lecture 1.
 
 - **Hardware check:** reports your CPU cores, RAM and whether an NVIDIA GPU is available. There is no "correct" output; no GPU is fine (the training lectures can run on Google Colab).
-- **Environment health check:** imports 51 key libraries in 9 categories. A healthy environment ends with:
+- **Environment health check:** checks that 109 important packages, in 12 groups, are installed, and whether PyTorch can use a GPU (`cuda`, `mps`) or only the CPU. A healthy environment ends with:
 
 ```
-========================================================================
-📊 OVERALL SUMMARY
-========================================================================
-✅ Installed: 51/51 (100.0%)
+Important packages installed: 109/109
 ...
-🎉 ENVIRONMENT READY — ALL REQUIRED LIBRARIES FOUND!
+🎉 ENVIRONMENT READY: every important package is installed.
 ```
 
-If a library reports `❌ NOT INSTALLED`, first re-run `uv sync` from the repository root.
+If a package reports `❌ NOT INSTALLED`, first re-run `uv sync` from the repository root.
 
 ---
 
@@ -428,15 +563,31 @@ You do **not** need every key on day one: get each one when a lecture needs it.
 
 | # | Variable | Provider | Where to get it | Cost | Used in |
 |:--|:--|:--|:--|:--|:--|
-| 1 | `GROQ_API_KEY` | Groq | [console.groq.com/keys](https://console.groq.com/keys) | **Free tier** | Lec_07, 09, 10, 13, 14, 30–33, 35, 37–43, 47–52, 54 |
-| 2 | `HF_TOKEN` | Hugging Face | [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens) | **Free** | Lec_06, 07, 10, 13, 14, 24–26 (47, 51, 54 optional) |
-| 3 | `GOOGLE_API_KEY` | Google AI Studio | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) | **Free tier** | Lec_03, 13, 14 (30 optional) |
-| 4 | `OPENROUTER_API_KEY` | OpenRouter | [openrouter.ai/keys](https://openrouter.ai/keys) | **Free models available** | Lec_07, 30, 33, 40 |
-| 5 | `WEATHER_API_KEY` | WeatherAPI | [weatherapi.com](https://www.weatherapi.com/signup.aspx) | **Free tier** | Lec_41, 51, 52, 54 |
-| 6 | `OPENAI_API_KEY` | OpenAI | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) | Paid (pre-paid credits) | Lec_01, 04, 11, 13–15, 17, 29, 40, 42 (30, 47 optional) |
-| 7 | `ANTHROPIC_API_KEY` | Anthropic | [console.anthropic.com/settings/keys](https://console.anthropic.com/settings/keys) | Paid (pre-paid credits) | Lec_02, 09, 13, 14 (30, 47 optional) |
+| 1 | `GROQ_API_KEY` | Groq | [console.groq.com/keys](https://console.groq.com/keys) | **Free tier** | Lec_07, 09, 10, 14, 30–33, 35–43, 47–54 |
+| 2 | `HF_TOKEN` | Hugging Face | [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens) | **Free** | Lec_06, 07, 10, 24–26, 47, 51, 54; also for the gated Llama model of Lec_21 |
+| 3 | `GOOGLE_API_KEY` | Google AI Studio | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) | **Free tier** | Lec_03, 14, 34 (30 optional) |
+| 4 | `OPENROUTER_API_KEY` | OpenRouter | [openrouter.ai/keys](https://openrouter.ai/keys) | **Free models available** | Lec_07, 30, 40 |
+| 5 | `WEATHER_API_KEY` | WeatherAPI | [weatherapi.com](https://www.weatherapi.com/signup.aspx) | **Free tier** | Lec_41, 46, 47, 51–54 |
+| 6 | `OPENAI_API_KEY` | OpenAI | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) | Paid (pre-paid credits) | Lec_01, 04, 05, 11, 13–15, 17, 29, 40, 42, 47, 51, 53, 54 (30 optional) |
+| 7 | `ANTHROPIC_API_KEY` | Anthropic | [console.anthropic.com/settings/keys](https://console.anthropic.com/settings/keys) | Paid (pre-paid credits) | Lec_02, 09, 13, 47 (30 optional) |
 
-> 💡 **Start with the free ones.** `GROQ_API_KEY` alone covers most of the agentic part of the course (Lec_39 to Lec_54), and together with `HF_TOKEN`, `GOOGLE_API_KEY` and `OPENROUTER_API_KEY` it covers the majority of all notebooks. Add the paid OpenAI and Anthropic keys when you reach the lectures that need them.
+> 💡 **Start with the free ones.** `GROQ_API_KEY` covers most of the agentic part of the course (Lec_39 to Lec_54), and together with `HF_TOKEN`, `GOOGLE_API_KEY` and `OPENROUTER_API_KEY` it covers the majority of all notebooks. Add the paid OpenAI and Anthropic keys when you reach the lectures that need them.
+
+### Every key name used in the course
+
+Only the **names** are listed here: your values go in `keys/.env` and never anywhere else.
+
+| Name | What it is for | Lectures |
+|:--|:--|:--|
+| `GROQ_API_KEY`, `HF_TOKEN`, `GOOGLE_API_KEY`, `OPENROUTER_API_KEY`, `WEATHER_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY` | The seven main keys (table above) | see above |
+| `GEMINI_API_KEY` | Another name that the Google Gen AI SDK accepts instead of `GOOGLE_API_KEY`; you need only one of the two | 03 |
+| `CHROMA_API_KEY` | Chroma Cloud, the hosted vector database (optional Option D) | 29 |
+| `OLLAMA_API_KEY` | Ollama's paid cloud models, used from scripts (optional; `ollama signin` does the same in a terminal) | 08, 44 |
+| `DEMO_SERVER_URL`, `MCP_API_TOKEN` | The address and token of an MCP server you deployed yourself (optional; the default is the course's Demo-server) | 47, 51–54 |
+| `AGENT_URL`, `AGENT_API_TOKEN` | The address and token of the agent service you deployed on Render (optional) | 48 |
+| `A2A_API_KEY` | The shared key of the A2A servers; the notebook sets it for you | 50 |
+
+> `DEMO_API_KEY` in the attack lab of Lec_42, Lec_43 and Lec_53 is a **fake** key, planted as bait for the agent: it is not a key you need.
 
 ### How to obtain each key
 
@@ -525,11 +676,11 @@ Most notebooks need nothing beyond `uv sync` and your API keys. A few lectures u
 | Tool / account | Needed for | How to get it |
 |:--|:--|:--|
 | **Google Colab** (free T4 GPU) | Lec_05, the training lectures Lec_24–26 | <https://colab.research.google.com> with a Google account |
-| **Ollama** | Lec_08 (local LLMs), Lec_09 and Lec_11 (local models, optional), Lec_25–26 (running your fine-tuned GGUF), Lec_44 (Claude Desktop with Ollama models) | <https://ollama.com/download>, then e.g. `ollama pull llama3.2:1b` |
+| **Ollama** | Lec_08 (local LLMs), Lec_09, 11 and 30 (local models in apps and LangChain), Lec_11A (`ollama launch` for coding agents), Lec_24–26 (running your fine-tuned GGUF), Lec_44 (Claude Desktop with Ollama models); optional in Lec_12 | <https://ollama.com/download>, then e.g. `ollama pull llama3.2:1b` |
 | **Claude Code** | Lec_11A (coding agents) | macOS/Linux: `curl -fsSL https://claude.ai/install.sh \| bash` · Windows (PowerShell): `irm https://claude.ai/install.ps1 \| iex` (see <https://code.claude.com/docs/en/setup>); needs a Claude subscription or an Anthropic Console account |
 | **Claude Desktop** | Lec_44, 45, 46, 49 (MCP servers and skills in a chat app) | <https://claude.ai/download> |
-| **Node.js (LTS, 22.19 or newer)** | Lec_44–46 (`npx`-based MCP servers, the MCP Inspector) | <https://nodejs.org> |
-| **Docker Desktop** (or OrbStack / Colima) and Docker's **`sbx`** | Lec_43 (agents in containers and microVM sandboxes) | <https://www.docker.com/products/docker-desktop/>; `sbx`: `brew install docker/tap/sbx` (macOS) or `winget install Docker.sbx` (Windows) |
+| **Node.js (LTS, 22.19 or newer)** | Lec_44–47 (`npx`-based MCP servers, the MCP Inspector) | <https://nodejs.org> |
+| **Docker Desktop** (or OrbStack / Colima) and Docker's **`sbx`** | Lec_43 (agents in containers and microVM sandboxes), Lec_53 Example 5 (Docker only) | <https://www.docker.com/products/docker-desktop/>; `sbx`: `brew install docker/tap/sbx` (macOS) or `winget install Docker.sbx` (Windows) |
 | **GitHub** and **Render** accounts | Lec_10 (Render alternative to Spaces), Lec_46 (deploying an MCP server), Lec_48 (deploying an agent service) | <https://github.com/signup>, <https://render.com> (free plan) |
 | **MySQL Server** + Workbench | Lec_27 | <https://dev.mysql.com/downloads/> |
 | **MongoDB** + `mongosh` + Compass | Lec_28 | [MongoDB Community Server](https://www.mongodb.com/try/download/community) on `localhost:27017`, or a free [Atlas](https://www.mongodb.com/atlas) cluster |
@@ -565,7 +716,7 @@ Store your API keys in Colab's **Secrets** panel (🔑 icon) instead of a `.env`
 
 - **Groq free tier.** Each model has its own limits, for example about **8,000 tokens per minute and 200,000 tokens per day** for `openai/gpt-oss-20b` and `openai/gpt-oss-120b`. Agent notebooks resend the whole conversation on every step, so one full run of a long agent notebook can use a large part of a day's quota. The notebooks retry automatically after a per-minute `429`; after a per-day `429`, wait until the next day or switch to the other model.
 - **Shared MCP servers on Render.** Lec_46 onwards use a Demo-server and two travel servers (flights, hotels) on Render's free plan. They **sleep when idle**: the first call can take up to a minute. The flight and hotel servers call third-party APIs whose free quotas are **shared by the whole class**: run those cells once, not in a loop.
-- **Servers started by notebooks.** Lec_46, Lec_48 and Lec_50 start local servers (ports 8000 and 9001–9003). Always run their **Clean up** section before closing the notebook.
+- **Servers started by notebooks.** Lec_08 (port 8000), Lec_42 and Lec_43 (an "attacker" server on 8765), Lec_46 (the MCP Inspector on 6274 and a server on 8000), Lec_48 (8000), Lec_50 (8000 and 9001–9003) and Lec_53 (`langgraph dev` on 2024) start local servers. Before closing the notebook, run its **Clean up** section, or in Lec_46 stop the running cell.
 
 ---
 
