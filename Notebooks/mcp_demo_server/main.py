@@ -1,53 +1,53 @@
+import random                   # random numbers, from Python's standard library
+import json                     # turn a Python dictionary into JSON text
+import datetime                 # the current date and time
+import os                       # read environment variables (the API key)
+from pathlib import Path        # build the path of the key file
+import requests                 # call a web API over HTTP
+from dotenv import load_dotenv  # load NAME=value lines from a .env file
+from fastmcp import FastMCP     # the FastMCP class: a high-level way to build MCP servers
+from fastmcp.exceptions import ToolError   # an error whose text is meant for the model
 
-import random # Import the random module from Python's standard library, that provides functions to generate random numbers
-import json
-import datetime
-import os
-from pathlib import Path
-import requests
-from dotenv import load_dotenv
-from fastmcp import FastMCP # Import the FastMCP class from the fastmcp package that is a higher-level abstraction (wrapper) for building MCP servers quickly and easily
-from fastmcp.resources import TextResource # For text/plain and application/json content
-
-
-
-# Load environment variables (API keys, etc.) from the course's keys/.env file.
+# Load the API keys from the course's keys/.env file.
 # The path is built from this file's own location (Notebooks/mcp_demo_server/main.py -> keys/.env),
 # so it also works when Claude Desktop starts the server from a different working directory.
-# Variables passed in Claude Desktop's config ("env") are not overridden.
+# A value that is already set (for example by "env" in Claude Desktop's config) is not overridden.
 load_dotenv(Path(__file__).resolve().parents[2] / "keys" / ".env")
-# Read WeatherAPI key from environment
+
+# Read the WeatherAPI key from the environment
 weather_api_key = os.getenv("WEATHER_API_KEY")
 
-# Create the server instance, giving it a name/identifier
-mcp = FastMCP(name="Demo-server")
+# Create the server and give it a name
+mcp = FastMCP(name="Demo-server", mask_error_details=True)   # an unexpected error reaches the client without its details
 
 
 # -------------------------------------------------------------------------------------------------
-# Define tools: to mark a function as a tool, we use the decorator @mcp.tool(), that is provided by FastMCP.
-# Instead of writing JSON manually, You define tools using decorators.
-# MCP automatically generates:
-        # Tool name
-        # Description (from docstring)
-        # Input schema (from type hints)
-        # Output schema
-        # Metadata
-# This becomes part of MCP’s tool registry, which the model can discover and invoke dynamically.
+# TOOLS: functions that the MODEL can call.
+# The decorator @mcp.tool() turns a function into a tool. FastMCP writes these parts for you:
+#     - the tool name     (from the function name)
+#     - the description   (from the docstring)
+#     - the input schema  (from the type hints)
+#     - the output schema (from the return type)
 # --------------------------------------------------------------------------------------------------
 
 @mcp.tool()
 def add_numbers(a: float, b: float) -> float:
-    """Add two numbers together and returns their sum."""
-    return a+b
+    """Add two numbers together and return their sum."""
+    return a + b
 
 @mcp.tool()
 def roll_dice(n_dice: int = 1) -> list[int]:
-    """Roll n_dice 6-sided dice and return the result"""
-    return [random.randint(1,6) for _ in range(n_dice)] #generates a random integer between 1 and 6 (inclusive).
+    """Roll n_dice 6-sided dice (between 1 and 20 dice) and return the results."""
+    if n_dice < 1 or n_dice > 20:                 # a limit: one call must not use up the memory of the server
+        raise ToolError("n_dice must be between 1 and 20")
+    results = []
+    for i in range(n_dice):
+        results.append(random.randint(1, 6))      # a random whole number from 1 to 6
+    return results
 
 @mcp.tool()
 def get_datetime() -> str:
-    """Return the current date and time as a string."""
+    """Return the current date and time of the computer that runs this server."""
     return datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
 @mcp.tool()
@@ -66,62 +66,58 @@ def count_words(text: str) -> int:
     return len(text.split())
 
 @mcp.tool()
-def get_weather(city:str = "Lahore") -> dict:
+def get_weather(city: str = "Lahore") -> dict:
     """Fetch current weather info for a given city using WeatherAPI.com"""
     if not weather_api_key:
-        return {"error": "Weather API key not set in .env file"}
+        return {"error": "WEATHER_API_KEY is not set on the server"}
+    url = "https://api.weatherapi.com/v1/current.json"        # https, so the API key is not sent in plain text
     try:
-        url = "https://api.weatherapi.com/v1/current.json"   # https, so the API key is not sent in plain text
         response = requests.get(url, params={"key": weather_api_key, "q": city}, timeout=5)
-        response.raise_for_status()
+        if response.status_code == 400:                       # WeatherAPI's answer for a city it does not know
+            return {"error": "No weather found for this city. Check the spelling."}
+        if response.status_code != 200:                       # for example 401 or 403: a problem with the key
+            return {"error": "The weather service answered with HTTP status " + str(response.status_code)}
         data = response.json()
-        # Return structured info
         return {
-            "Country": data['location']['country'],
-            "City": data['location']['name'],
-            "Latitude": data['location']['lat'],
-            "Longitude": data['location']['lon'],
-            "Temperature (C)": data['current']['temp_c'],
-            "Temperature (F)": data['current']['temp_f'],
-            "Condition": data['current']['condition']['text'],
-            "Humidity (%)": data['current']['humidity'],
-            "Wind (km/h)": data['current']['wind_kph'],
-            "Feels Like (C)": data['current']['feelslike_c'],
-            "Last Updated": data['current']['last_updated'],
+            "Country": data["location"]["country"],
+            "City": data["location"]["name"],
+            "Latitude": data["location"]["lat"],
+            "Longitude": data["location"]["lon"],
+            "Temperature (C)": data["current"]["temp_c"],
+            "Temperature (F)": data["current"]["temp_f"],
+            "Condition": data["current"]["condition"]["text"],
+            "Humidity (%)": data["current"]["humidity"],
+            "Wind (km/h)": data["current"]["wind_kph"],
+            "Feels Like (C)": data["current"]["feelslike_c"],
+            "Last Updated": data["current"]["last_updated"],
         }
-    except Exception as e:
-        return {"error": str(e)}
-
-# ---------------------------------------------------------------------
-# Define Resources (static or retrievable data for MCP clients)
-# ---------------------------------------------------------------------
-
-# Static Resource 1: A static greeting message
-mcp.add_resource(
-    TextResource(
-        uri="local://greeting",          # A unique identifier or address for the resource.
-        name="greeting",                 # A human-readable name for the resource.
-        description="A simple greeting message",     # Short explanation of what the resource is.
-        text="Hello from your local MCP server! 🎉"  # The actual content of the resource (the text that clients will get).
-    )
-)
-
-# Static Resource 2: Sample JSON data
-sample_json_data = {"students": ["Hadeed", "Yashal", "Zalaid", "Miraal"], "class": "AI Basics"}
-mcp.add_resource(
-    TextResource(
-        uri="local://sample-data",
-        name="sample-data",
-        description="Sample student data",
-        text=json.dumps(sample_json_data, indent=2)
-    )
-)
+    except Exception:
+        # Never return the text of the exception: it can contain the request URL, and the URL contains the API key
+        return {"error": "The weather service is not available right now. Try again later."}
 
 
+# -------------------------------------------------------------------------------------------------
+# RESOURCES: read-only data that the APPLICATION can load.
+# The text in brackets is the URI, the unique address of the resource on this server.
+# -------------------------------------------------------------------------------------------------
 
-# ---------------------------------------------------------------------
-# Define Prompts: reusable prompt templates that the user can pick in the client
-# ---------------------------------------------------------------------
+# Resource 1: a greeting
+@mcp.resource("local://greeting")
+def greeting() -> str:
+    """A simple greeting message"""
+    return "Hello from your Demo-server! 🎉"
+
+# Resource 2: sample data as JSON text
+@mcp.resource("local://sample-data", name="sample-data")
+def sample_data() -> str:
+    """Sample student data"""
+    students = {"students": ["Hadeed", "Yashal", "Zalaid", "Miraal"], "class": "AI Basics"}
+    return json.dumps(students, indent=2)
+
+
+# -------------------------------------------------------------------------------------------------
+# PROMPTS: reusable prompt templates that the USER picks in the client.
+# -------------------------------------------------------------------------------------------------
 
 @mcp.prompt()
 def weather_report(city: str = "Lahore") -> str:
@@ -130,4 +126,4 @@ def weather_report(city: str = "Lahore") -> str:
 
 
 if __name__ == "__main__":
-    mcp.run()
+    mcp.run()                   # no transport given, so FastMCP uses stdio
