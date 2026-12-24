@@ -1,4 +1,4 @@
-# a2a_agents (Lec-50, Section 9)
+# a2a_agents (Lec-50, Sections 13 and 14)
 
 The weather and hotels sub-agents of Lec-50 as A2A servers (A2A protocol v1.0, JSON-RPC binding).
 The notebook writes the three Python files with `%%writefile` and starts the servers itself.

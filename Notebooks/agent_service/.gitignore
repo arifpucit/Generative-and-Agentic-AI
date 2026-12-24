@@ -6,3 +6,6 @@ __pycache__/
 # Secrets and logs: never commit these
 .env
 *.log
+
+# macOS
+.DS_Store

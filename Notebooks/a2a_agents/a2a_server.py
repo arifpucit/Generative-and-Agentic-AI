@@ -5,7 +5,7 @@ Run it as:   python a2a_server.py weather 9001      or      python a2a_server.py
 import os
 import sys
 import uuid
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import uvicorn
 from fastapi import FastAPI, Request
@@ -20,6 +20,9 @@ API_KEY = os.getenv("A2A_API_KEY", "my-class-key")        # clients must send it
 # ================================================================
 # 1. The Agent Card: who this agent is, where it lives, how to call it, and what it can do
 # ================================================================
+ARRIVAL = date.today() + timedelta(days=14)               # dates for the example on the hotels card: always in the future
+DEPARTURE = ARRIVAL + timedelta(days=2)
+
 SKILLS = {
     "weather": {"id": "current-weather",
                 "name": "Current weather",
@@ -30,7 +33,7 @@ SKILLS = {
                 "name": "Hotel search",
                 "description": "The cheapest hotels of a city for given check-in and check-out dates and a number of adults.",
                 "tags": ["hotels", "travel", "booking"],
-                "examples": ["Find the 3 cheapest hotels in Lahore for 2 adults from 2026-11-16 to 2026-11-18."]},
+                "examples": [f"Find the 3 cheapest hotels in Lahore for 2 adults from {ARRIVAL} to {DEPARTURE}."]},
 }
 
 AGENT_CARD = {
