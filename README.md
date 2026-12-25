@@ -8,8 +8,15 @@
   Department of Data Science, University of the Punjab, Lahore.
 </p>
 
+<p align="center">
+  <b>New here? Start with the <a href="https://arifpucit.github.io/agentic-ai-roadmap/">Course Roadmap</a>:</b><br/>
+  one page that shows the whole course, the 4 stages and 11 parts, what every notebook teaches,<br/>
+  the skills of each stage, the programming assignments and project ideas.
+</p>
+
 <div align="center">
 
+[![Roadmap](https://img.shields.io/badge/Course%20Roadmap-open%20the%20page-brightgreen.svg)](https://arifpucit.github.io/agentic-ai-roadmap/)
 [![Course](https://img.shields.io/badge/Course-GenAI%20%26%20Agentic%20AI-blue.svg)](https://arifbutt.me/courses)
 [![Notebooks](https://img.shields.io/badge/Notebooks-56-informational.svg)](#lecture-catalog)
 [![Local models](https://img.shields.io/badge/Local%20open--weight%20models-40%2B-orange.svg)](#open-weight-models-that-run-on-your-machine)
@@ -82,7 +89,7 @@ The course has **eleven parts** in **four stages**. Each stage builds on the one
 
 <p align="center"><img src="images/readme-fig-01.png" width="100%" alt="The course roadmap: 56 notebooks in 11 parts and 4 stages, each stage ending with a programming assignment"></p>
 
-Click a part number to jump to its lectures in the [Lecture Catalog](#lecture-catalog).
+Click a part number to jump to its lectures in the [Lecture Catalog](#lecture-catalog). The same roadmap is also a web page that you can click through, the **[Generative and Agentic AI Roadmap](https://arifpucit.github.io/agentic-ai-roadmap/)**: it has a page for every stage and every part, and a search over all the topics of the course.
 
 | Stage | Part | Lectures | Theme | Highlights |
 |:--|:--:|:--|:--|:--|
