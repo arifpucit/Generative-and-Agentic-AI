@@ -126,7 +126,7 @@ All the notebooks follow one pattern, so you always know where you are:
 | **During the lecture** | Follow in your own copy of the notebook, and run each cell when I run it. |
 | **After the lecture** | Run the whole notebook from top to bottom on your own machine. Then change one thing in every example (the prompt, the model, a parameter), predict what will happen, and run it. |
 | **Before the next lecture** | Answer the interview questions without opening the answers. Open only the ones you could not answer. |
-| **At the end of a stage** | Do its [programming assignment](#programming-assignments): one complete project, built in five steps, that uses the lectures of the whole stage. |
+| **At the end of a stage** | Do its [programming assignment](#programming-assignments): one complete project, built in four or five steps, that uses the lectures of the whole stage. |
 
 ### Habits that pay off
 
@@ -192,7 +192,7 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 | 14 | [Multi-Modality of AI Models II](Notebooks/Lec_14_%28Multi_Modality_of_AI_Models_II%29.ipynb) | Audio AI: spectrograms, sound classification, voice activity detection, wav2vec2, CLAP, Whisper, audio LLMs, text-to-speech and voice cloning, a voice-assistant project, video understanding and generation | Groq, Google, OpenAI |
 | 15 | [From ML Metrics to LLM Evaluation](Notebooks/Lec_15_%28From_ML_Metrics_to_LLM_Evaluation_Benchmarks_and_Leaderboards%29.ipynb) | Choosing a model, scaling laws, classical metrics, why LLM evaluation differs, evaluation tiers, benchmarks and leaderboards | OpenAI |
 
-> **Programming Assignment 1** comes here, at the end of stage 1: [Multimodal AI Assistant](https://drive.google.com/file/d/1bND-6KWUQg0QEabUEN3mL1VE4i8yNZnc/view?usp=sharing). You build one assistant in five releases: chat, memory, voice, vision and image generation, deployed on Render. See [Programming Assignments](#programming-assignments).
+> **Programming Assignment 1** comes here, at the end of stage 1: [Multimodal AI Assistant](https://drive.google.com/file/d/1JTZuilOv_tKGzj3nEQ6WDqpP3l9qkEqw/view?usp=sharing). You build one assistant in five versions, as a team on GitHub: chat, memory, voice, vision and drawing. See [Programming Assignments](#programming-assignments).
 
 ### Part 4: Under the Hood
 
@@ -218,7 +218,7 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 > [!NOTE]
 > Lec_24 to Lec_26 train a model and need an NVIDIA GPU: use your own machine or a free T4 GPU on Google Colab.
 
-> **Programming Assignment 2** comes here, at the end of stage 2: [Fine-Tuning a Small Language Model](https://drive.google.com/file/d/1tpHjS65h-Njp2L44RL6vtniV8vhLp9BL/view?usp=sharing). You make your own dataset, fine-tune a small model on it with QLoRA on a free Colab GPU, and measure what the fine-tuning changed. See [Programming Assignments](#programming-assignments).
+> **Programming Assignment 2** comes here, at the end of stage 2: [Fine-Tuning a Small Language Model](https://drive.google.com/file/d/1eD6IopWmaqb1rVGeVYFbdXNMunvTSK_N/view?usp=sharing). You make your own dataset, fine-tune a small model on it with LoRA or QLoRA on a free Colab GPU, measure what the fine-tuning changed, and publish the model on Hugging Face. See [Programming Assignments](#programming-assignments).
 
 ### Part 6: Databases
 
@@ -242,7 +242,7 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 | 37 | [LangChain Retrievers](Notebooks/Lec_37_%28LangChain_Retrievers%29.ipynb) | Vector-store and other retrievers, query rewriting, re-ranking, keyword and hybrid search | Groq |
 | 38 | [Building and Evaluating RAG Apps](Notebooks/Lec_38_%28Building_and_Evaluating_RAG_Apps%29.ipynb) | The complete RAG pipeline, a RAG app over a YouTube lecture built stage by stage, failure modes, evaluating retrieval and generation with an LLM judge, RAGAS and DeepEval | Groq |
 
-> **Programming Assignment 3** comes here, at the end of stage 3: [Voice-Enabled RAG Assistant](https://drive.google.com/file/d/1_o2FPBLbCsiq5mhOi3wx_5AYOEuCZxXZ/view?usp=sharing). You build a LangChain application that answers questions about your own PDF and Word files, by text or by voice. See [Programming Assignments](#programming-assignments).
+> **Programming Assignment 3** comes here, at the end of stage 3: [Voice-Enabled Hybrid RAG Assistant](https://drive.google.com/file/d/1ZA14AxV_I0Hzz5eZBoUOgIucT6p0k0I2/view?usp=sharing). You build a LangChain application that answers questions about your own PDF, Word and Excel files and pictures, by text or by voice, and you measure how good its answers are. See [Programming Assignments](#programming-assignments).
 
 ### Part 8: AI Agents and Agent Safety
 
@@ -275,36 +275,36 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 | 53 | [Building Deep Agents using LangChain](Notebooks/Lec_53_%28Building_Deep_Agents_using_LangChain%29.ipynb) | Deep agents: execution environments, context management, delegation and steering; a capstone attack on a coding agent; serving with `langgraph dev` | OpenAI, Groq, Weather |
 | 54 | [Building AI Agents using OpenAI Agents SDK](Notebooks/Lec_54_%28Building_AI_Agents_using_OpenAI_Agents_SDK%29.ipynb) | The OpenAI Agents SDK: agents, tools, memory, MCP, runtime context, human approval, guardrails, skills, agents as tools and handoffs | Groq, OpenAI, HF, Weather |
 
-> **Programming Assignment 4** comes here, at the end of stage 4: [Building an Agent Harness](https://drive.google.com/file/d/1B_r2_ofC-86vwhU0f2qG_EpSaYOgjYg7/view?usp=sharing). You build your own AI coding agent with guardrails, a sandbox, skills, memory, sub-agents and MCP tools. See [Programming Assignments](#programming-assignments).
+> **Programming Assignment 4** comes here, at the end of stage 4: [Building an Agent Harness](https://drive.google.com/file/d/1O-orSYGizzioANTCquz04FJxv2tj3dfX/view?usp=sharing). You build your own AI coding agent with guardrails, a sandbox, skills, memory, sub-agents and MCP tools. See [Programming Assignments](#programming-assignments).
 
 <p align="right"><a href="#readme-top">↑ Back to top</a></p>
 
 ## Programming Assignments
 
-A lecture teaches one idea at a time; an assignment makes you put the ideas together. The course has **four programming assignments**, one at the end of each stage of the [roadmap](#course-roadmap). In each one you build a complete project of your own **in five steps**, and every step keeps everything that the earlier steps could do.
+A lecture teaches one idea at a time; an assignment makes you put the ideas together. The course has **four programming assignments**, one at the end of each stage of the [roadmap](#course-roadmap). In each one you build a complete project of your own **in four or five steps**, and every step builds on the steps before it.
 
-Click a title to open its handout, a PDF on Google Drive. Each handout explains the concepts, specifies every step with acceptance criteria, and ends with the deliverables, the marking scheme and a troubleshooting table. The handouts call the assignments Project-1 to Project-4.
+Click a title to open its handout, a PDF on Google Drive. Each handout is short: it says what every step must do, shows examples from the instructor's solution, closes every step with a **Done when** check, and ends with what to submit. The handouts call the assignments Project-1 to Project-4.
 
 | # | Assignment and handout | What you build, step by step | You also need | Do it after |
 |:--:|:--|:--|:--|:--|
-| 1 | [**Multimodal AI Assistant**](https://drive.google.com/file/d/1bND-6KWUQg0QEabUEN3mL1VE4i8yNZnc/view?usp=sharing)<br/>Project-1 · 28 pages | A personal assistant with a Gradio interface on FastAPI. One setting switches it between local models (Ollama) and free hosted models.<br/>**Five releases:** chat → memory → voice → vision and OCR → image generation, live on Render | Ollama, a free Groq key, a second free key for image generation (Google or Hugging Face), a Render account | Stage 1<br/>([Part 3](#part-3-multi-modality-and-evaluation)) |
-| 2 | [**Fine-Tuning a Small Language Model**](https://drive.google.com/file/d/1tpHjS65h-Njp2L44RL6vtniV8vhLp9BL/view?usp=sharing)<br/>Project-2 · 30 pages | A model of under 2 billion parameters that becomes an expert on one subject. You fine-tune it with QLoRA on a dataset that you make yourself, and you prove with measurements what the fine-tuning changed.<br/>**Five phases:** corpus → baseline → fine-tune → comparison study → demo and defence | Google Colab (free T4 GPU), a Hugging Face account, Ollama, a free Groq or Google key for the LLM judge | Stage 2<br/>([Part 5](#part-5-fine-tuning)) |
-| 3 | [**Voice-Enabled RAG Assistant**](https://drive.google.com/file/d/1_o2FPBLbCsiq5mhOi3wx_5AYOEuCZxXZ/view?usp=sharing)<br/>Project-3 · 35 pages | A LangChain application that answers questions about your own PDF and Word files, with citations. You type or speak, and it replies as text, as speech or both.<br/>**Five releases:** lexical RAG → semantic RAG → hybrid search, re-ranking and evaluation → voice → agentic RAG | Ollama; a free Groq key is optional | Stage 3<br/>([Part 7](#part-7-langchain-and-retrieval-augmented-generation)) |
-| 4 | [**Building an Agent Harness**](https://drive.google.com/file/d/1B_r2_ofC-86vwhU0f2qG_EpSaYOgjYg7/view?usp=sharing)<br/>Project-4 · 28 pages | Your own AI coding agent, a small relative of Claude Code, built with LangChain and Deep Agents.<br/>**Five releases:** coding agent → guardrails and a verification gate → deep agent in a Docker sandbox → skills and long-term memory → sub-agents and MCP tools. A sixth, optional release ships the agent as a service | Ollama, Docker; a hosted key is optional | Stage 4<br/>([Part 10](#part-10-skills-multi-agent-systems-and-agent-frameworks)) |
+| 1 | [**Multimodal AI Assistant**](https://drive.google.com/file/d/1JTZuilOv_tKGzj3nEQ6WDqpP3l9qkEqw/view?usp=sharing)<br/>Project-1 · 9 pages<br/>group of 2 or 3 | A personal AI assistant with a web page, written with Gradio or with HTML, CSS, JavaScript and FastAPI. One menu switches it between local models (Ollama) and free cloud models. You build it as a team on GitHub, with branches, pull requests and releases.<br/>**Five versions:** chat → memory → voice → vision and OCR → drawing | Ollama, a free key from Groq, OpenRouter or Google AI Studio, a GitHub account for every member | Stage 1<br/>([Part 3](#part-3-multi-modality-and-evaluation)) |
+| 2 | [**Fine-Tuning a Small Language Model**](https://drive.google.com/file/d/1eD6IopWmaqb1rVGeVYFbdXNMunvTSK_N/view?usp=sharing)<br/>Project-2 · 9 pages<br/>individual | A model of under 2 billion parameters that learns one subject it knows nothing about. You make the dataset yourself, fine-tune the model with LoRA or QLoRA, and show with a before-and-after test what the fine-tuning changed.<br/>**Five phases:** dataset → test before → fine-tune → compare before and after → publish on Hugging Face | Google Colab (free T4 GPU) or Kaggle, a Hugging Face account, Ollama | Stage 2<br/>([Part 5](#part-5-fine-tuning)) |
+| 3 | [**Voice-Enabled Hybrid RAG Assistant**](https://drive.google.com/file/d/1ZA14AxV_I0Hzz5eZBoUOgIucT6p0k0I2/view?usp=sharing)<br/>Project-3 · 10 pages<br/>individual | A LangChain application that answers questions about your own documents of four kinds (PDF, Word, Excel and pictures) and names the source of every answer. You type or speak, and you read or listen.<br/>**Four versions:** lexical RAG with voice → semantic RAG → hybrid search, reranking and a comparison → evaluation with a golden dataset | Ollama, a microphone; a free Groq or OpenRouter key is optional | Stage 3<br/>([Part 7](#part-7-langchain-and-retrieval-augmented-generation)) |
+| 4 | [**Building an Agent Harness**](https://drive.google.com/file/d/1O-orSYGizzioANTCquz04FJxv2tj3dfX/view?usp=sharing)<br/>Project-4 · 22 pages<br/>individual | Your own AI coding agent for the terminal, a small relative of Claude Code, built with LangChain and Deep Agents.<br/>**Five versions:** coding agent → guardrails and a verification gate → deep agent in a Docker sandbox → skills and long-term memory → sub-agents and MCP tools | Ollama, Docker (from Version 3); a free Groq or OpenRouter key is optional | Stage 4<br/>([Part 10](#part-10-skills-multi-agent-systems-and-agent-frameworks)) |
 
 **How the four fit together.** The first three are three ways to give a model knowledge that it was not trained on. The fourth lets the model act.
 
 1. **Project-1 writes the knowledge into the prompt.** It is simple and it works, until the knowledge no longer fits in the context window.
-2. **Project-2 trains it into the weights** with QLoRA, and measures whether that was worth it.
+2. **Project-2 trains it into the weights** with LoRA or QLoRA, and measures what that changed.
 3. **Project-3 retrieves it** from your documents at the moment a question is asked.
 4. **Project-4 gives the model tools and a harness**, so that it plans, edits files, runs tests, and asks you before a risky command.
 
 **How to work on an assignment**
 
 - **Do them in order, each one after its stage.** A handout assumes the lectures of its stage, and the later handouts refer back to the earlier projects.
-- **Build one step at a time, and keep the old steps working.** Every step ends with acceptance criteria: a checklist that tells you when it is done. Before you add something new, check that everything old still runs: regression costs marks.
-- **Know what you submit.** AI coding assistants (Lec_11A) are allowed within each handout's ground rules. Say where you used one, and be ready to explain every part of your work.
-- **You can do all four for free.** They run on local models with Ollama and on free tiers: Groq, Google AI Studio, a Colab GPU, the Hugging Face Hub and Render's free plan. All four need a free GitHub account, and no key may ever be committed to a repository.
+- **Build one step at a time, and keep the old steps working.** Every step ends with a **Done when** check that tells you when it is finished. Before you release something new, check that everything old still runs.
+- **Know what you submit.** AI coding assistants (Lec_11A) are allowed within each handout's rules. Say where you used one, and be ready to explain every part of your work.
+- **You can do all four for free.** They run on local models with Ollama and on free tiers: Groq, OpenRouter, Google AI Studio, a Colab GPU and the Hugging Face Hub. All four need a free GitHub account: your repositories are private, with the course instructor as a collaborator, and no key may ever be committed to one.
 
 <p align="right"><a href="#readme-top">↑ Back to top</a></p>
 
