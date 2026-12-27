@@ -330,7 +330,7 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 | Classic NLP models | RoBERTa (emotions), BERT (NER), DistilBART, OPUS-MT (English → Urdu), DistilBERT (SQuAD), BERT-base, BART-base | 3.7 GB | 12, 21 |
 | Embedding and re-ranking models | all-MiniLM-L6-v2, all-mpnet-base-v2, ms-marco-MiniLM-L6-v2 | 620 MB | 17, 29, 30, 35–38 |
 | Vision models | ResNet-50, YOLO26, YOLOE, YuNet, SFace, EasyOCR, ViT, CLIP, SigLIP 2, ViT-GPT2, Qwen3.5-0.8B, sd-turbo | 11.4 GB | 13, 14, 30 |
-| Audio and video models | AST, Silero VAD, wav2vec2, CLAP, Whisper, Kokoro, MMS-TTS, OmniVoice, text-to-video-ms-1.7b | 10.6 GB | 14 |
+| Audio and video models | AST, Silero VAD, wav2vec2, CLAP, Whisper, Kokoro, OmniVoice, text-to-video-ms-1.7b | 10.6 GB | 14 |
 | Document-understanding models | Docling (layout and tables), RapidOCR | 562 MB | 34 |
 | Fine-tuned models published by the course | A fine-tuned Llama-3.2-1B; TinyLlama as LoRA adapters, merged models and GGUF files | 2.2 to 2.5 GB each | 06, 24–26 |
 
@@ -419,7 +419,6 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 | [clap-htsat-fused](https://huggingface.co/laion/clap-htsat-fused) | LAION | 154M | 614 MB | Puts sounds and texts in one vector space: zero-shot sound classification | Apache-2.0 | 14 |
 | [whisper-base · whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | OpenAI | 73M · 809M | 1.9 GB | Multilingual speech recognition and translation | Apache-2.0 · MIT | 14 |
 | [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | hexgrad | 82M | 327 MB | Text-to-speech | Apache-2.0 | 14 |
-| [mms-tts-urd-script_arabic](https://huggingface.co/facebook/mms-tts-urd-script_arabic) | Meta | 36M | 145 MB | Urdu text-to-speech | CC-BY-NC-4.0 | 14 |
 | [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice) | k2-fsa | 0.81B | 3.3 GB | Voice cloning from a few seconds of speech | CC-BY-NC | 14 |
 | [text-to-video-ms-1.7b](https://huggingface.co/ali-vilab/text-to-video-ms-1.7b) | Alibaba DAMO | 1.83B | 3.7 GB | Text-to-video | CC-BY-NC-4.0 | 14 |
 
