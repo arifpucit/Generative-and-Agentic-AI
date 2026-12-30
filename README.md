@@ -145,7 +145,7 @@ Sign up for keys and install software a few days before the part that needs them
 |:--|:--|:--|
 | 0–1 | OpenAI, Anthropic, Google | `git` and `uv` (see [Quick Start](#quick-start)) |
 | 2 | Groq, HF, OpenRouter, OpenAI, Anthropic | Google and Kaggle accounts (Lec_05), Ollama, GitHub and Render accounts (Lec_10), a coding agent (Lec_11A) |
-| 3 | OpenAI, Anthropic, Groq, Google | ffmpeg (Lec_14); about 12 GB of free disk for the models of Lec_13, and again for Lec_14 |
+| 3 | OpenAI, Anthropic, Groq, Google | ffmpeg (Lec_14); about 12 GB of free disk for the models of Lec_13, and about 7 GB for Lec_14 |
 | 4 | OpenAI (Lec_17) | NLTK data (Lec_16); the Llama 3.2 licence accepted on Hugging Face (Lec_21) |
 | 5 | HF | Google Colab with a free T4 GPU, Ollama |
 | 6 | OpenAI (Lec_29) | MySQL (Lec_27), MongoDB (Lec_28) |
@@ -189,7 +189,7 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 | Lec | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
 | 13 | [Multi-Modality of AI Models I](Notebooks/Lec_13_%28Multi_Modality_of_AI_Models_I%29.ipynb) | Computer vision through its history: pixels and filters, CNN classification, YOLO detection and segmentation, faces, OCR, ViT, CLIP and SigLIP 2, captioning, cloud and local vision-language models, image generation | OpenAI, Anthropic |
-| 14 | [Multi-Modality of AI Models II](Notebooks/Lec_14_%28Multi_Modality_of_AI_Models_II%29.ipynb) | Audio AI: spectrograms, sound classification, voice activity detection, wav2vec2, CLAP, Whisper, audio LLMs, text-to-speech and voice cloning, a voice-assistant project, video understanding and generation | Groq, Google, OpenAI |
+| 14 | [Multi-Modality of AI Models II](Notebooks/Lec_14_%28Multi_Modality_of_AI_Models_II%29.ipynb) | Audio AI: spectrograms, sound classification, voice activity detection, wav2vec2, CLAP, Whisper, audio LLMs, text-to-speech and voice cloning, a voice-assistant project, processing a video (object boxes, English captions and an English voice for Urdu speech, questions to Gemini) | Groq, Google, OpenAI |
 | 15 | [From ML Metrics to LLM Evaluation](Notebooks/Lec_15_%28From_ML_Metrics_to_LLM_Evaluation_Benchmarks_and_Leaderboards%29.ipynb) | Choosing a model, scaling laws, classical metrics, why LLM evaluation differs, evaluation tiers, benchmarks and leaderboards | OpenAI |
 
 > **Programming Assignment 1** comes here, at the end of stage 1: [Multimodal AI Assistant](https://drive.google.com/file/d/1JTZuilOv_tKGzj3nEQ6WDqpP3l9qkEqw/view?usp=sharing). You build one assistant in five versions, as a team on GitHub: chat, memory, voice, vision and drawing. See [Programming Assignments](#programming-assignments).
@@ -330,7 +330,7 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 | Classic NLP models | RoBERTa (emotions), BERT (NER), DistilBART, OPUS-MT (English → Urdu), DistilBERT (SQuAD), BERT-base, BART-base | 3.7 GB | 12, 21 |
 | Embedding and re-ranking models | all-MiniLM-L6-v2, all-mpnet-base-v2, ms-marco-MiniLM-L6-v2 | 620 MB | 17, 29, 30, 35–38 |
 | Vision models | ResNet-50, YOLO26, YOLOE, YuNet, SFace, EasyOCR, ViT, CLIP, SigLIP 2, ViT-GPT2, Qwen3.5-0.8B, sd-turbo | 11.4 GB | 13, 14, 30 |
-| Audio and video models | AST, Silero VAD, wav2vec2, CLAP, Whisper, Kokoro, OmniVoice, text-to-video-ms-1.7b | 10.6 GB | 14 |
+| Audio models | AST, Silero VAD, wav2vec2, CLAP, Whisper, Kokoro, OmniVoice | 6.9 GB | 14 |
 | Document-understanding models | Docling (layout and tables), RapidOCR | 562 MB | 34 |
 | Fine-tuned models published by the course | A fine-tuned Llama-3.2-1B; TinyLlama as LoRA adapters, merged models and GGUF files | 2.2 to 2.5 GB each | 06, 24–26 |
 
@@ -394,7 +394,7 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 | Model | Maker | Params | Download | What it does in the course | Licence | Lec |
 |:--|:--|:--:|--:|:--|:--|:--|
 | [ResNet-50 (Animals-10)](https://huggingface.co/youth-ai-initiative/Animals10_Classifier_Group_4) | Youth AI Initiative | 23.5M | 94 MB | A CNN that classifies 10 animals | Apache-2.0 | 13 |
-| [YOLO26n · YOLO26n-seg](https://docs.ultralytics.com/models/yolo26/) | Ultralytics | 2.6M · 3.1M | 12 MB | Real-time object detection and instance segmentation (80 COCO classes) | AGPL-3.0 | 13 |
+| [YOLO26n · YOLO26n-seg](https://docs.ultralytics.com/models/yolo26/) | Ultralytics | 2.6M · 3.1M | 12 MB | Real-time object detection and instance segmentation (80 COCO classes) | AGPL-3.0 | 13, 14 |
 | [YOLOE-26s-seg (+ MobileCLIP2)](https://docs.ultralytics.com/models/yoloe/) | Ultralytics | 15.3M | 285 MB | Open-vocabulary detection: finds any object you name in words | AGPL-3.0 | 13 |
 | [YuNet · SFace](https://huggingface.co/opencv) | OpenCV Zoo | tiny | 39 MB | Face detection and face recognition (ONNX) | MIT · Apache-2.0 | 13 |
 | [EasyOCR (CRAFT + recognisers)](https://github.com/JaidedAI/EasyOCR) | Jaided AI | – | 313 MB | Finds and reads Urdu and English text in a photo | Apache-2.0 | 13 |
@@ -403,13 +403,13 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 | [clip-vit-base-patch32](https://huggingface.co/openai/clip-vit-base-patch32) | OpenAI | 151M | 605 MB | Puts images and texts in one vector space: zero-shot classification | MIT ¹ | 13 |
 | [siglip2-base-patch16-224](https://huggingface.co/google/siglip2-base-patch16-224) | Google | 375M | 1.5 GB | A better CLIP: photo search by meaning with ChromaDB | Apache-2.0 | 13 |
 | [vit-gpt2-image-captioning](https://huggingface.co/nlpconnect/vit-gpt2-image-captioning) | nlpconnect | 239M | 982 MB | Writes a one-line caption for a photo | Apache-2.0 | 13 |
-| [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) | Alibaba (Qwen) | 0.87B | 1.7 GB | A small vision-language model: answers questions about images and video frames, finds objects | Apache-2.0 | 13, 14 |
+| [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) | Alibaba (Qwen) | 0.87B | 1.7 GB | A small vision-language model: answers questions about images, finds objects | Apache-2.0 | 13 |
 | [sd-turbo](https://huggingface.co/stabilityai/sd-turbo) | Stability AI | 1.29B | 5.2 GB | Text-to-image in a single step | Stability AI Community | 13, 30 |
 
 </details>
 
 <details>
-<summary><b>Audio and video models</b>: sound, speech and text-to-video</summary>
+<summary><b>Audio models</b>: sound and speech</summary>
 
 | Model | Maker | Params | Download | What it does in the course | Licence | Lec |
 |:--|:--|:--:|--:|:--|:--|:--|
@@ -420,7 +420,6 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 | [whisper-base · whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | OpenAI | 73M · 809M | 1.9 GB | Multilingual speech recognition and translation | Apache-2.0 · MIT | 14 |
 | [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | hexgrad | 82M | 327 MB | Text-to-speech | Apache-2.0 | 14 |
 | [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice) | k2-fsa | 0.81B | 3.3 GB | Voice cloning from a few seconds of speech | CC-BY-NC | 14 |
-| [text-to-video-ms-1.7b](https://huggingface.co/ali-vilab/text-to-video-ms-1.7b) | Alibaba DAMO | 1.83B | 3.7 GB | Text-to-video | CC-BY-NC-4.0 | 14 |
 
 </details>
 
@@ -455,8 +454,8 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 - 🔒 **Gated model:** open its page on Hugging Face while logged in, accept the licence, and use your `HF_TOKEN`.
 - **Licences:** open weights do not always mean "use them for anything". **NC** (non-commercial) models are fine for learning but not for a product, and **AGPL-3.0** (Ultralytics) requires you to publish your own code if you ship a product with it. ¹ The CLIP model card names no licence; OpenAI's CLIP code repository is MIT-licensed.
 - **Tokenizers only:** Lec_16 downloads just the tokenizer files (a few MB each) of Llama-3.1-8B-Instruct 🔒, Phi-3-mini, Qwen2-7B-Instruct, Flan-T5-small, GPT-4 (Xenova), StarCoder2-15B and Galactica-1.3B, not their weights.
-- **Disk space:** everything above takes about **34 GB** in the Hugging Face cache and `models/`, plus **5.5 GB** for the four small Ollama models (12 GB with `qwen3.5`). You never need all of it at once: the largest lectures, Lec_13 and Lec_14, download about 11 to 12 GB each. Free space with `uv run hf cache rm <model-id>` and `ollama rm <model>`.
-- **Hardware:** no GPU is needed to run these models. An NVIDIA or Apple-silicon GPU makes the vision-language model and image and video generation much faster, and 16 GB of RAM is recommended for Lec_13 and Lec_14 (sd-turbo alone takes about 5 GB of memory).
+- **Disk space:** everything above takes about **30 GB** in the Hugging Face cache and `models/`, plus **5.5 GB** for the four small Ollama models (12 GB with `qwen3.5`). You never need all of it at once: the largest lecture, Lec_13, downloads about 11 to 12 GB, and Lec_14 about 7 GB. Free space with `uv run hf cache rm <model-id>` and `ollama rm <model>`.
+- **Hardware:** no GPU is needed to run these models. An NVIDIA or Apple-silicon GPU makes the vision-language model, voice cloning and image generation much faster, and 16 GB of RAM is recommended for Lec_13 and Lec_14 (sd-turbo alone takes about 5 GB of memory).
 - Sizes are those of the weight files the notebooks load, checked on the Hugging Face Hub and the Ollama registry in December 2026.
 
 <p align="right"><a href="#readme-top">↑ Back to top</a></p>
@@ -821,7 +820,7 @@ Most notebooks need nothing beyond `uv sync` and your API keys. A few lectures u
 | **GitHub** and **Render** accounts | Lec_10 (Render alternative to Spaces), Lec_46 (deploying an MCP server), Lec_48 (deploying an agent service) | <https://github.com/signup>, <https://render.com> (free plan) |
 | **MySQL Server** + Workbench | Lec_27 | <https://dev.mysql.com/downloads/> |
 | **MongoDB** + `mongosh` + Compass | Lec_28 | [MongoDB Community Server](https://www.mongodb.com/try/download/community) on `localhost:27017`, or a free [Atlas](https://www.mongodb.com/atlas) cluster |
-| **ffmpeg** | Lec_14 (audio processing) | macOS: `brew install ffmpeg` · Ubuntu/Debian: `sudo apt install ffmpeg` · Windows: [download](https://ffmpeg.org/download.html) and add it to `PATH` |
+| **ffmpeg** | Lec_14 (audio and video processing) | macOS: `brew install ffmpeg` · Ubuntu/Debian: `sudo apt install ffmpeg` · Windows: [download](https://ffmpeg.org/download.html) and add it to `PATH` |
 | **Playwright browser** | Lec_40 (browser automation bonus) | `uv run playwright install chromium` |
 | **NLTK data** | Lec_16 (classical tokenizers) | `uv run python -c "import nltk; nltk.download('punkt_tab')"` |
 
