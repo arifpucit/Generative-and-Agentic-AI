@@ -414,7 +414,7 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 | Model | Maker | Params | Download | What it does in the course | Licence | Lec |
 |:--|:--|:--:|--:|:--|:--|:--|
 | [ast-finetuned-audioset](https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593) | MIT | 87M | 346 MB | Audio Spectrogram Transformer: names a sound (527 AudioSet classes) | BSD-3-Clause | 14 |
-| [Silero VAD](https://github.com/snakers4/silero-vad) | Silero | 0.46M | in pip package | Voice activity detection: is somebody speaking? | MIT | 14 |
+| [Silero VAD](https://github.com/snakers4/silero-vad) | Silero | 0.24M | in pip package | Voice activity detection: is somebody speaking? | MIT | 14 |
 | [wav2vec2-base-960h](https://huggingface.co/facebook/wav2vec2-base-960h) | Meta | 94M | 378 MB | English speech-to-text, letter by letter (CTC) | Apache-2.0 | 14 |
 | [clap-htsat-fused](https://huggingface.co/laion/clap-htsat-fused) | LAION | 154M | 614 MB | Puts sounds and texts in one vector space: zero-shot sound classification | Apache-2.0 | 14 |
 | [whisper-base · whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | OpenAI | 73M · 809M | 1.9 GB | Multilingual speech recognition and translation | Apache-2.0 · MIT | 14 |
