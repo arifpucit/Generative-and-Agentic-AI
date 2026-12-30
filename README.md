@@ -419,7 +419,7 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 | [clap-htsat-fused](https://huggingface.co/laion/clap-htsat-fused) | LAION | 154M | 614 MB | Puts sounds and texts in one vector space: zero-shot sound classification | Apache-2.0 | 14 |
 | [whisper-base · whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | OpenAI | 73M · 809M | 1.9 GB | Multilingual speech recognition and translation | Apache-2.0 · MIT | 14 |
 | [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | hexgrad | 82M | 327 MB | Text-to-speech | Apache-2.0 | 14 |
-| [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice) | k2-fsa | 0.81B | 3.3 GB | Voice cloning from a few seconds of speech | CC-BY-NC | 14 |
+| [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice) | k2-fsa | 613M | 3.3 GB | Voice cloning from a few seconds of speech | CC-BY-NC | 14 |
 
 </details>
 
